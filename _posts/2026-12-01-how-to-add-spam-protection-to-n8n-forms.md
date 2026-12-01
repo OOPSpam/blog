@@ -9,11 +9,23 @@ description: "n8n Forms have no CAPTCHA or spam filter. Add the verified oopspam
   node to score each submission, log spam and email only genuine messages."
 tags:
   - n8n
+video:
+  id: DCVZKrrd6LI
+  title: How to Add Spam Protection to n8n Workflows
+  description: "Add the verified oopspam node to an n8n workflow to score each form submission, log spam to a data table and email only genuine messages."
+  upload_date: 2026-12-01T12:00:00+04:00
+  duration: PT9M21S
 ---
 {% raw %}
 To add spam protection to an n8n form, put the verified oopspam node (that's us 👋) between your **n8n Form Trigger** and the step that handles the submission. The node checks the message, email address and IP address of each submission and returns a spam score from 0 to 6. An **If** node then sends spam to a log and genuine messages to your inbox. There's no CAPTCHA, so real visitors fill in the form as normal.
 
 In this guide we'll build that workflow step by step: a contact form that emails genuine messages to your team and saves spam to a data table for review.
+
+Prefer to watch? Here's the same workflow in a 9-minute video:
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1.5rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/DCVZKrrd6LI" title="How to Add Spam Protection to n8n Workflows" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 ## **Does n8n Form Have Spam Protection?**
 

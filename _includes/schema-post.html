@@ -29,7 +29,8 @@
       "publisher": { "@id": "https://www.oopspam.com/#organization" },
       "mainEntityOfPage": { "@id": {{ sp_url | jsonify }} },
       "inLanguage": "en-US",
-      "wordCount": {{ content | number_of_words }}
+      "wordCount": {{ content | number_of_words }}{% if page.video %},
+      "video": { "@id": {{ sp_url | append: '#video' | jsonify }} }{% endif %}
     },
     {
       "@type": "WebPage",
@@ -53,7 +54,20 @@
         {% if sp_hub %}{ "@type": "ListItem", "position": 2, "name": {{ sp_hub.name | jsonify }}, "item": {{ '/topics/' | append: sp_hub.slug | append: '/' | absolute_url | jsonify }} },
         { "@type": "ListItem", "position": 3, "name": {{ page.title | strip_html | jsonify }} }{% else %}{ "@type": "ListItem", "position": 2, "name": {{ page.title | strip_html | jsonify }} }{% endif %}
       ]
-    }
+    }{% if page.video %},
+    {
+      "@type": "VideoObject",
+      "@id": {{ sp_url | append: '#video' | jsonify }},
+      "name": {{ page.video.title | default: page.title | strip_html | jsonify }},
+      "description": {{ page.video.description | default: page.description | strip_html | strip_newlines | jsonify }},
+      "thumbnailUrl": {{ 'https://i.ytimg.com/vi/' | append: page.video.id | append: '/hqdefault.jpg' | jsonify }},
+      "uploadDate": {{ page.video.upload_date | date_to_xmlschema | jsonify }},{% if page.video.duration %}
+      "duration": {{ page.video.duration | jsonify }},{% endif %}
+      "embedUrl": {{ 'https://www.youtube.com/embed/' | append: page.video.id | jsonify }},
+      "contentUrl": {{ 'https://www.youtube.com/watch?v=' | append: page.video.id | jsonify }},
+      "publisher": { "@id": "https://www.oopspam.com/#organization" },
+      "isPartOf": { "@id": {{ sp_url | append: '#article' | jsonify }} }
+    }{% endif %}
   ]
 }
 </script>
