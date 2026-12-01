@@ -3,6 +3,7 @@ layout: post
 title: How to Block Disposable and Fake Emails from Entering Your CRM via Zapier
 date: 2026-04-28T15:46:00.000+08:00
 author: chazie
+hub: automation
 image: /blog/assets/posts/fake_emails_zapier.png
 description: Block fake and disposable emails with oopspam and Zapier. Filter
   spam in real time and keep your CRM clean and reliable.

@@ -4,6 +4,7 @@ title: Spam protection for Bubble.io
 date: 2021-12-10
 last_modified_at: 2026-11-24T14:30:00.000+04:00
 author: onar
+hub: automation
 image: /assets/bubble_oopspam.png
 description: Learn how to stop spam, fake sign-ups and abusive submissions in your Bubble app with the oopspam plugin. No CAPTCHA, one workflow step.
 tags:

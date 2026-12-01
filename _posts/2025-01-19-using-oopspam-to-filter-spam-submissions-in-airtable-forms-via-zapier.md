@@ -3,6 +3,7 @@ layout: post
 title: Using oopspam to Filter Spam Submissions in Airtable Forms via Zapier
 date: 2025-01-19T07:02:00.000Z
 author: chazie
+hub: automation
 image: /assets/posts/header_airtable_oopspam.jpg
 description: Keep Airtable forms spam-free with oopspam and Zapier. Automate
   filtering, save time, and manage submissions with clean, reliable data

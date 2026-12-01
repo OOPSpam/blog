@@ -4,6 +4,7 @@ title: How to Stop Google Forms Spam with Zapier or Make
 date: 2025-01-14T04:32:00.000Z
 last_modified_at: 2026-10-07T12:00:00.000+04:00
 author: chazie
+hub: automation
 image: /assets/posts/header-stopping-spam-submissions-in-google-forms-with-oopspam-and-zapier.jpg
 description: "Stop spam in Google Forms by checking every response with oopspam in Zapier or Make. Step-by-step setup that keeps only real responses."
 tags:

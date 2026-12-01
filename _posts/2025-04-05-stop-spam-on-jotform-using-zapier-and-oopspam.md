@@ -4,6 +4,7 @@ title: Stop Spam on Jotform Using Zapier and oopspam
 date: 2025-04-05T02:21:00.000Z
 last_modified_at: 2026-05-22T02:34:00.000+08:00
 author: chazie
+hub: automation
 image: /assets/posts/meta-stop-spam-on-jotform-using-zapier-and-oopspam.png
 description: Stop spam on Jotform by integrating Zapier and oopspam. Learn how
   to automate filtering and keep your submissions clean and high quality.

@@ -3,6 +3,7 @@ layout: post
 title: Add Spam Protection to Embedded Forms Using oopspam and Zapier
 date: 2026-04-23T15:49:00.000+08:00
 author: chazie
+hub: automation
 image: /blog/assets/posts/embeded_forms_zapier-1-.png
 description: Stop spam from reaching your CRM with oopspam and Zapier. Learn how
   to filter form submissions without CAPTCHA and protect your data

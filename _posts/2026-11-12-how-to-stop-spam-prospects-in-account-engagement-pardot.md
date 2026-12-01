@@ -3,6 +3,7 @@ layout: post
 title: How to Stop Spam Prospects in Account Engagement (Pardot)
 date: 2026-11-12T10:00:00.000+04:00
 author: daniella
+hub: automation
 image: /blog/assets/posts/meta_pardot_spam_prospects.png
 description: "Stop spam prospects in Account Engagement (Pardot) with reCAPTCHA,
   honeypots, automation rules and oopspam via Zapier or API, before they reach

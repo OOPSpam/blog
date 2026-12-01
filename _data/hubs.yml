@@ -31,3 +31,9 @@
   integration_url: https://www.oopspam.com/wordpress
   integration_name: oopspam Anti-Spam for WordPress
   integration_blurb: Blocks VPNs, proxies, data center IPs and chosen countries, and rate-limits submissions.
+- slug: automation
+  name: Automation (Zapier, Make, n8n & Bubble.io)
+  description: Filter spam in Zapier, Make, n8n and Bubble.io workflows before it reaches your CRM, inbox or database.
+  integration_url: https://www.oopspam.com/integrations
+  integration_name: oopspam integrations for Zapier, Make, n8n and Bubble.io
+  integration_blurb: Adds a spam check step to your workflows, with no code and no CAPTCHA.

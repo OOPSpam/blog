@@ -4,6 +4,7 @@ title: Stop spam on Webflow forms using Zapier and oopspam
 date: 2023-02-01
 last_modified_at: 2024-10-22T21:29:00.000Z
 author: onar
+hub: automation
 image: /assets/posts/social-media-meta.png
 description: Learn how to protect Webflow forms from spam without CAPTCHA.
   Step-by-step guide to integrate oopspam with Zapier or Make for better spam

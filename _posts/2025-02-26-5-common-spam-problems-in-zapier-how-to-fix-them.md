@@ -4,6 +4,7 @@ title: 5 Common Spam Problems in Zapier & How to Fix Them
 date: 2025-02-26T04:14:00.000Z
 last_modified_at: 2026-05-19T12:51:00.000+08:00
 author: chazie
+hub: automation
 image: /assets/posts/5-common-spam-problems-in-zapier-how-to-fix-them.jpg
 description: Struggling with spam in Zapier? Learn five common spam problems and
   how to fix them using oopspam and smart Zapier filters to keep your workflows

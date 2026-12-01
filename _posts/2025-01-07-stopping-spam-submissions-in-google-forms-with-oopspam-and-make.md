@@ -6,6 +6,7 @@ layout: post
 title: Stopping Spam Submissions in Google Forms with oopspam and Make
 date: 2025-01-07T00:40:00.000Z
 author: chazie
+hub: automation
 image: /assets/posts/google-forms-make-and-oopspam-integration.jpg
 description: Learn how to stop spam in Google Forms with oopspam and Make.
   Streamline submissions, save time, and ensure clean, actionable data
