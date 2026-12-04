@@ -57,14 +57,14 @@ Here are a few steps to activate spam protection for GiveWP:
 
 2. If you have GiveWP installed then a special section will appear on the oopspam Anti-Spam plugin's settings page.
 
-    ![oopspam Anti-Spam WordPress Plugin Settings](/blog/assets/posts/give/oopspam-GIveWP-Settings.png "oopspam Anti-Spam WordPress Plugin Settings")
+    ![oopspam Anti-Spam WordPress Plugin Settings](/blog/assets/posts/give/OOPSpam-GIveWP-Settings.png "oopspam Anti-Spam WordPress Plugin Settings")
 
 3. On this page, you need to activate the spam filter for Give by checking the **Activate Spam Protection** checkbox. You don't have to do anything on your form. Once you activate spam protection on the oopspam plugin settings, you are good to go.
 
 4. Don't forget to enter a short message to display when a spam form entry is submitted. Your message will appear at the bottom of the message field.
 
 <center>
-<img loading="lazy"  width="350" alt="oopspam detected spam on GiveWP forms" src="/blog/assets/posts/give/oopspam-Give-Spam-detected.png">
+<img loading="lazy"  width="350" alt="oopspam detected spam on GiveWP forms" src="/blog/assets/posts/give/OOPSpam-Give-Spam-detected.png">
 </center>
 <br/>
 

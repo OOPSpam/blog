@@ -185,7 +185,7 @@ For review, forum or comment systems, you can also use the product or post title
 Keep in mind:
 
 - Use it only on forms with a real message field. For sign-ups or orders without a message, leave *Context* empty.
-- When *Context* is set, oopspam judges the content against the context only. IP, email, VPN, data center, country and language options are not applied.
+- When *Context* is set, oopspam judges the content against your context instead of using its standard content model. IP, email, VPN, data center, country and language options still apply.
 - The score is either 0 (not spam) or 6 (spam).
 
 ## Use it beyond contact forms
@@ -221,7 +221,6 @@ No filter is perfect. The **Report spam / not spam (oopspam)** action sends mist
     <tr><td><em>Error</em> says "401: Invalid API key"</td><td>Copy the key again from your <a href="https://app.oopspam.com">oopspam dashboard</a>.</td></tr>
     <tr><td><em>Error</em> says "429: Rate limit / quota exceeded"</td><td>You've used your monthly checks. Upgrade your plan or wait for the reset.</td></tr>
     <tr><td><em>IP</em> is empty</td><td>An ad blocker may block IP detection. The check still runs without it. Make sure the <em>oopspam Visitor IP</em> element is on the same page as the form.</td></tr>
-    <tr><td>VPN or country options seem to be ignored</td><td><em>Context</em> is set, so contextual detection is used. Clear <em>Context</em> to use standard detection.</td></tr>
     <tr><td>Real messages are flagged</td><td>Check <em>Reason</em> in the debugger. Raise the <em>Spam threshold</em>, turn off the filter that triggered, and report the message as <em>Not spam</em>. See also <a href="https://www.oopspam.com/blog/why-legitimate-form-submissions-get-flagged-as-spam-and-how-to-reduce-false-positives">why legitimate submissions get flagged</a>.</td></tr>
   </tbody>
 </table>

@@ -75,16 +75,16 @@ Here are a few steps to activate spam protection for the WooCommerce-based store
    > ℹ️ Make sure to select oopspam Dashboard on the setting page
 2. If you have WooCommerce installed then a special section will appear on the oopspam Anti-Spam plugin's settings page.
 
-   ![oopspam Anti-Spam WordPress Plugin Settings](/blog/assets/posts/woo/oopspam-WooCommerce-Settings.png "oopspam Anti-Spam WordPress Plugin Settings")
+   ![oopspam Anti-Spam WordPress Plugin Settings](/blog/assets/posts/woo/OOPSpam-WooCommerce-Settings.png "oopspam Anti-Spam WordPress Plugin Settings")
 3. On this page, you need to activate the spam filter for WooCommerce by checking the **Activate Spam Protection** checkbox. You don't have to do anything on your form. Once you activate spam protection on the oopspam plugin settings, you are good to go.
 4. Don't forget to enter a short message to display when a spam order or registration is detected.
 
 <center>
-<img loading="lazy"  width="" alt="oopspam detected spam on WooCommerce registration" src="/blog/assets/posts/woo/oopspam-WooCommerce-Spam-Account.png">
+<img loading="lazy"  width="" alt="oopspam detected spam on WooCommerce registration" src="/blog/assets/posts/woo/OOPSpam-WooCommerce-Spam-Account.png">
 </center>
 
 <center>
-<img loading="lazy"  width="" alt="oopspam detected spam on WooCommerce checkout form" src="/blog/assets/posts/woo/oopspam-WooCommerce-Spam-Checkout.png">
+<img loading="lazy"  width="" alt="oopspam detected spam on WooCommerce checkout form" src="/blog/assets/posts/woo/OOPSpam-WooCommerce-Spam-Checkout.png">
 </center>
 <br/>
 
