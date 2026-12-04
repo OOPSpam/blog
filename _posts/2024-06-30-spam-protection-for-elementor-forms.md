@@ -2,7 +2,7 @@
 layout: post
 title: 5 ways to protect your Elementor Forms from spam
 date: 2022-01-02
-last_modified_at: 2026-03-04T15:54:00.000-06:00
+last_modified_at: 2026-12-04T09:45:00.000+04:00
 author: onar
 hub: wordpress-forms
 image: /assets/posts/elementor-forms/ef-meta-image.png
@@ -12,6 +12,11 @@ tags:
   - wordpress
   - form
   - elementor
+video:
+  id: tmi1ADTfFk8
+  title: 4 Ways to Protect Elementor Forms from Spam
+  description: "Set up reCAPTCHA, reCAPTCHA v3 and the honeypot field in Elementor Forms, then add the oopspam plugin when the built-in options don't stop spam."
+  upload_date: 2026-12-03T12:00:00+04:00
 ---
 <center>
 <img loading="lazy"  width="772" alt="oopspam Anti-Spam WordPress Plugin supports Elementor Forms" src="/blog/assets/posts/elementor-forms/ef-blog-header.png">
@@ -24,15 +29,64 @@ Every contact form eventually gets spam. If you are using [Elementor Forms](http
 
 To address spam issue in your forms, use the built-in honeypot, reCAPTCHA, or a third-party plugin. An alternative approach is to restrict submissions based on the country of origin and the language of the message.
 
+Prefer to watch? This video covers four of these methods: reCAPTCHA, reCAPTCHA v3, honeypot and oopspam (that's us 👋). hCAPTCHA and Cloudflare are covered below.
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1.5rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/tmi1ADTfFk8" title="4 Ways to Protect Elementor Forms from Spam" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
 {% include toc.md %}
+
+## Honeypot
+
+[We wrote](https://www.oopspam.com/blog/ways-to-stop-spam#honeypot-filter-spam-with-a-hidden-field) extensively about honeypot technique and how it works. While it's not as effective as it used to be, it still prevents some bots from spamming your contact forms. Elementor Forms has built-it [honeypot field](https://elementor.com/help/form-fields/#type). All you need to do is add a honeypot field to your form. The honeypot field won't be visible to humans, but bots see the hidden field as a valid field. Bots scan a website and fill all the fields, including the hidden field in your form. Elementor Forms widget will dismiss every submission that has an entry in a hidden field.
+
+![Honeypot field in Elementor Forms](/blog/assets/posts/elementor-forms/honeypot.webp "Honeypot field in Elementor Forms")
+
+## reCAPTCHA
+
+Elementor Forms also comes with a [captcha](https://www.oopspam.com/blog/ways-to-stop-spam#captcha-solve-an-interactive-problem) solution, namely Google's reCAPTCHA. Check out [step-by-step guide](https://elementor.com/help/recaptcha-elementor-integration/) by Elementor on how to setup reCAPTCHA v2 and v3 on your contact forms.
+
+![reCaptcha in Elementor Forms](/blog/assets/posts/elementor-forms/recaptcha.png "reCaptcha in Elementor Forms")
+
+### Should I set up v2 or v3?
+
+v3 came after many people complained about accessibility and usability issues with v2. v2 asks visitors to solve a challenge before submitting a form. To address this issue, Google removed the "challenge" part of reCAPTCHA. As a result, with v3, users don't solve any challenge. Instead, it tracks the user's behavior on your website and scores the user from 0 (bot) to 1 (human). It is up to the website owner to determine the threshold. In Elementor Forms you don't have control over this threshold.
+
+Many people are happy with reCAPTCHA. It is effective against simple bots, however, advanced bots can [bypass reCAPTCHA](https://www.oopspam.com/blog/bypassing-captcha). There are also "captcha farms" where people get paid to solve reCAPTCHA. It may also [slow down your website](https://www.oopspam.com/blog/recaptcha-performance-analyses) as it loads extra js files into your website.
+
+If you are looking for a free solution, reCAPTCHA is a good option.
+
+> 📌 Tip: Consider adding both reCAPTCHA and the honeypot field to your contact form.
+
+## hCAPTCHA
+
+If you're concerned about privacy, you may want to use [hCAPTCHA](https://www.oopspam.com/blog/adding-hcaptcha-elementorform) instead of reCAPTCHA. Unfortunately, Elementor Forms doesn't have built-in hCAPTCHA support. There is [an active feature request](https://github.com/orgs/elementor/discussions/21148) to integrate it with Elementor. In the meantime, you can enable hCAPTCHA for your Elementor Forms using [the official hCAPTCHA plugin for WordPress](https://wordpress.org/plugins/hcaptcha-for-forms-and-more/). Check out [How to Add hCAPTCHA to Elementor Forms](https://www.oopspam.com/blog/adding-hcaptcha-elementorform) article for a step-by-step guide.
+
+![](/blog/assets/posts/captcha.webp)
+
+## Cloudflare
+
+[Cloudflare](https://www.cloudflare.com/) is a content delivery network. It operates between your website visitors and your hosting. They deliver your website faster and securely across the globe. They also provide a free way to protect your website from known spammers.
+
+Follow [Add site to Cloudflare](https://developers.cloudflare.com/fundamentals/get-started/setup/add-site/) article in their official docs to change your website's DNS address and put it behind Cloudflare. By simple adding your website to Cloudflare isn't enough. You need to [enable Bot Fight Mode](https://developers.cloudflare.com/bots/get-started/free/) to activate this protection.
+If the visitor's IP is suspicious then a CAPTCHA (namely Turnstile) will appear and ask the user to solve the challenge. Note that the visitor will not be able to solve the CAPTCHA if cookies and javascript are disabled in their browser. More about Turnstile check out: [What No One Tells You About Cloudflare Turnstile](https://www.oopspam.com/blog/cloudflare-turnstile).
+
+Cloudflare is a good alternative to reCAPTCHA as it's much lighter than reCAPTCHA.
+
+### Block access to website by country
+
+Once you put your website behind Cloudflare, you have [an option to block countries](https://www.oopspam.com/blog/blocking-countries-from-accessing-your-website-using-cloudflare). Depending from where you are getting spam, you may consider star blocking China and Russia as many spam originates from these countries.
+
+![Blocking Countries in Cloudflare](/blog/assets/posts/cloudflare-custom-rules.png "Blocking Countries in Cloudflare")
 
 ## oopspam WordPress plugin
 
 ![oopspam WP Header](/blog/assets/posts/oopspam-for-spam-protection.png "oopspam WP Header")
 
-[oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) (that's us 👋) is another way to stop spam on your Elementor Forms and WordPress comments. The plugin works with oopspam API that protects over 3.5M websites daily. While the other two alternatives are free, OOPSPam API is a paid service. But it does come with free 40/month spam checks for you to test and see the difference.
+[oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) is another way to stop spam on your Elementor Forms and WordPress comments. The plugin works with the oopspam API that protects over 3.5M websites daily. While the options above are free, the oopspam API is a paid service. But it does come with free 40/month spam checks for you to test and see the difference.
 
-It's likely you have already tried the below options, and they didn't work for you. It could be a [slow website from reCAPTCHA](https://www.oopspam.com/blog/recaptcha-performance-analyses) or overwhelming spam you are still getting despite implementing the below alternatives. These are benefits oopspam has over other alternative:
+It's likely you have already tried the options above, and they didn't work for you. It could be a [slow website from reCAPTCHA](https://www.oopspam.com/blog/recaptcha-performance-analyses) or overwhelming spam you are still getting despite implementing them. These are benefits oopspam has over other alternative:
 
 1. Doesn't slow down your website
 2. Keeps your site accessible to all users
@@ -78,49 +132,6 @@ Hit **Save Changes** and you're done! oopspam will now filter spam silently in t
 <img loading="lazy"  alt="oopspam detected spam on Elementor Forms" src="/blog/assets/posts/elementor-forms/ef-spam-detected.png">
 </center>
 <br/>
-
-## Honeypot
-
-[We wrote](https://www.oopspam.com/blog/ways-to-stop-spam#honeypot-filter-spam-with-a-hidden-field) extensively about honeypot technique and how it works. While it's not as effective as it used to be, it still prevents some bots from spamming your contact forms. Elementor Forms has built-it [honeypot field](https://elementor.com/help/form-fields/#type). All you need to do is add a honeypot field to your form. The honeypot field won't be visible to humans, but bots see the hidden field as a valid field. Bots scan a website and fill all the fields, including the hidden field in your form. Elementor Forms widget will dismiss every submission that has an entry in a hidden field.
-
-![Honeypot field in Elementor Forms](/blog/assets/posts/elementor-forms/honeypot.webp "Honeypot field in Elementor Forms")
-
-## reCAPTCHA
-
-Elementor Forms also comes with a [captcha](https://www.oopspam.com/blog/ways-to-stop-spam#captcha-solve-an-interactive-problem) solution, namely Google's reCAPTCHA. Check out [step-by-step guide](https://elementor.com/help/recaptcha-elementor-integration/) by Elementor on how to setup reCAPTCHA v2 and v3 on your contact forms.
-
-![reCaptcha in Elementor Forms](/blog/assets/posts/elementor-forms/recaptcha.png "reCaptcha in Elementor Forms")
-
-### Should I set up v2 or v3?
-
-v3 came after many people complained about accessibility and usability issues with v2. v2 asks visitors to solve a challenge before submitting a form. To address this issue, Google removed the "challenge" part of reCAPTCHA. As a result, with v3, users don't solve any challenge. Instead, it tracks the user's behavior on your website and scores the user from 0 (bot) to 1 (human). It is up to the website owner to determine the threshold. In Elementor Forms you don't have control over this threshold.
-
-Many people are happy with reCAPTCHA. It is effective against simple bots, however, advanced bots can [bypass reCAPTCHA](https://www.oopspam.com/blog/bypassing-captcha). There are also "captcha farms" where people get paid to solve reCAPTCHA. It may also [slow down your website](https://www.oopspam.com/blog/recaptcha-performance-analyses) as it loads extra js files into your website.
-
-If you are looking for a free solution, reCAPTCHA is a good option.
-
-> 📌 Tip: Consider adding both reCAPTCHA and the honeypot field to your contact form.
-
-## hCAPTCHA
-
-If you're concerned about privacy, you may want to use [hCAPTCHA](https://www.oopspam.com/blog/adding-hcaptcha-elementorform) instead of reCAPTCHA. Unfortunately, Elementor Forms doesn't have built-in hCAPTCHA support. There is [an active feature request](https://github.com/orgs/elementor/discussions/21148) to integrate it with Elementor. In the meantime, you can enable hCAPTCHA for your Elementor Forms using [the official hCAPTCHA plugin for WordPress](https://wordpress.org/plugins/hcaptcha-for-forms-and-more/). Check out [How to Add hCAPTCHA to Elementor Forms](https://www.oopspam.com/blog/adding-hcaptcha-elementorform) article for a step-by-step guide.
-
-![](/blog/assets/posts/captcha.webp)
-
-## Cloudflare
-
-[Cloudflare](https://www.cloudflare.com/) is a content delivery network. It operates between your website visitors and your hosting. They deliver your website faster and securely across the globe. They also provide a free way to protect your website from known spammers.
-
-Follow [Add site to Cloudflare](https://developers.cloudflare.com/fundamentals/get-started/setup/add-site/) article in their official docs to change your website's DNS address and put it behind Cloudflare. By simple adding your website to Cloudflare isn't enough. You need to [enable Bot Fight Mode](https://developers.cloudflare.com/bots/get-started/free/) to activate this protection.
-If the visitor's IP is suspicious then a CAPTCHA (namely Turnstile) will appear and ask the user to solve the challenge. Note that the visitor will not be able to solve the CAPTCHA if cookies and javascript are disabled in their browser. More about Turnstile check out: [What No One Tells You About Cloudflare Turnstile](https://www.oopspam.com/blog/cloudflare-turnstile).
-
-Cloudflare is a good alternative to reCAPTCHA as it's much lighter than reCAPTCHA.
-
-### Block access to website by country
-
-Once you put your website behind Cloudflare, you have [an option to block countries](https://www.oopspam.com/blog/blocking-countries-from-accessing-your-website-using-cloudflare). Depending from where you are getting spam, you may consider star blocking China and Russia as many spam originates from these countries.
-
-![Blocking Countries in Cloudflare](/blog/assets/posts/cloudflare-custom-rules.png "Blocking Countries in Cloudflare")
 
 ## Final thoughts
 
