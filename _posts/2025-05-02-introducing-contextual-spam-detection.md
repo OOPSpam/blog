@@ -20,7 +20,7 @@ Our standard spam detection is a powerful model trained on up-to-date spam examp
 
 {% include toc.md %}
 
-For the specific use case of forms (especially when less information about the sender is available) Contextual Spam Detection our solution. It relies solely on content in the context of your website’s purpose. For example, if you sell shoes, then your form submissions should be related to footwear. 
+For the specific use case of forms (especially when less information about the sender is available) Contextual Spam Detection our solution. It judges the content against your website’s purpose. For example, if you sell shoes, then your form submissions should be related to footwear. 
 
 There is no country, language, IP, or email blocking. It just takes two parameters:
 
@@ -29,7 +29,7 @@ There is no country, language, IP, or email blocking. It just takes two paramete
 
 ## When to use Contextual Spam Detection?
 
-Use it when you have a substantial message/content field in your forms. While the standard content analysis relies on multiple parameters to determine if a message is spam, the Contextual detection focuses solely on the message and your website's purpose.
+Use it when you have a substantial message/content field in your forms. While the standard content analysis relies on multiple parameters to determine if a message is spam, Contextual detection replaces the standard content model with a check of the message against your website's purpose. IP, email and domain checks still run.
 
 > 📌 Sometimes spam comes from real people with clean IP addresses and email reputations because their devices have been compromised without their knowledge. These random spam messages that have nothing to do with your blog content typically bypass traditional filters. Contextual spam detection effectively blocks these irrelevant messages by evaluating them against your site's purpose.
 
@@ -90,4 +90,4 @@ Contextual Spam Detection is currently [billed](https://www.oopspam.com/#pricing
 
 * This is currently in the beta stage and under development. We welcome your feedback and are happy to answer any questions you may have.
 * Use standard detection methods if your forms don't include content fields.
-* ~~Note that this feature does not consider IP addresses, email addresses, or URL reputation data.~~ With the recent update, all other analyses work, too.
+* ~~Note that this feature does not consider IP addresses, email addresses, or URL reputation data.~~ With a recent update, IP, email and domain checks run alongside Contextual Detection. Only the standard content model is replaced.

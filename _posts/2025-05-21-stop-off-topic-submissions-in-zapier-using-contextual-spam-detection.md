@@ -67,7 +67,7 @@ Just fill in:
 
 There are other advanced options too—like [blocking VPNs](https://www.oopspam.com/blog/how-to-block-ips-from-vpn-and-cloud-providers-in-zapier), limiting by [country](https://www.oopspam.com/blog/blocking-countries-from-accessing-your-website-using-cloudflare), or choosing allowed [languages](https://www.oopspam.com/blog/how-to-automatically-block-spam-form-submissions-in-zapier-based-on-language)—but for contextual detection, the key thing is to make sure your Content and Context fields are mapped.
 
-> **Note:** When Context is provided, IP or email-based spam detection won't work. The detection relies fully on the content-to-context match.
+> **Note:** When Context is provided, the content is judged against your context instead of by the standard content model. IP and email checks still run if you map those fields.
 
 ### **Step 3: Define Your Context**
 

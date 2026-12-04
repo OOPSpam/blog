@@ -144,7 +144,7 @@ When it works, publish the workflow and share the form's production URL. Product
 ## **Fine-Tune the Spam Filter**
 
 * **Change the threshold.** We recommend keeping `spamThreshold` at 3. It catches most spam without flagging real messages. Change it only if you see a pattern in your data table, such as real messages scoring 3.
-* **Add filters.** In the oopspam node, click **Add Field** under **Additional Fields**. The options are **Allowed Languages**, **Allowed Countries**, **Blocked Countries**, **Block Temporary Emails**, **Block VPN, Proxy and Tor**, **Block Data Center IPs**, **Check for Length**, **Content Context**, **Log to Dashboard**, **Source** and **URL Friendly**. Country, VPN and data center rules need the Sender IP. Blocking temporary emails and VPNs suits sign-up and lead forms more than contact forms.
+* **Add filters.** In the oopspam node, click **Add Field** under **Additional Fields**. The options are **Allowed Languages**, **Allowed Countries**, **Blocked Countries**, **Block Temporary Emails**, **Block VPN, Proxy and Tor**, **Block Data Center IPs**, **Check for Length**, **Content Context**, **Log to Dashboard**, **Source** and **URL Friendly**. Content Context checks the message against a description of your business instead of using the standard content model, while the IP and email checks still run. Country, VPN and data center rules need the Sender IP. Blocking temporary emails and VPNs suits sign-up and lead forms more than contact forms.
 * **Report mistakes.** If a real message lands in your data table, or spam reaches your inbox, send it back with the **Report Misdetection** action. You can build a small workflow that reports a row from the `spam_submissions` table.
 
 ## **Use It Beyond n8n Forms**
