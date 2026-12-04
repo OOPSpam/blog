@@ -156,8 +156,6 @@ Blocked orders and registrations show the message you set:
 
 Every blocked submission is logged under *oopspam Anti-Spam > Spam Entries*, so you can review it and report mistakes. From an order's edit screen, you can also use **Block as Spam (oopspam)** to block that customer's email and IP address. See all settings in the [WooCommerce help guide](https://help.oopspam.com/wordpress/woocommerce/).
 
-oopspam is a paid service with a free plan of 40 checks per month for testing.
-
 ## **FAQ**
 
 ### Why am I getting fake orders in WooCommerce?
