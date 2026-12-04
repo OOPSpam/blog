@@ -1,13 +1,13 @@
 ---
 layout: post
-title: 5 ways to stop spam orders and registrations in WooCommerce
+title: 7 Ways to Stop Fake Orders and Card Testing in WooCommerce
 date: 2022-07-20
-last_modified_at: 2026-05-22T02:20:00.000+08:00
+last_modified_at: 2026-12-04T17:30:00.000+04:00
 author: onar
 hub: ecommerce-fraud
 image: /assets/posts/woo-header.png
-description: Learn how to prevent fake orders, spam reviews and registrations
-  with these 5 different methods in WordPress.
+description: "Stop fake orders, card testing, spam sign-ups and fake reviews in
+  WooCommerce with 7 methods, from free built-in settings to a spam filter."
 tags:
   - WordPress
   - WooCommerce
@@ -18,137 +18,175 @@ tags:
 </center>
 <br/>
 
-[WooCommerce](https://woocommerce.com/) is a go-to e-commerce plugin for WordPress. It supports different payment methods including Paypal, Stripe via add-ons, and standard payments like credit cards even cash & check payments. WooCommerce comes with a lot of features for free. You can start selling your products and offer a subscription with multiple currencies out of the box. No surprise WooCommerce is a leading e-commerce solution with [%36.68 market share](https://www.statista.com/statistics/710207/worldwide-ecommerce-platforms-market-share/).
+To stop fake orders and card testing in WooCommerce, start with the free settings WooCommerce already has: turn on checkout rate limiting, turn off guest checkout, sell only to the countries you serve and let only buyers leave reviews. Then add a CAPTCHA that protects the Checkout block, and a spam filter like oopspam (that's us 👋) for the bots and fraudsters that get past those.
 
-> 🚨 New card testing attacks are hitting WooCommerce stores. [Our article](https://www.oopspam.com/blog/card-testing-attacks-a-new-threat-vector-through-woocommerce-block-based-checkout) explains how they exploit checkout pages and [how to block fake orders using Order Attribution fields like Origin and Device Type](https://www.oopspam.com/blog/how-to-stop-failed-orders-with-unknown-origin-in-woocommerce#quick-fix-enable-oopspam-protection-in-woocommerce).
+This guide covers 7 ways to protect your store, starting with the free ones.
 
 {% include toc.md %}
 
-As your store grows, it will attract spammers too. You may already have this issue as this is pretty common to have fake orders. Especially for the stores with high traffic.
+## **Why WooCommerce Stores Get Fake Orders**
 
 ![WooCommerce Fake Orders](/blog/assets/posts/multiple-failed-orders.png "WooCommerce Fake Orders")
 
-## Why do spammers create fake orders?
+Most fake orders come from card testing. Fraudsters buy lists of stolen card numbers and need to know which ones still work, so they run small payments through a store's checkout and watch which get approved. Every attempt creates a failed order, and your payment processor may charge a fee for each one. A high decline rate can also get your merchant account flagged or closed. We've written about [the largest card testing attack we've seen](https://www.oopspam.com/blog/the-larget-card-testing-attack), with 450,000 attempts on one store in a week.
 
-To stop spam orders first we need to understand why spammers decide to create a bunch of fake orders that going to be declined anyway. What benefit do they get from it?
+Many of these bots never open your checkout page. They send orders straight to the WooCommerce Store API, the endpoint the block-based checkout uses, so anything that only runs on the page, like an older CAPTCHA plugin, doesn't see them. We explain how this works in [Card testing attacks: a new threat vector through WooCommerce block-based checkout](https://www.oopspam.com/blog/card-testing-attacks-a-new-threat-vector-through-woocommerce-block-based-checkout).
 
-There are so many reasons why bots (and spammers behind them) would attack your website. One of the most common reasons for spam orders is the card testing attack that we talked about in [GiveWP Donation Form article](https://www.oopspam.com/blog/spam-protection-for-givewp). The card testing attack is a way to check if a stolen credit card is valid or not. This attack can be automated or manual and they tend to target donation forms where there are fewer steps to take to test a stolen card. For this reason, your WooCommerce store needs to at least require user registration to purchase a product.
+Other bots create fake customer accounts or post spam product reviews. Fake accounts fill your customer list and email marketing with junk, and spam reviews hurt the trust your product pages rely on.
 
-Sometimes vulnerability scanners look for a specific security bug in WooCommerce. The spam bots create an order to test certain behavior in the checkout process and hope to discover a bug they are looking for. Before WooCommerce version 4.6.2, [a user reported failed orders in WooCommerce support](https://wordpress.org/support/topic/failed-orders-fake-information/) where an attacker was able to create an account without registration even though *“Allow customers to create an account during checkout”* setting is enabled. [They announced](https://developer.woocommerce.com/2020/11/05/developer-advisory-spam-orders-and-accounts-from-bots/) the bug publicly and released a fix. This is a great example of why you may see many false orders. It's important to keep your WordPress plugins including WooCommerce up-to-date.
+Signs that your store is being targeted:
 
-Besides the above reasons, sometimes fake orders can be simply malicious targeted attacks to harm your business. Usually, spam orders cause chargeback issues, a bad reputation with the payment processors, lost sales (putting a lot of orders and making an item out of stock), and many others.
+* Many failed or pending orders in a short time, often for the same small amount
+* Orders with an unknown origin in WooCommerce's order attribution
+* Many new customer accounts with random names or disposable email addresses
+* Reviews from people who never bought the product
 
-No matter the motive, you need to protect your WooCommerce store before it gets hit by hundred of spam orders. We're going to look into some of the steps you can take to protect yourself from these attacks.
+## **1. Turn On Checkout Rate Limiting**
 
-<center>
-<img loading="lazy"  width="772" style="height: 200px;object-fit: cover;" alt="oopspam illustration" src="/blog/assets/ways-to-stop-spam.png">
-</center>
+WooCommerce has built-in rate limiting for the block-based checkout, but it's off by default. Go to *WooCommerce > Settings > Advanced > Features* and check **Rate limit Checkout**.
 
-## oopspam WordPress plugin
+![WooCommerce Rate limit Checkout setting](/blog/assets/posts/woo/woo-rate-limit-checkout.png "WooCommerce Rate limit Checkout setting")
 
-[oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) (that's us 👋) is one way to stop fake orders and spam registrations on your WooCommerce stores. The plugin works with oopspam API that protects over 3.5M websites daily. While most of the alternatives above are free, OOPSPam API is a paid service. But it does come with free 40/month spam checks for you to test and see the difference.
+According to [WooCommerce's developer documentation](https://developer.woocommerce.com/docs/apis/store-api/rate-limiting/), this allows a maximum of 3 place-order requests per 60 seconds. A real customer rarely needs more than one or two tries, but a card testing bot needs hundreds, so this slows attacks down a lot. It won't stop a bot that spreads its requests over many IP addresses, which is why you'll want the other methods too.
 
-It's likely you have already tried the below options, and they didn't work for you. It could be a [slow website from reCAPTCHA](https://www.oopspam.com/blog/recaptcha-performance-analyses) or overwhelming spam you are still getting despite implementing the below alternatives. These are benefits oopspam has over other alternative:
+A few things to know:
 
-1. Doesn't slow down your website
-2. Keeps your site accessible to all users
-3. Stops both human spammers and bots
+* It only covers the Checkout block. If your store uses the classic shortcode checkout, you'll need a plugin or a rate limiting rule at your host or CDN.
+* If your site is behind Cloudflare or another proxy, make sure WooCommerce reads the visitor's real IP address. Otherwise every visitor looks like the same IP and real customers can get blocked.
 
-On the plugin's settings page, you could also adjust how sensitive you want your spam filter to be. Even keeping the default **Sensitivity level** setting will help you cut down spam to zero.
+## **2. Turn Off Guest Checkout and Open Registration**
 
-![oopspam WordPress Plugin Sensitivity level](https://www.oopspam.com/assets/WP_SensitivyLevel.jpg "oopspam WordPress Plugin Sensitivity level")
+Bots prefer stores where they can place an order without an account. Requiring an account adds a step for them and gives you an email address to block when an attack starts.
 
-In addition, the plugin allows you to set up a filter to accept orders only from [certain countries](https://www.oopspam.com/blog/how-to-block-countries-in-woocommerce-order-registration) and languages (for WooCommerce reviews). Country blocking is similar to WooCommerce's *Selling location(s)* settings, however, oopspam applies this restriction across the website including product reviews, registration, and orders. As additional protection, the oopspam WordPress plugin also adds a honeypot field to all forms so you don't have to install another plugin.
+Go to *WooCommerce > Settings > Accounts & Privacy* and uncheck **Enable guest checkout**. Check **Enable log-in during checkout** so returning customers can sign in, and under **Allow customers to create an account**, check **During checkout** so new customers can register as they order.
 
-![oopspam WordPress Plugin country & language restrictions](https://www.oopspam.com/assets/country-language-filter.png "oopspam WordPress Plugin country & language restrictions")
+![WooCommerce guest checkout settings](/blog/assets/posts/woo/woo-guest-checkout-settings.png "WooCommerce guest checkout settings")
 
-> ✨ Since then, we have also added the **Block messages from these countries** feature.
+This adds friction for real customers too, so weigh it against your conversion rate. Many stores turn guest checkout off during an attack and back on once it's under control.
 
-![oopspam WordPress Plugin block countries](https://www.oopspam.com/blog/assets/wp-block-countries.png "oopspam WordPress Plugin block countries")
+WordPress has its own registration form, separate from WooCommerce's. If you don't use it, go to *Settings > General* and uncheck **Anyone can register**. This doesn't affect WooCommerce account registration.
 
-Unlike other premium solutions, oopspam is privacy-friendly. We don't store, share your data, or use cookies. All the rejected spam logs are stored in your local WordPress database and can be viewed under *Form Spam Entires* settings.
+![WordPress Anyone can register setting](/blog/assets/posts/woo/wordpress-settings-anyone-can-register.png "WordPress Anyone can register setting")
 
-Here are a few steps to activate spam protection for the WooCommerce-based store:
+Bots can still create an account during checkout, since all it takes is an email address, so this works best together with the methods below.
 
-1. [Subscribe to get an API key](https://app.oopspam.com/Identity/Account/Register) then copy-paste the API key to the plugin's appropriate field under **Settings->oopspam Anti-Spam** on your WordPress Admin Dashboard.
+## **3. Sell and Ship Only to the Countries You Serve**
 
-   > ℹ️ Make sure to select oopspam Dashboard on the setting page
-2. If you have WooCommerce installed then a special section will appear on the oopspam Anti-Spam plugin's settings page.
+If you only sell in a few countries, this is one of the easiest ways to cut fake orders. Go to *WooCommerce > Settings > General* and use **Selling location(s)** and **Shipping location(s)**.
 
-   ![oopspam Anti-Spam WordPress Plugin Settings](/blog/assets/posts/woo/OOPSpam-WooCommerce-Settings.png "oopspam Anti-Spam WordPress Plugin Settings")
-3. On this page, you need to activate the spam filter for WooCommerce by checking the **Activate Spam Protection** checkbox. You don't have to do anything on your form. Once you activate spam protection on the oopspam plugin settings, you are good to go.
-4. Don't forget to enter a short message to display when a spam order or registration is detected.
+![WooCommerce Selling Location setting](/blog/assets/posts/woo/WooCommerce-Selling-Location.png "WooCommerce Selling Location setting")
 
-<center>
-<img loading="lazy"  width="" alt="oopspam detected spam on WooCommerce registration" src="/blog/assets/posts/woo/OOPSpam-WooCommerce-Spam-Account.png">
-</center>
+In the example above, the store sells and ships only to the US and Canada. If you sell worldwide, choose **Sell to all countries, except for…** and add the countries your fake orders come from.
+
+These settings only check the billing and shipping country the customer enters, which a bot can fill in with anything. To block by the visitor's actual IP location, see [how to block countries in WooCommerce orders and registrations](https://www.oopspam.com/blog/how-to-block-countries-in-woocommerce-order-registration).
+
+## **4. Let Only Verified Owners Leave Reviews**
+
+Spam reviews are easy to stop with a built-in setting. Go to *WooCommerce > Settings > Products > Reviews* and check **Reviews can only be left by "verified owners"**. Only logged-in customers who bought the product can then leave a review.
+
+![WooCommerce verified owner reviews setting](/blog/assets/posts/woo/woo-verified-owner-reviews.png "WooCommerce verified owner reviews setting")
+
+This setting is off by default. If you want reviews from people who haven't bought from you, leave it off and filter review spam with a spam filter instead.
+
+## **5. Use Your Payment Gateway's Fraud Tools**
+
+Your payment gateway sees every card attempt, so it can stop fraud that your store can't. Most gateways have fraud tools you only need to turn on:
+
+* Stripe Radar scores each payment and blocks the riskiest ones. You can add your own rules, for example to block payments where the card's country doesn't match the IP address.
+* WooPayments includes fraud protection rules you can adjust in its settings.
+* 3D Secure asks the cardholder to confirm the payment with their bank, which stolen card numbers usually can't pass.
+* AVS and CVC checks decline payments where the address or security code doesn't match.
+
+Gateway tools act after the order is created, though. You'll still get the failed orders and may pay a fee for each declined attempt, so it's better to block bots before they reach the payment step.
+
+## **6. Add a CAPTCHA or Honeypot That Supports the Checkout Block**
+
+WooCommerce doesn't include a CAPTCHA or honeypot field, so you'll need a plugin. The free options are:
+
+* [hCaptcha for WordPress](https://wordpress.org/plugins/hcaptcha-for-forms-and-more/), which supports WooCommerce checkout, login, registration and reviews
+* A Cloudflare Turnstile plugin with WooCommerce support
+* A paid reCAPTCHA extension from the WooCommerce Marketplace
+
+![WooCommerce reCAPTCHA](/blog/assets/posts/woo/WooCommerce-reCaptcha.png "WooCommerce reCAPTCHA")
+
+Before you pick one, check that it protects the Checkout block and the Store API, not just the checkout page. WooCommerce has warned that older CAPTCHA plugins only protected the page, so bots sending orders directly to the Store API skip them.
+
+CAPTCHAs stop simple bots, but advanced bots and paid CAPTCHA-solving services can [bypass them](https://www.oopspam.com/blog/bypassing-captcha). They also add a step for real customers and [can slow down your site](https://www.oopspam.com/blog/recaptcha-performance-analyses). Read more about the trade-offs in [What No One Tells You About Cloudflare Turnstile](https://www.oopspam.com/blog/cloudflare-turnstile).
+
+![hCaptcha example](/blog/assets/posts/bypassing-captcha/hCaptcha.png "hCaptcha example")
+
+A honeypot is a hidden field that people can't see but bots fill in. It's invisible to customers, but many bots now skip hidden fields. Learn more about [how honeypots work and when they fail](https://www.oopspam.com/blog/honeypot-spam-protection-for-wordpress-how-it-works-when-it-fails-and-better-alternatives).
+
+## **7. Use oopspam to Block Fake Orders and Card Testing**
+
+If you still get fake orders after the steps above, the [oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) checks every order, registration and login before it reaches your store. It works without a CAPTCHA, so customers don't notice it. It protects both the classic and block-based checkout, including orders sent straight to the Store API and the REST API.
+
+Besides scoring each submission's content, email and IP address, the plugin has WooCommerce-specific checks you can turn on:
+
+* **Block orders from unknown origin**: blocks orders with no [order attribution](https://www.oopspam.com/blog/how-to-stop-failed-orders-with-unknown-origin-in-woocommerce), a common sign of bots. You can apply it to specific payment methods only.
+* **Max failed payment attempts per IP**: stops card testing from one IP address after a set number of failed payments.
+* **Block repeated same-amount orders**: catches bots testing cards with the same amount over and over.
+* **Block orders with specific total amounts**: blocks the [exact amounts](https://www.oopspam.com/blog/how-to-block-specific-order-amounts-in-woocommerce) attackers use.
+* **Block orders with specific billing addresses**: blocks [addresses from past attacks](https://www.oopspam.com/blog/how-to-block-orders-by-billing-address-in-woocommerce).
+* **Minimum session page views** and **Require valid device type**: block bots that go straight to checkout or don't identify their device. Like the unknown origin check, both need WooCommerce's Order Attribution feature turned on.
+* **Enable honeypot protection**: adds a hidden field to registration, login and checkout.
+* **Disable WooCommerce checkout via REST API**: blocks orders that bots send through the REST API instead of your checkout.
+
+Returning customers with completed orders skip the amount, billing address and same-amount checks, so your regular buyers aren't blocked.
+
+![Block Unknown Origin orders in WooCommerce](/blog/assets/posts/block-unknown-order-woo.png "Block Unknown Origin orders in WooCommerce")
+
+You can also allow orders only from certain countries, block countries by IP address, and block [VPNs and data center IPs](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-traffic-in-your-woocommerce-shop).
+
+To set it up:
+
+1. Install and activate the oopspam Anti-Spam plugin from *Plugins > Add New Plugin*.
+2. [Create an oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard. Go to *oopspam Anti-Spam > Settings*, paste the key into **My API Key** and select **oopspam Dashboard** as the key source.
+3. Scroll to the WooCommerce section, check **Activate Spam Protection** and turn on the checks you need.
+4. Enter the **WooCommerce Spam Order & Registration Message** shown when an order or registration is blocked, then save.
+
+![oopspam WooCommerce settings](/blog/assets/posts/woo/oopspam-woo-settings-2026.png "oopspam WooCommerce settings")
+
+Blocked orders and registrations show the message you set:
 
 <center>
 <img loading="lazy"  width="" alt="oopspam detected spam on WooCommerce checkout form" src="/blog/assets/posts/woo/OOPSpam-WooCommerce-Spam-Checkout.png">
 </center>
 <br/>
 
-### Blocking orders from Unknown origin in Woo
+Every blocked submission is logged under *oopspam Anti-Spam > Spam Entries*, so you can review it and report mistakes. From an order's edit screen, you can also use **Block as Spam (oopspam)** to block that customer's email and IP address. See all settings in the [WooCommerce help guide](https://help.oopspam.com/wordpress/woocommerce/).
 
-If you have origin tracking enabled, you can use oopspam to [block all orders with an unknown origin](https://www.oopspam.com/blog/how-to-stop-failed-orders-with-unknown-origin-in-woocommerce) attribute. This will effectively stop spam you receive from bots with just one click. In the plugin settings, enable the **Block orders from unknown origin setting**. That is all.
+oopspam is a paid service with a free plan of 40 checks per month for testing.
 
-![Block Unknown Origin orders in WooCommerce](/blog/assets/posts/block-unknown-order-woo.png "Block Unknown Origin orders in WooCommerce")
+## **FAQ**
 
-## Configure user registration
+### Why am I getting fake orders in WooCommerce?
 
-As pointed out above, spammers are more likely to spam your store if allow they to buy without registration and leave anonymize reviews. WordPress and WooCommerce plugins come with a built-in configuration that allows you to prevent visitors from buying your product without registration. Both WordPress and WooCommerce have registration flow and they are separated. Disable WordPress registration if you don't need it. Disabling it will NOT affect your WooCommerce account registration.
+Most fake orders come from card testing: bots checking whether stolen card numbers work by running small payments through your checkout. Others are bots creating fake accounts, testing your checkout for vulnerabilities, or targeting a competitor's store.
 
-In your WordPress dashboard visit *Settings -> General -> Membership* and uncheck **Anyone can register**. This will effectively prevent spam WP user registration.
+### How do I know if my store is under a card testing attack?
 
-![WordPress Any can register setting](/blog/assets/posts/woo/wordpress-settings-anyone-can-register.png "WordPress Any can register setting")
+Look for many failed or pending orders in a short time, often for the same small amount, from guest customers with random names. Your payment gateway dashboard will usually show a spike in declined payments too.
 
-Time to require registration for the store purchases so that bots cannot create spam orders without registration. This allows us to track who created fake orders and block them. Visit *WooCommerce -> Settings -> Guess Checkout* and uncheck **Allow customers to place orders without an account** and check **Allow customers to log into an existing account during checkout**.
+### Does WooCommerce have built-in spam protection?
 
-![WooCommerce Guest Checkout](/blog/assets/posts/woo/WooCommerce-Guest-Checkout.png "WooCommerce Guest Checkout")
+Partly. WooCommerce has checkout rate limiting for the Checkout block, guest checkout and country settings, and a verified-owner option for reviews. It doesn't include a CAPTCHA, honeypot or spam filter, so you'll need a plugin for those.
 
-This is a basic configuration you could to prevent some bots. However, many bots can create accounts during the checkout because all it takes is to fill the email field in the checkout form. The main goal here is to capture and track the spammers' email addresses and block them.
+### Will a CAPTCHA stop card testing?
 
-## Block countries
+It helps against simple bots, but only if it protects the Checkout block and Store API. Bots that send orders directly to the API skip CAPTCHAs that only run on the checkout page, and paid solving services can get past most CAPTCHAs.
 
-This is perhaps the easiest way to prevent spam orders. WooCommerce comes with two powerful features that allow you to block countries. These are *Selling location(s)* and *Shipping location(s)* settings.
+### Should I disable guest checkout?
 
-![WooCommerce Selling Location setting](/blog/assets/posts/woo/WooCommerce-Selling-Location.png "WooCommerce Selling Location setting")
+If you're under attack, yes, at least until it stops. Requiring an account slows bots down and gives you an email address to block. If guest checkout matters for your conversion rate, keep it on and rely on rate limiting and a spam filter instead.
 
-These features are a great fit for the store that serves a certain area. In the above example, we choose to sell only in US and Canada and ship only to these selected countries. Using just these two settings you could eliminate most of your fake orders. Besides the *Selling to specific countries* option, *Selling location(s)* setting has *Sell to all countries, except for ...* which is another useful way to open your store to all countries but only block the spammers' location. Once you start getting fraudulent orders, check the source countries of bots and add them under this setting.
+## **Final Thoughts**
 
-## Honeypot
-
-[We wrote](https://www.oopspam.com/blog/ways-to-stop-spam#honeypot-filter-spam-with-a-hidden-field) extensively about the honeypot technique and how it works. While it's not as effective as it used to be, it still prevents some bots from spamming your store. Unfortunately, WooCommerce doesn't support honeypot, so you need to use a third-party plugin. There is [a free plugin; WooCommerce Honey Pot Anti Spam](https://wordpress.org/plugins/woo-honey-pot-anti-spam/) that adds the honeypot field to your WooCommerce Login and Registration forms. If you haven't heard about the honeypot field, it is a simple hidden field in your form. As it's hidden from regular users, they will not able to fill it but this isn't true for bots. Some bots fill every possible field in the registration/login form regardless hidden or visible. The honeypot technic relays on the fact that only bots will fill the hidden field and this is how it catches bots.
-
-Using the honeypot method with the WooCommerce store is effective, especially when you just started getting spammed. It's better to use this with another method for maximum protection.
-
-## reCAPTCHA & hCAPTCHA
-
-Just like the honeypot, WooCommerce doesn't support reCAPTCHA. Surprisingly, WooCommerce doesn't offer these free spam protection measurements. However, you can add reCAPTCHA to your store through [WooCommerce extension store](https://woocommerce.com/products/). There are a couple of reCAPTCHA solutions available. [reCaptcha for WooCommerce](https://woocommerce.com/products/recaptcha-for-woocommerce/) seems to be the most popular extension. While reCAPTCHA itself is a free solution, the extension isn't. As of now, it's $29/year. The extension supports both reCAPTCHA versions 2 and 3.
-
-### Should I set up v2 or v3?
-
-v3 came after many people complained about accessibility and usability issues with v2. v2 asks visitors to solve a challenge before submitting a form. To address this issue, Google removed the "challenge" part of reCAPTCHA. As a result, with v3, users don't solve any challenges. Instead, it tracks the user's behavior on your website and scores the user from 0 (bot) to 1 (human). It is up to the website owner to determine the threshold.
-
-![WooCommerce reCAPTCHA](/blog/assets/posts/woo/WooCommerce-reCaptcha.png "WooCommerce reCAPTCHA")
-
-### hCAPTCHA
-
-If you are looking for a free and privacy-friendly alternative to reCAPTCHA then hCAPTCHA is your solution. There is a free [hCaptcha for WordPress](https://wordpress.org/plugins/hcaptcha-for-forms-and-more/) plugin that supports WooCommerce too.
-
-![hCaptcha example](/blog/assets/posts/bypassing-captcha/hCaptcha.png "hCaptcha example")
-
-Many people are happy with reCAPTCHA and hCAPTCHA. They are effective against simple bots, however, advanced bots can still [bypass CAPTCHA solutions](https://www.oopspam.com/blog/bypassing-captcha). There are also "captcha farms" (e.g 2Captcha) where people get paid to solve reCAPTCHA and hCAPTCHA as low as 0.25 cents. It may also [slow down your website](https://www.oopspam.com/blog/recaptcha-performance-analyses) as it loads extra js files into your website.
-
-## Final thoughts
-
-All websites eventually get hit by spammers. As a store grows and gets more traffic it attracts more serious spammers with advanced bots. Both honeypot and CAPTCHA solutions will protect your website to a certain degree but they are not enough for targeted spam attacks, manual spam, and sophisticated bots. I hope this article helped you find a solution to your spam problem.
-
-That is all! Go on and create your forms.
-
-Happy spam-free day!
+Start with the free WooCommerce settings: rate limiting, account and country settings, and verified-owner reviews. Turn on your payment gateway's fraud tools, and add a CAPTCHA that protects the Checkout block if you're fine with the extra step. If fake orders still get through, a spam filter like oopspam blocks them before they reach your payment processor.
 
 ## Related guides
 
-- [WooCommerce vs SureCart: Which Plugin Should You Use?](https://www.oopspam.com/blog/woocommerce-vs-surecart-which-plugin-should-you-use)
+- [How to Stop Failed Orders with Unknown Origin in WooCommerce](https://www.oopspam.com/blog/how-to-stop-failed-orders-with-unknown-origin-in-woocommerce)
 - [How to Block Orders by Billing Address in WooCommerce](https://www.oopspam.com/blog/how-to-block-orders-by-billing-address-in-woocommerce)
+- [How to Block Countries in WooCommerce Orders and Registrations](https://www.oopspam.com/blog/how-to-block-countries-in-woocommerce-order-registration)
+- [WooCommerce vs SureCart: Which Plugin Should You Use?](https://www.oopspam.com/blog/woocommerce-vs-surecart-which-plugin-should-you-use)
