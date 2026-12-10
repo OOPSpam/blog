@@ -12,6 +12,11 @@ tags:
   - WordPress
   - WooCommerce
   - card_testing
+video:
+  id: aUte00oZQTg
+  title: How to Stop Fake Orders and Card Testing in WooCommerce
+  description: "Stop card testing in WooCommerce with checkout rate limiting, guest checkout, selling locations, verified-owner reviews, Cloudflare Turnstile and oopspam."
+  upload_date: 2026-12-10T12:00:00+04:00
 ---
 <center>
 <img loading="lazy"  width="772" alt="WooCommerce website screenshot" src="/blog/assets/posts/woo/woo.png">
@@ -21,6 +26,12 @@ tags:
 To stop fake orders and card testing in WooCommerce, start with the free settings WooCommerce already has: turn on checkout rate limiting, turn off guest checkout, sell only to the countries you serve and let only buyers leave reviews. Then add a CAPTCHA that protects the Checkout block, and a spam filter like oopspam (that's us 👋) for the bots and fraudsters that get past those.
 
 This guide covers 7 ways to protect your store, starting with the free ones.
+
+Prefer to watch? This video walks through six of them, from the free WooCommerce settings to Cloudflare Turnstile and oopspam. Payment gateway fraud tools are covered below.
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;margin:1.5rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/aUte00oZQTg" title="How to Stop Fake Orders and Card Testing in WooCommerce" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 {% include toc.md %}
 
