@@ -6,7 +6,7 @@ last_modified_at: 2026-01-06T11:36:00.000+08:00
 author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/header_elementor.jpg
-description: Elementor Forms lack native country blocking, use oopspam for
+description: Elementor Forms lack native country blocking, use Oopspam for
   advanced form filtering or apply site-wide blocks with Elementor Hosting or
   Cloudflare.
 tags:
@@ -18,24 +18,24 @@ tags:
 
 Getting spam or unwanted traffic from specific countries? If you're using [Elementor Forms](https://elementor.com/pages/form-builder/), there are two ways to block form submissions based on visitor location, even though Elementor doesn’t offer built-in geoblocking on its forms alone. In this guide, we’ll walk you through both:
 
-* Blocking form spam using oopspam Anti-Spam
+* Blocking form spam using Oopspam Anti-Spam
 * Blocking entire countries using Cloudflare or Elementor Hosting’s built-in traffic controls
 
 Let’s go through both methods step-by-step.
 
-## **1. Block Countries in Elementor Forms Using oopspam**
+## **1. Block Countries in Elementor Forms Using Oopspam**
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-If your Elementor forms are getting spammed, especially from certain countries, **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) is the easiest and most precise solution. It adds reliable spam filtering, [country-based blocking](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide), and [submission logs](https://help.oopspam.com/wordpress/form-entries/) without affecting your website’s accessibility.
+If your Elementor forms are getting spammed, especially from certain countries, **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) is the easiest and most precise solution. It adds reliable spam filtering, [country-based blocking](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide), and [submission logs](https://help.oopspam.com/wordpress/form-entries/) without affecting your website’s accessibility.
 
 ### **Does Elementor Support Native Country Filtering?**
 
 No, Elementor Forms do not include a built-in country or IP blocking feature. That means you’ll need an external anti-spam plugin to filter form submissions based on location.
 
-### **Why oopspam Works Great With Elementor Forms**
+### **Why Oopspam Works Great With Elementor Forms**
 
-Once **[oopspam](https://www.oopspam.com/)** is activated, it works in the background to scan every form submission before it reaches your inbox. You get:
+Once **[Oopspam](https://www.oopspam.com/)** is activated, it works in the background to scan every form submission before it reaches your inbox. You get:
 
 * **Country Filtering** – Block or allow form entries from specific countries.
 * **Language Filtering** – Exclude spam in specific languages.
@@ -44,13 +44,13 @@ Once **[oopspam](https://www.oopspam.com/)** is activated, it works in the backg
 * **Rate Limiting** – [Limit how often](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-elementor-forms) your form can be submitted.
 * **Submission Logs** – Review blocked vs. accepted entries in real time.
 
-### **How to Set Up oopspam with Elementor**
+### **How to Set Up Oopspam with Elementor**
 
-#### **Step 1: Install the oopspam Plugin**
+#### **Step 1: Install the Oopspam Plugin**
 
-From your WordPress Dashboard, go to **Plugins > Add New**, search for **“oopspam Anti-Spam”**, then install and activate it.
+From your WordPress Dashboard, go to **Plugins > Add New**, search for **“Oopspam Anti-Spam”**, then install and activate it.
 
-![oopspam dashboard displaying API usage, average response time, and API key.](/blog/assets/posts/oopspam-dashboard-api.png "oopspam Dashboard")
+![Oopspam dashboard displaying API usage, average response time, and API key.](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam Dashboard")
 
 Create an account on [oopspam.com](https://app.oopspam.com/Identity/Account/Register) and **generate your API key**.
 
@@ -58,7 +58,7 @@ Create an account on [oopspam.com](https://app.oopspam.com/Identity/Account/Regi
 
 ![Connect Your API Key](/blog/assets/posts/oopspam-api-key.png "Connect Your API Key")
 
-Back in your WordPress admin, go to **oopspam Anti-Spam > Settings**, and **paste the API key** into the designated field.
+Back in your WordPress admin, go to **Oopspam Anti-Spam > Settings**, and **paste the API key** into the designated field.
 
 #### **Step 3: Enable Elementor Support**
 
@@ -66,7 +66,7 @@ Scroll to the **Elementor Forms** section in the plugin settings and **activate 
 
 ![Activate spam protection in Elementor Forms](/blog/assets/posts/elementor-spam-protection-settings.png "Activate spam protection in Elementor Forms")
 
-Once activated, all Elementor Forms on your site will start [filtering submissions](https://www.oopspam.com/blog/spam-protection-for-elementor-forms) based on your oopspam rules.
+Once activated, all Elementor Forms on your site will start [filtering submissions](https://www.oopspam.com/blog/spam-protection-for-elementor-forms) based on your Oopspam rules.
 
 #### **Step 4: Block Countries**
 
@@ -84,7 +84,7 @@ That’s it! Spammy form entries from restricted countries will be filtered sile
 
 ### **Review Blocked Submissions from Elementor**
 
-With oopspam, you’ll always know what’s been filtered and why. You can check:
+With Oopspam, you’ll always know what’s been filtered and why. You can check:
 
 * Submission content
 * IP address
@@ -94,13 +94,13 @@ With oopspam, you’ll always know what’s been filtered and why. You can check
 
 Access this via:
 
-* WordPress Admin > oopspam > Form Spam Entries / Form Ham Entries
+* WordPress Admin > Oopspam > Form Spam Entries / Form Ham Entries
 
 ![Form Spam Entries / Form Ham Entries](/blog/assets/posts/form-spam-entries-oopspam.png "Form Spam Entries / Form Ham Entries")
 
-* oopspam Dashboard (for enhanced filtering and export)
+* Oopspam Dashboard (for enhanced filtering and export)
 
-![oopspam Dashboard logs](/blog/assets/posts/screenshot-1.png "oopspam Dashboard logs")
+![Oopspam Dashboard logs](/blog/assets/posts/screenshot-1.png "Oopspam Dashboard logs")
 
 This gives you clarity and control, especially helpful if you’re trying to fine-tune [Elementor forms spam filters](https://www.oopspam.com/blog/elementor-forms-block-user) or rescue false positives.
 
@@ -199,7 +199,7 @@ Steps:
       <td>Geoblocking for security or business restrictions</td>
     </tr>
     <tr>
-      <td>oopspam Plugin</td>
+      <td>Oopspam Plugin</td>
       <td>Form submissions only</td>
       <td>Spam filtering and per-form country blocking</td>
     </tr>
@@ -213,8 +213,8 @@ Steps:
 
 ## **Final thoughts**
 
-Elementor Forms don’t offer native country filtering but you’re not stuck. With oopspam Anti-Spam, you get advanced, form-level spam protection and region-based filtering without blocking legitimate traffic to your site.
+Elementor Forms don’t offer native country filtering but you’re not stuck. With Oopspam Anti-Spam, you get advanced, form-level spam protection and region-based filtering without blocking legitimate traffic to your site.
 
 Pair it with Elementor Hosting's built-in geoblocking or Cloudflare rules if you need stricter site-wide controls.
 
-Need help setting this up? You can check oopspam’s [documentation](https://www.oopspam.com/help), or [contact our team](https://www.oopspam.com/#contact) anytime.
+Need help setting this up? You can check Oopspam’s [documentation](https://www.oopspam.com/help), or [contact our team](https://www.oopspam.com/#contact) anytime.

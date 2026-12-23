@@ -6,12 +6,12 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_metabox_vpn_dc.png
 description: Block VPN and data center IP submissions on Meta Box Frontend
-  Submission forms with oopspam's IP Filtering or Cloudflare rules.
+  Submission forms with Oopspam's IP Filtering or Cloudflare rules.
 tags:
   - Meta Box
   - Cloudflare
 ---
-Meta Box has no setting to block VPN or data center IP addresses. The fastest fix is the oopspam Anti-Spam plugin (that's us 👋). Install it, turn on Meta Box Frontend Submission protection, then enable **Block Cloud Providers** and, if needed, **Block VPNs** in the **IP Filtering** tab. For a manual, network-level option, create Cloudflare custom rules that block hosting provider ASNs and Tor traffic.
+Meta Box has no setting to block VPN or data center IP addresses. The fastest fix is the Oopspam Anti-Spam plugin (that's us 👋). Install it, turn on Meta Box Frontend Submission protection, then enable **Block Cloud Providers** and, if needed, **Block VPNs** in the **IP Filtering** tab. For a manual, network-level option, create Cloudflare custom rules that block hosting provider ASNs and Tor traffic.
 
 ## **Why VPN and Data Center IPs Are a Problem for Meta Box Forms**
 
@@ -26,21 +26,21 @@ Meta Box doesn't check where a submission comes from. Blocking by IP origin clos
 
 > Not sure where a suspicious IP comes from? Paste it into [IP Reputation Check](https://ipreputationcheck.com/) to see if it belongs to a VPN or data center.
 
-## **Method 1: Block VPN and Cloud IPs with oopspam**
+## **Method 1: Block VPN and Cloud IPs with Oopspam**
 
-The [oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Meta Box Frontend Submission natively. It checks every submission on the server before Meta Box saves it. There is no [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives) and no change to your field groups.
+The [Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Meta Box Frontend Submission natively. It checks every submission on the server before Meta Box saves it. There is no [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives) and no change to your field groups.
 
 ### **Step 1: Install the Plugin**
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
 ### **Step 2: Add Your API Key**
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. In WordPress, go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. In WordPress, go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
@@ -63,7 +63,7 @@ Click **Save Changes**.
 
 ### **Step 5: Turn On Trust Proxy Headers (If You Use Cloudflare or Another Proxy)**
 
-IP filtering only works if oopspam sees the visitor's real IP address. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers**.
+IP filtering only works if Oopspam sees the visitor's real IP address. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers**.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
@@ -108,7 +108,7 @@ If your site runs behind [Cloudflare](https://www.cloudflare.com/), you can bloc
 
 This rule applies to your whole site. To scope it to your form, add the path the form posts to. Where that is depends on how the form submits:
 
-* **With Ajax on** (needed for oopspam's spam message), the form posts to `/wp-admin/admin-ajax.php`.
+* **With Ajax on** (needed for Oopspam's spam message), the form posts to `/wp-admin/admin-ajax.php`.
 * **With Ajax off**, the form posts back to the page it sits on, for example `/submit-listing/`.
 
 For an Ajax form, wrap the conditions in parentheses and add the path:
@@ -134,9 +134,9 @@ Three things to know:
 * **Rule limits.** Cloudflare's Free plan allows only five custom rules.
 * **False positives.** Some legitimate businesses route traffic through cloud servers.
 
-Cloudflare works best alongside oopspam, not instead of it. See Cloudflare's [custom rules documentation](https://developers.cloudflare.com/waf/custom-rules/) for more options.
+Cloudflare works best alongside Oopspam, not instead of it. See Cloudflare's [custom rules documentation](https://developers.cloudflare.com/waf/custom-rules/) for more options.
 
-## **oopspam vs Cloudflare: Quick Comparison**
+## **Oopspam vs Cloudflare: Quick Comparison**
 
 <style>
   table {
@@ -166,7 +166,7 @@ Cloudflare works best alongside oopspam, not instead of it. See Cloudflare's [cu
   <thead>
     <tr>
       <th></th>
-      <th>oopspam</th>
+      <th>Oopspam</th>
       <th>Cloudflare</th>
     </tr>
   </thead>
@@ -184,7 +184,7 @@ Cloudflare works best alongside oopspam, not instead of it. See Cloudflare's [cu
 
 ### **Does Meta Box block VPNs on its own?**
 
-No. Meta Box doesn't check whether a submission comes from a VPN or data center. Use oopspam or Cloudflare for that.
+No. Meta Box doesn't check whether a submission comes from a VPN or data center. Use Oopspam or Cloudflare for that.
 
 ### **Will blocking VPNs stop real visitors?**
 
@@ -192,7 +192,7 @@ It can. Some people use a VPN for privacy or work. Start with Block Cloud Provid
 
 ### **Does IP filtering work if my site uses Cloudflare?**
 
-Yes, as long as you turn on **Trust proxy headers** in oopspam's **Misc** tab. Otherwise oopspam sees Cloudflare's IP address instead of the visitor's.
+Yes, as long as you turn on **Trust proxy headers** in Oopspam's **Misc** tab. Otherwise Oopspam sees Cloudflare's IP address instead of the visitor's.
 
 ### **Why does a blocked visitor see a 404 page?**
 
@@ -200,7 +200,7 @@ The form isn't using Ajax. Turn on **Enable ajax submission** in the Submission 
 
 ## **Final Thoughts**
 
-Bots that spam Meta Box frontend forms mostly run on cloud servers and VPNs. oopspam blocks both with two toggles and no rule upkeep. Cloudflare adds a network-level layer for technical teams. Use one, or both for full coverage.
+Bots that spam Meta Box frontend forms mostly run on cloud servers and VPNs. Oopspam blocks both with two toggles and no rule upkeep. Cloudflare adds a network-level layer for technical teams. Use one, or both for full coverage.
 
 ## Related guides
 

@@ -6,7 +6,7 @@ author: chazie
 hub: automation
 image: /assets/posts/header.png
 description: Cut Zapier costs by blocking spam at the source. Learn to filter
-  contact form spam, save tasks, and streamline your workflows with oopspam.
+  contact form spam, save tasks, and streamline your workflows with Oopspam.
 tags:
   - Zapier
   - Contact Forms
@@ -39,9 +39,9 @@ Spam submissions can be blocked before they even reach your automation workflows
 * **Accurate Data:** Only genuine submissions are added to your database, ensuring clean, actionable insights.
 * **Cost Reduction:** Less spam means fewer tasks, which translates into significant cost savings.
 
-Combining these tools with an advanced spam filter like oopspam creates a robust system that stops spam in its tracks. This not only protects your workflows but also significantly reduces costs.
+Combining these tools with an advanced spam filter like Oopspam creates a robust system that stops spam in its tracks. This not only protects your workflows but also significantly reduces costs.
 
-Let’s break down how oopspam can help you achieve these results.
+Let’s break down how Oopspam can help you achieve these results.
 
 ## Implementing Form-Level Spam Prevention
 
@@ -58,13 +58,13 @@ CAPTCHA tools, such as [Google reCAPTCHA or hCaptcha](https://www.oopspam.com/co
 
 ### 2. Leverage WordPress Anti-Spam Plugins
 
-For WordPress users, anti-spam plugins offer seamless integration and robust protection against spam submissions. One such solution is the **oopspam Anti-Spam** plugin.
+For WordPress users, anti-spam plugins offer seamless integration and robust protection against spam submissions. One such solution is the **Oopspam Anti-Spam** plugin.
 
-#### Introducing oopspam Anti-Spam Plugin
+#### Introducing Oopspam Anti-Spam Plugin
 
-![oopspam Anti-Spam featuring the tagline "Automate your Spam and Abuse Detection" with logos of Webflow, bettermode, and readme, indicating companies that use the service.](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam - Automate Spam and Abuse Detection")
+![Oopspam Anti-Spam featuring the tagline "Automate your Spam and Abuse Detection" with logos of Webflow, bettermode, and readme, indicating companies that use the service.](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam - Automate Spam and Abuse Detection")
 
-The [oopspam Anti-Spam plugin](https://wordpress.org/plugins/oopspam-anti-spam/) is a modern spam filter that employs machine learning to analyze messages, checking each submission against an extensive database of over 500 million IPs and emails to effectively detect and block spam. It utilizes the [oopspam API](https://www.oopspam.com/docs/#introduction), which protects over 3.5 million websites daily.
+The [Oopspam Anti-Spam plugin](https://wordpress.org/plugins/oopspam-anti-spam/) is a modern spam filter that employs machine learning to analyze messages, checking each submission against an extensive database of over 500 million IPs and emails to effectively detect and block spam. It utilizes the [Oopspam API](https://www.oopspam.com/docs/#introduction), which protects over 3.5 million websites daily.
 
 **Key Features:**
 
@@ -88,77 +88,77 @@ The plugin is compatible with a wide range of form and comment solutions, includ
 * Contact Form 7
 * And [many more](https://wordpress.org/plugins/oopspam-anti-spam/).
 
-This broad compatibility ensures that you can integrate oopspam Anti-Spam into your existing workflows without hassle.
+This broad compatibility ensures that you can integrate Oopspam Anti-Spam into your existing workflows without hassle.
 
 #### Implementation Steps
 
-![oopspam general settings page showing API key input and sensitivity level adjustment.](/blog/assets/posts/oopspam-general-settings-page.png "oopspam General Settings Page")
+![Oopspam general settings page showing API key input and sensitivity level adjustment.](/blog/assets/posts/oopspam-general-settings-page.png "Oopspam General Settings Page")
 
 **1. Installation**
 
 * Navigate to the Plugins section in your WordPress dashboard.
-* Click on "**Add New**" and search for "**oopspam Anti-Spam**."
+* Click on "**Add New**" and search for "**Oopspam Anti-Spam**."
 * Install and activate the plugin.
 
 **2. Configuration**
 
-* Obtain an **oopspam API** key by registering on the official website.
-* Go to **Settings** > **oopspam Anti-Spam** in your WordPress dashboard.
+* Obtain an **Oopspam API** key by registering on the official website.
+* Go to **Settings** > **Oopspam Anti-Spam** in your WordPress dashboard.
 * Enter your **API key** and configure the settings according to your preferences, such as adjusting the spam filtering sensitivity and setting up country or language restrictions.
 
 **3. Integration with Forms**
 
 ![Elementor Forms settings with spam protection activated.](/blog/assets/posts/forms-spam-protection-settings.png "Elementor Forms Spam Protection Settings")
 
-* Ensure that spam protection is enabled for your specific contact form plugin within the oopspam settings.
+* Ensure that spam protection is enabled for your specific contact form plugin within the Oopspam settings.
 * The plugin will automatically integrate with supported form solutions, applying spam filters to all incoming submissions.
 
-## How to Use oopspam to Stop Spam Across Different Platforms
+## How to Use Oopspam to Stop Spam Across Different Platforms
 
-![oopspam dashboard showing API usage, average response time, active API key, and a "Test with your data" section featuring sample data for spam detection testing.](/blog/assets/posts/oopspam-dashboard-.png "oopspam Dashboard Overview with API Usage and Testing Features")
+![Oopspam dashboard showing API usage, average response time, active API key, and a "Test with your data" section featuring sample data for spam detection testing.](/blog/assets/posts/oopspam-dashboard-.png "Oopspam Dashboard Overview with API Usage and Testing Features")
 
-**[oopspam](https://www.oopspam.com/)** (that’s us! 👋) is a versatile anti-spam solution that works not only at the website level but also directly within your Zapier workflows. By leveraging oopspam’s integrations and tools, you can block spam at every entry point, ensuring that your automation processes remain efficient and cost-effective.
+**[Oopspam](https://www.oopspam.com/)** (that’s us! 👋) is a versatile anti-spam solution that works not only at the website level but also directly within your Zapier workflows. By leveraging Oopspam’s integrations and tools, you can block spam at every entry point, ensuring that your automation processes remain efficient and cost-effective.
 
-### Using oopspam at the Website Level
+### Using Oopspam at the Website Level
 
-oopspam seamlessly integrates with platforms like [WordPress](https://www.oopspam.com/wordpress), [CraftCMS](https://plugins.craftcms.com/oopspam?craft5=), and [Bubble.io](https://www.oopspam.com/blog/spam-protection-for-bubble.io) to filter spam submissions before they even enter your automation flow. For example:
+Oopspam seamlessly integrates with platforms like [WordPress](https://www.oopspam.com/wordpress), [CraftCMS](https://plugins.craftcms.com/oopspam?craft5=), and [Bubble.io](https://www.oopspam.com/blog/spam-protection-for-bubble.io) to filter spam submissions before they even enter your automation flow. For example:
 
-* **WordPress Integration:** Use the oopspam Anti-Spam plugin to block spam from contact forms like WPForms, Gravity Forms, and Contact Form 7.
-* **CraftCMS and Bubble.io:** Implement oopspam to protect forms and user submissions, reducing spam across your platforms.
+* **WordPress Integration:** Use the Oopspam Anti-Spam plugin to block spam from contact forms like WPForms, Gravity Forms, and Contact Form 7.
+* **CraftCMS and Bubble.io:** Implement Oopspam to protect forms and user submissions, reducing spam across your platforms.
 
 With these integrations, spam never gets the chance to trigger actions in Zapier, keeping your workflows clean and cost-efficient.
 
-### Using oopspam Directly in Zapier
+### Using Oopspam Directly in Zapier
 
-For those working directly in Zapier, oopspam provides a dedicated [Zapier app](https://zapier.com/apps/oopspam/integrations) that allows you to filter submissions as part of your automation workflows. 
+For those working directly in Zapier, Oopspam provides a dedicated [Zapier app](https://zapier.com/apps/oopspam/integrations) that allows you to filter submissions as part of your automation workflows. 
 
 ### 📌 A Note on Cost Efficiency
 
-If your goal is to save on Zapier task usage, it’s more cost-effective to stop spam at the website level using tools like the oopspam Anti-Spam WordPress plugin or the oopspam API. These methods prevent spam from reaching Zapier entirely, ensuring tasks are only used for legitimate submissions.
+If your goal is to save on Zapier task usage, it’s more cost-effective to stop spam at the website level using tools like the Oopspam Anti-Spam WordPress plugin or the Oopspam API. These methods prevent spam from reaching Zapier entirely, ensuring tasks are only used for legitimate submissions.
 
-However, if you prefer filtering spam within Zapier for other reasons, such as handling multiple external form sources, oopspam’s Zapier app provides an easy and reliable solution.
+However, if you prefer filtering spam within Zapier for other reasons, such as handling multiple external form sources, Oopspam’s Zapier app provides an easy and reliable solution.
 
-## How to Integrate oopspam with Zapier: Step-by-Step Guide
+## How to Integrate Oopspam with Zapier: Step-by-Step Guide
 
-Setting up [oopspam with Zapier](https://zapier.com/apps/oopspam/integrations) is straightforward. Here’s how you can do it:
+Setting up [Oopspam with Zapier](https://zapier.com/apps/oopspam/integrations) is straightforward. Here’s how you can do it:
 
-![Zapier workflow with Forms, oopspam, and Filter by Zapier steps.](/blog/assets/posts/zapier-workflow.png "Zapier Workflow for Filtering Forms Submissions")
+![Zapier workflow with Forms, Oopspam, and Filter by Zapier steps.](/blog/assets/posts/zapier-workflow.png "Zapier Workflow for Filtering Forms Submissions")
 
-> If you prefer to stop spam directly within your Zapier workflows rather than at the website level, oopspam’s Zapier app can help you filter submissions effectively. Keep in mind that while this approach ensures spam doesn’t proceed further into your automation, the Zap will still run for each submission, which means it may not save costs as effectively as filtering at the website level.
+> If you prefer to stop spam directly within your Zapier workflows rather than at the website level, Oopspam’s Zapier app can help you filter submissions effectively. Keep in mind that while this approach ensures spam doesn’t proceed further into your automation, the Zap will still run for each submission, which means it may not save costs as effectively as filtering at the website level.
 
 ### Step 1: Configure Your Zap in Zapier
 
 * **Trigger:** Set your contact form as the trigger app (e.g., "**New Submission**").
-* **Action:** Add oopspam as an action app and choose "**Check for Spam**."
-* Map the form fields (e.g., name, email, message) to oopspam for analysis.
+* **Action:** Add Oopspam as an action app and choose "**Check for Spam**."
+* Map the form fields (e.g., name, email, message) to Oopspam for analysis.
 
-📌 **Note:** If you’re already using the oopspam WordPress plugin, you don’t need to set up this Zapier configuration, as spam is filtered directly at the website level. Follow these steps only if you’re not using the plugin and need to filter spam within your Zapier workflows.
+📌 **Note:** If you’re already using the Oopspam WordPress plugin, you don’t need to set up this Zapier configuration, as spam is filtered directly at the website level. Follow these steps only if you’re not using the plugin and need to filter spam within your Zapier workflows.
 
 ### Step 2: Add a Filter Step
 
 ![Filter setup in Zapier with a condition based on spam score being less than 3.](/blog/assets/posts/zapier-filter-condition-setup.png "Zapier Filter Conditions Configuration")
 
-* Use Zapier’s built-in filters to proceed only if oopspam marks the submission as legitimate.
+* Use Zapier’s built-in filters to proceed only if Oopspam marks the submission as legitimate.
 * **Example:** Add a condition like “**Spam Score < 3**.”
 
 ### Step 3: Finalize Your Workflow
@@ -184,10 +184,10 @@ Zapier isn’t the only player in the automation game. Tools like [Make](https:/
 * **Pros:** Free for self-hosted users and extensive integrations.
 * **Cons:** Requires technical knowledge for setup and maintenance.
 
-Both tools integrate seamlessly with oopspam, offering additional ways to manage automation without breaking the bank.
+Both tools integrate seamlessly with Oopspam, offering additional ways to manage automation without breaking the bank.
 
-* **Make:** oopspam has a dedicated [app with Make](https://help.oopspam.com/other-integrations/make/) for easy integration.[ ](https://help.oopspam.com/other-integrations/make/)
-* **n8n:** For n8n users, [oopspam’s API](https://www.oopspam.com/docs/#introduction) can be used directly to integrate advanced spam filtering into your workflows.
+* **Make:** Oopspam has a dedicated [app with Make](https://help.oopspam.com/other-integrations/make/) for easy integration.[ ](https://help.oopspam.com/other-integrations/make/)
+* **n8n:** For n8n users, [Oopspam’s API](https://www.oopspam.com/docs/#introduction) can be used directly to integrate advanced spam filtering into your workflows.
 
 ### Best Practices for Reducing Automation Costs
 
@@ -196,12 +196,12 @@ Even with spam filtering in place, there are additional strategies to optimize y
 1. **Use Conditional Logic:** Add filters in Zapier to ensure only relevant tasks are triggered. For example, process form entries only if they include specific keywords.
 2. **Monitor Workflow Performance:** Regularly review your Zapier dashboard to identify inefficiencies and high-usage Zaps.
 3. **Batch Process Tasks:** Combine multiple actions into a single Zap to minimize task usage.
-4. **Leverage Free Tools:** oopspam offers 40 free spam checks per account to get started, but it’s a [paid solution](https://www.oopspam.com/#pricing) for ongoing protection. Pair it with open-source tools like n8n for cost-effective workflow automation.
+4. **Leverage Free Tools:** Oopspam offers 40 free spam checks per account to get started, but it’s a [paid solution](https://www.oopspam.com/#pricing) for ongoing protection. Pair it with open-source tools like n8n for cost-effective workflow automation.
 
 ## Final Thoughts
 
-Spam doesn’t have to drain your resources or disrupt your workflows. By filtering spam at the form level using tools like oopspam, you can protect your automation workflows, improve data quality, and significantly reduce costs. 
+Spam doesn’t have to drain your resources or disrupt your workflows. By filtering spam at the form level using tools like Oopspam, you can protect your automation workflows, improve data quality, and significantly reduce costs. 
 
-Whether you’re a small business or a large enterprise, this simple step can transform your operations. Start saving on Zapier costs today with oopspam. [Sign up now](https://app.oopspam.com/Identity/Account/Register) and block spam before it hits your workflows!
+Whether you’re a small business or a large enterprise, this simple step can transform your operations. Start saving on Zapier costs today with Oopspam. [Sign up now](https://app.oopspam.com/Identity/Account/Register) and block spam before it hits your workflows!
 
 Have questions or need assistance? Check out [our documentation](https://help.oopspam.com/) for step-by-step instructions, or [reach out to us](https://www.oopspam.com/#contact) directly—we’re ready to help make spam a problem of the past!

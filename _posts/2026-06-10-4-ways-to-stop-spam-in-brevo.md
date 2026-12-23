@@ -69,13 +69,13 @@ Additional tips for managing volume:
 * Send at a consistent cadence. Mailbox providers build expectations based on your sending patterns. Irregular sending, especially after long pauses, raises deliverability flags.
 * Avoid sending to your entire contact list at once. Segment by engagement level and target recipients most likely to interact with your content first.
 
-## **4. Scan and Clean Your List with oopspam**
+## **4. Scan and Clean Your List with Oopspam**
 
-Another strong layer is knowing exactly which contacts in your [Brevo list](https://www.oopspam.com/blog/how-to-verify-and-clean-up-your-brevo-email-list) are risky before you send to them. **[oopspam](https://www.oopspam.com/)** (that’s us 👋) integrates directly with Brevo and checks every email address in your list against a spam database. Here is the workflow:
+Another strong layer is knowing exactly which contacts in your [Brevo list](https://www.oopspam.com/blog/how-to-verify-and-clean-up-your-brevo-email-list) are risky before you send to them. **[Oopspam](https://www.oopspam.com/)** (that’s us 👋) integrates directly with Brevo and checks every email address in your list against a spam database. Here is the workflow:
 
-Go to your oopspam Dashboard and click **Integrations** in the left sidebar.
+Go to your Oopspam Dashboard and click **Integrations** in the left sidebar.
 
-![Go to your oopspam Dashboard and click Integrations in the left sidebar.](/blog/assets/posts/brevo-1.png "Go to your oopspam Dashboard and click Integrations in the left sidebar.")
+![Go to your Oopspam Dashboard and click Integrations in the left sidebar.](/blog/assets/posts/brevo-1.png "Go to your Oopspam Dashboard and click Integrations in the left sidebar.")
 
 Click **Connect** on the Brevo card and enter your Brevo API Key (found under Account Settings > SMTP and API).
 
@@ -97,9 +97,9 @@ For each risky contact, you can **Unsubscribe** (removes from the list only) or 
 
 ![Bulk actions are available at the top of the results list.](/blog/assets/posts/brevo-7.png "Bulk actions are available at the top of the results list.")
 
-This single step alone can reduce bounces and spam complaints before your next campaign goes out. Note that scanning consumes oopspam API credits, so plan scans before major sends.
+This single step alone can reduce bounces and spam complaints before your next campaign goes out. Note that scanning consumes Oopspam API credits, so plan scans before major sends.
 
-oopspam recently added a few new options worth turning on:
+Oopspam recently added a few new options worth turning on:
 
 * **Flag soft bounces** - contacts whose most recent send came back as a soft bounce get flagged as risky.
 * **Flag non-openers** - contacts who haven’t opened your last 3 emails get flagged. This needs open tracking enabled in Brevo and can be less reliable.

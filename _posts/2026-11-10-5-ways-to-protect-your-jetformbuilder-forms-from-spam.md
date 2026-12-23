@@ -6,11 +6,11 @@ author: daniella
 hub: wordpress-forms
 image: /blog/assets/posts/meta_jetformbuilder_protect_spam.png
 description: "Stop spam on JetFormBuilder forms with 5 methods: CAPTCHA,
-  honeypot, CSRF protection, response limits and oopspam."
+  honeypot, CSRF protection, response limits and Oopspam."
 tags:
   - JetFormBuilder
 ---
-The best way to stop spam on JetFormBuilder is to layer protections. Start with the free built-in tools: add a CAPTCHA, and turn on honeypot and CSRF protection. Add the Limit Form Responses addon if you need submission caps. Then add a server-side spam filter such as oopspam Anti-Spam (that's us 👋), which supports JetFormBuilder natively and catches what the built-in tools miss.
+The best way to stop spam on JetFormBuilder is to layer protections. Start with the free built-in tools: add a CAPTCHA, and turn on honeypot and CSRF protection. Add the Limit Form Responses addon if you need submission caps. Then add a server-side spam filter such as Oopspam Anti-Spam (that's us 👋), which supports JetFormBuilder natively and catches what the built-in tools miss.
 
 [JetFormBuilder](https://jetformbuilder.com/) is a block-based form builder for WordPress by Crocoblock. It powers contact forms, applications, bookings and forms that create posts or users. Every public form attracts bots, and every spam entry costs you time in your inbox and in Form Records. This guide covers 5 ways to protect JetFormBuilder forms, ordered by setup effort: free built-in options first, then a paid addon, then a server-side filter that catches what they miss.
 
@@ -73,38 +73,38 @@ We cover limits in detail in [How to limit form submissions in JetFormBuilder](h
 
 A server-side filter checks each submission after it reaches your server. Bots can't skip it, and visitors see no challenge. It's the only layer here that catches human spammers, AI-written messages and junk with real-looking details.
 
-**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports JetFormBuilder natively. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked submission is logged with a reason.
+**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports JetFormBuilder natively. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked submission is logged with a reason.
 
-### **How to Set Up oopspam with JetFormBuilder**
+### **How to Set Up Oopspam with JetFormBuilder**
 
 Setup takes about five minutes. You don't need to edit your forms.
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
-Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
 Find the **JetFormBuilder** section and turn on **Activate Spam Protection**. This covers every JetFormBuilder form on your site. Two optional settings help with special cases:
 
-* **Content field mapping:** by default, oopspam checks every field of the form. To check only the message, add the **Form ID** and **Field ID**, then click **Add Pair**. The Form ID is the form's numeric ID, for example `123`. The Field ID is the field name as set in the JetFormBuilder form, for example `message`. If you add several Field IDs for one form, their values are checked together.
+* **Content field mapping:** by default, Oopspam checks every field of the form. To check only the message, add the **Form ID** and **Field ID**, then click **Add Pair**. The Form ID is the form's numeric ID, for example `123`. The Field ID is the field name as set in the JetFormBuilder form, for example `message`. If you add several Field IDs for one form, their values are checked together.
 * **Don't protect these forms:** enter the JetFormBuilder form IDs you want to skip, separated by commas.
 
 ![Turn on Activate Spam Protection in the JetFormBuilder section](/blog/assets/posts/jetformbuilder-section.png "Turn on Activate Spam Protection in the JetFormBuilder section")
 
-***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so oopspam sees real visitor IPs.
+***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so Oopspam sees real visitor IPs.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
 ### **Set the Message Visitors See**
 
-When oopspam blocks a submission, JetFormBuilder shows the **JetFormBuilder Spam Message** from oopspam's settings in its own form message box. Write one that helps real visitors, for example: "Our spam detection classified your submission as spam. Please contact us at name@example.com."
+When Oopspam blocks a submission, JetFormBuilder shows the **JetFormBuilder Spam Message** from Oopspam's settings in its own form message box. Write one that helps real visitors, for example: "Our spam detection classified your submission as spam. Please contact us at name@example.com."
 
 Keep it under 240 characters. JetFormBuilder replaces longer form-status messages with a generic one.
 
@@ -114,7 +114,7 @@ Submit a test entry with spammy text. The form shows your spam message instead o
 
 ### **Review Blocked Submissions**
 
-If your form saves records, blocked attempts appear in **JetFormBuilder > Form Records** with your spam message as the status, next to accepted entries marked **success**. oopspam also logs each one in **[Form Spam Entries](https://help.oopspam.com/wordpress/form-entries/)** with the reason. If a real submission gets blocked, mark it as not spam there, add the sender to your allowed list, or lower the sensitivity.
+If your form saves records, blocked attempts appear in **JetFormBuilder > Form Records** with your spam message as the status, next to accepted entries marked **success**. Oopspam also logs each one in **[Form Spam Entries](https://help.oopspam.com/wordpress/form-entries/)** with the reason. If a real submission gets blocked, mark it as not spam there, add the sender to your allowed list, or lower the sensitivity.
 
 ![Blocked and accepted submissions in JetFormBuilder Form Records](/blog/assets/posts/jetformbuilder-form-records.png "Blocked and accepted submissions in JetFormBuilder Form Records")
 
@@ -159,7 +159,7 @@ If your form saves records, blocked attempts appear in **JetFormBuilder > Form R
     <tr><td>Honeypot</td><td>Simple bots</td><td>No</td><td>None</td><td>Free, built in</td></tr>
     <tr><td>CSRF protection and form safety</td><td>Forged and replayed requests</td><td>No</td><td>None</td><td>Free, built in</td></tr>
     <tr><td>Limit Form Responses addon</td><td>Repeat submissions from one IP, cookie or session</td><td>Repeat submissions only</td><td>None until the limit</td><td>Paid addon</td></tr>
-    <tr><td>oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
+    <tr><td>Oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
   </tbody>
 </table>
 
@@ -169,25 +169,25 @@ If your form saves records, blocked attempts appear in **JetFormBuilder > Form R
 
 Yes. It supports reCAPTCHA v3, hCaptcha, Friendly Captcha and Cloudflare Turnstile, plus honeypot and CSRF protection in each form's Validation settings. These stop many bots, but not human spammers or AI-written messages.
 
-### **Does oopspam work with JetFormBuilder?**
+### **Does Oopspam work with JetFormBuilder?**
 
-Yes. oopspam Anti-Spam supports JetFormBuilder natively. Turn on **Activate Spam Protection** in the **JetFormBuilder** section of the plugin settings.
+Yes. Oopspam Anti-Spam supports JetFormBuilder natively. Turn on **Activate Spam Protection** in the **JetFormBuilder** section of the plugin settings.
 
 ### **Where do blocked JetFormBuilder submissions show up?**
 
-If your form saves records, in **JetFormBuilder > Form Records** with your spam message as the status. oopspam also logs them in **Form Spam Entries** with the reason they were blocked.
+If your form saves records, in **JetFormBuilder > Form Records** with your spam message as the status. Oopspam also logs them in **Form Spam Entries** with the reason they were blocked.
 
 ### **Can I block countries or VPNs in JetFormBuilder?**
 
-Not with JetFormBuilder alone. Use oopspam's country filtering and IP filtering. See [How to block countries in JetFormBuilder forms](https://www.oopspam.com/blog/how-to-block-countries-in-jetformbuilder-forms) and [How to block VPN and data center IP submissions in JetFormBuilder forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-jetformbuilder-forms).
+Not with JetFormBuilder alone. Use Oopspam's country filtering and IP filtering. See [How to block countries in JetFormBuilder forms](https://www.oopspam.com/blog/how-to-block-countries-in-jetformbuilder-forms) and [How to block VPN and data center IP submissions in JetFormBuilder forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-jetformbuilder-forms).
 
-### **Should I use a CAPTCHA and oopspam together?**
+### **Should I use a CAPTCHA and Oopspam together?**
 
-You can, but most sites don't need both. oopspam works without adding a challenge to your forms. Keep the honeypot on, and add a CAPTCHA only if a specific form still gets bot spam.
+You can, but most sites don't need both. Oopspam works without adding a challenge to your forms. Keep the honeypot on, and add a CAPTCHA only if a specific form still gets bot spam.
 
 ## **Final Thoughts**
 
-No single tool stops all spam. JetFormBuilder's CAPTCHA, honeypot and CSRF options handle simple bots for free, and the Limit Form Responses addon caps repeat entries. A server-side filter like oopspam catches the rest, including human spam, without adding friction to your forms.
+No single tool stops all spam. JetFormBuilder's CAPTCHA, honeypot and CSRF options handle simple bots for free, and the Limit Form Responses addon caps repeat entries. A server-side filter like Oopspam catches the rest, including human spam, without adding friction to your forms.
 
 ## Related guides
 

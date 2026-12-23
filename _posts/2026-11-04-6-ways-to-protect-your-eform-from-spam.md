@@ -7,11 +7,11 @@ hub: wordpress-forms
 image: /blog/assets/posts/meta_eform_protect_spam.png
 description: "Stop spam in eForm with 6 methods: the built-in honeypot,
   submission limits, login or password rules, expiration dates, CAPTCHA and
-  oopspam."
+  Oopspam."
 tags:
   - eForm
 ---
-The best way to stop spam in eForm is to layer protections. Start with eForm's free built-in tools: keep the honeypot active, set submission limits per IP, email or cookie, require login or a password on private forms, close forms you no longer use, and add a CAPTCHA element. Then add a server-side spam filter such as oopspam Anti-Spam (that's us 👋), which supports eForm natively and catches what the built-in tools miss.
+The best way to stop spam in eForm is to layer protections. Start with eForm's free built-in tools: keep the honeypot active, set submission limits per IP, email or cookie, require login or a password on private forms, close forms you no longer use, and add a CAPTCHA element. Then add a server-side spam filter such as Oopspam Anti-Spam (that's us 👋), which supports eForm natively and catches what the built-in tools miss.
 
 [eForm](https://eform.live/) (formerly FSQM Pro) is a WordPress form builder by WPQuark, sold on [CodeCanyon](https://codecanyon.net/item/eform-wordpress-form-builder/3180835). People use it for quizzes, surveys, cost estimators, payments and user registration, not just contact forms. That makes spam more costly: a fake entry can skew survey results, fill a leaderboard or create a junk account. This guide covers 6 ways to protect eForm, ordered by setup effort: free built-in options first, then a server-side filter that catches what they miss.
 
@@ -38,7 +38,7 @@ eForm has strong built-in limits under **Form Settings > Submission Limitation**
 
 ![Set submission limits per email, IP address, registered user and in total under Form Settings > Submission Limitation in eForm](/blog/assets/posts/eform-submission-limitation.png "Set submission limits per email, IP address, registered user and in total under Form Settings > Submission Limitation in eForm")
 
-A per-IP or per-email cap stops one bot from submitting a form hundreds of times. These are lifetime counts, though, not per-hour limits. For time-based rate limiting on public forms, use oopspam. See [How to limit form submissions in eForm](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-eform) for step-by-step setup.
+A per-IP or per-email cap stops one bot from submitting a form hundreds of times. These are lifetime counts, though, not per-hour limits. For time-based rate limiting on public forms, use Oopspam. See [How to limit form submissions in eForm](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-eform) for step-by-step setup.
 
 ## **3. Restrict Who Can Submit**
 
@@ -76,32 +76,32 @@ Use one CAPTCHA per form, not both.
 
 A server-side filter checks each submission after it reaches your server. Bots can't skip it, and visitors see no challenge. It's the only layer here that catches human spammers and AI-written messages.
 
-**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)** added native eForm support in version 1.2.87. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked entry is logged with a reason.
+**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)** added native eForm support in version 1.2.87. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked entry is logged with a reason.
 
-### **How to Set Up oopspam with eForm**
+### **How to Set Up Oopspam with eForm**
 
 Setup takes about five minutes. You don't need to edit your forms.
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it. Make sure you run version 1.2.87 or later.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it. Make sure you run version 1.2.87 or later.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
-Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
 Find the **eForm Form Builder** section and turn on **Activate Spam Protection**. In **eForm Spam Message**, write what visitors see when a submission is blocked, for example "Our spam detection classified your submission as spam. Please contact us at name@example.com." Two optional settings help with special cases:
 
-* **Content field mapping:** by default, oopspam checks every free-text field. To check only specific fields on a form, add its Form ID and the Field IDs that hold the message.
+* **Content field mapping:** by default, Oopspam checks every free-text field. To check only specific fields on a form, add its Form ID and the Field IDs that hold the message.
 * **Don't protect these forms:** enter the form IDs to skip, separated by commas.
 
 ![Turn on Activate Spam Protection and set the eForm Spam Message in the eForm Form Builder section](/blog/assets/posts/eform-forms-section.png "Turn on Activate Spam Protection and set the eForm Spam Message in the eForm Form Builder section")
 
-***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so oopspam sees real visitor IPs.
+***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so Oopspam sees real visitor IPs.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
@@ -155,7 +155,7 @@ If a real entry gets blocked, open **[Form Spam Entries](https://help.oopspam.co
     <tr><td>Login or password</td><td>Yes</td><td>Mostly</td><td>High</td><td>Free, built in</td></tr>
     <tr><td>Expiration date</td><td>On closed forms</td><td>On closed forms</td><td>None</td><td>Free, built in</td></tr>
     <tr><td>reCAPTCHA or Security Captcha</td><td>Most bots</td><td>No</td><td>Low to medium</td><td>Free</td></tr>
-    <tr><td>oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
+    <tr><td>Oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
   </tbody>
 </table>
 
@@ -165,21 +165,21 @@ If a real entry gets blocked, open **[Form Spam Entries](https://help.oopspam.co
 
 Yes. eForm includes a honeypot, nonce security and tamper protection, plus optional CAPTCHA elements and submission limits. These stop simple bots but not human spammers or AI-written messages.
 
-### **Does oopspam work with eForm?**
+### **Does Oopspam work with eForm?**
 
-Yes. oopspam Anti-Spam supports eForm from version 1.2.87. Turn on **Activate Spam Protection** in the eForm Form Builder section of the plugin settings.
+Yes. Oopspam Anti-Spam supports eForm from version 1.2.87. Turn on **Activate Spam Protection** in the eForm Form Builder section of the plugin settings.
 
 ### **Can I block countries or VPNs in eForm?**
 
-Not with eForm alone. Use oopspam's country filtering and IP filtering. See [How to block countries in eForm](https://www.oopspam.com/blog/how-to-block-countries-in-eform) and [How to block VPN and data center IP submissions in eForm](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-eform).
+Not with eForm alone. Use Oopspam's country filtering and IP filtering. See [How to block countries in eForm](https://www.oopspam.com/blog/how-to-block-countries-in-eform) and [How to block VPN and data center IP submissions in eForm](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-eform).
 
-### **Should I use reCAPTCHA and oopspam together?**
+### **Should I use reCAPTCHA and Oopspam together?**
 
-You can, but most sites don't need both. oopspam works without adding a challenge. Add reCAPTCHA only if a specific form still gets bot spam.
+You can, but most sites don't need both. Oopspam works without adding a challenge. Add reCAPTCHA only if a specific form still gets bot spam.
 
 ## **Final Thoughts**
 
-No single tool stops all spam. eForm's honeypot and limits handle simple bots and repeat entries. A server-side filter like oopspam catches the rest, including human spam, without adding friction to your surveys and quizzes.
+No single tool stops all spam. eForm's honeypot and limits handle simple bots and repeat entries. A server-side filter like Oopspam catches the rest, including human spam, without adding friction to your surveys and quizzes.
 
 ## Related guides
 

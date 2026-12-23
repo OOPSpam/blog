@@ -7,11 +7,11 @@ hub: wordpress-forms
 image: /blog/assets/posts/meta_wpbs_protect_spam.png
 description: "Stop spam bookings in WP Booking System with 6 methods: the
   security token, Pending status, validated fields, reCAPTCHA, custom rules
-  and oopspam."
+  and Oopspam."
 tags:
   - WP Booking System
 ---
-The best way to stop spam in WP Booking System is to layer protections. Start with the free built-in tools: keep booking pages out of the cache so the security token works, set new bookings to Pending, use validated and required fields, and add the Captcha field. Developers can add custom validation rules. Then add a server-side spam filter such as oopspam Anti-Spam (that's us 👋), which supports WP Booking System natively and catches what the built-in tools miss.
+The best way to stop spam in WP Booking System is to layer protections. Start with the free built-in tools: keep booking pages out of the cache so the security token works, set new bookings to Pending, use validated and required fields, and add the Captcha field. Developers can add custom validation rules. Then add a server-side spam filter such as Oopspam Anti-Spam (that's us 👋), which supports WP Booking System natively and catches what the built-in tools miss.
 
 [WP Booking System](https://www.wpbookingsystem.com/) is a booking calendar plugin for WordPress. Holiday rentals, B&Bs, tour operators and appointment-based businesses use it to take bookings and payments. Spam costs more here than on a contact form. A fake booking can mark real dates as unavailable, send confirmation emails to fake addresses and bury real requests. This guide covers 6 ways to protect WP Booking System, ordered by setup effort: free built-in options first, then a server-side filter that catches what they miss.
 
@@ -82,32 +82,32 @@ Use them for rules your business knows best, such as rejecting messages that con
 
 A server-side filter checks each booking after it reaches your server. Bots can't skip it, and guests see no challenge. It's the only layer here that catches human spammers and AI-written messages.
 
-**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports WP Booking System natively. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked booking is logged with a reason.
+**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports WP Booking System natively. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked booking is logged with a reason.
 
-### **How to Set Up oopspam with WP Booking System**
+### **How to Set Up Oopspam with WP Booking System**
 
 Setup takes about five minutes. You don't need to edit your forms.
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
-Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
 Find the **WP Booking System** section and turn on **Activate Spam Protection**. In **WP Booking System Spam Message**, write what guests see when a booking is blocked, for example "Our spam detection classified your submission as spam. Please contact us via name@example.com." Two optional settings help with special cases:
 
-* **Content field mapping:** by default, oopspam checks the text and textarea fields of your booking forms. To check only specific fields on a form, add its Form ID and the Field IDs that hold the message, then click **Add Pair**. The Form ID shows at the top of the **Edit Form** page, and the Field ID is the number next to each field in the form builder.
+* **Content field mapping:** by default, Oopspam checks the text and textarea fields of your booking forms. To check only specific fields on a form, add its Form ID and the Field IDs that hold the message, then click **Add Pair**. The Form ID shows at the top of the **Edit Form** page, and the Field ID is the number next to each field in the form builder.
 * **Don't protect these forms:** enter the form IDs to skip, separated by commas.
 
 ![Turn on Activate Spam Protection and set the WP Booking System Spam Message](/blog/assets/posts/wpbs-forms-section.png "Turn on Activate Spam Protection and set the WP Booking System Spam Message")
 
-***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so oopspam sees real visitor IPs.
+***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so Oopspam sees real visitor IPs.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
@@ -161,7 +161,7 @@ If a real booking gets blocked, open **[Form Spam Entries](https://help.oopspam.
     <tr><td>Validated fields</td><td>Junk input</td><td>No</td><td>None</td><td>Free, built in</td></tr>
     <tr><td>Captcha field (reCAPTCHA)</td><td>Most bots</td><td>No</td><td>Low to medium</td><td>Free</td></tr>
     <tr><td>Custom validation rules</td><td>What you code</td><td>What you code</td><td>None</td><td>Developer time</td></tr>
-    <tr><td>oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
+    <tr><td>Oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
   </tbody>
 </table>
 
@@ -175,21 +175,21 @@ Yes, some. It has a security token on every request, a Captcha field for Google 
 
 Yes. The booking is sent as a single request to `admin-ajax.php`, so a bot can post it without clicking through the calendar.
 
-### **Does oopspam work with WP Booking System?**
+### **Does Oopspam work with WP Booking System?**
 
-Yes. oopspam Anti-Spam supports WP Booking System natively. Turn on **Activate Spam Protection** in the WP Booking System section of the plugin settings.
+Yes. Oopspam Anti-Spam supports WP Booking System natively. Turn on **Activate Spam Protection** in the WP Booking System section of the plugin settings.
 
 ### **Can I block countries or VPNs in WP Booking System?**
 
-Not with WP Booking System alone. Use oopspam's country filtering and IP filtering. See [How to block countries in WP Booking System](https://www.oopspam.com/blog/how-to-block-countries-in-wp-booking-system) and [How to block VPN and data center IP submissions in WP Booking System](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-wp-booking-system).
+Not with WP Booking System alone. Use Oopspam's country filtering and IP filtering. See [How to block countries in WP Booking System](https://www.oopspam.com/blog/how-to-block-countries-in-wp-booking-system) and [How to block VPN and data center IP submissions in WP Booking System](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-wp-booking-system).
 
-### **Should I use reCAPTCHA and oopspam together?**
+### **Should I use reCAPTCHA and Oopspam together?**
 
-You can, but most sites don't need both. oopspam works without adding a challenge to your booking form. Add reCAPTCHA only if a specific form still gets bot spam.
+You can, but most sites don't need both. Oopspam works without adding a challenge to your booking form. Add reCAPTCHA only if a specific form still gets bot spam.
 
 ## **Final Thoughts**
 
-No single tool stops all spam. WP Booking System's token, Pending status and validated fields handle simple bots and junk input. A server-side filter like oopspam catches the rest, including human spam, without adding friction to your booking form.
+No single tool stops all spam. WP Booking System's token, Pending status and validated fields handle simple bots and junk input. A server-side filter like Oopspam catches the rest, including human spam, without adding friction to your booking form.
 
 ## Related guides
 

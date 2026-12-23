@@ -5,7 +5,7 @@ date: 2026-03-28T20:21:00.000+08:00
 author: chazie
 hub: wordpress-forms
 image: /blog/assets/posts/cf7_header_meta.png
-description: Protect Contact Form 7 from spam using Turnstile, oopspam,
+description: Protect Contact Form 7 from spam using Turnstile, Oopspam,
   honeypots, and validation. Simple steps to reduce spam and improve form
   security.
 tags:
@@ -16,7 +16,7 @@ tags:
 ---
 ![Contact Form 7](/blog/assets/posts/using-contact-form-7.png "Contact Form 7")
 
-If your [Contact Form 7](https://contactform7.com/) is getting spam, start with two things: enable Cloudflare Turnstile and install oopspam. These handle most automated and low-quality submissions right away.
+If your [Contact Form 7](https://contactform7.com/) is getting spam, start with two things: enable Cloudflare Turnstile and install Oopspam. These handle most automated and low-quality submissions right away.
 
 Then improve your form with validation, honeypots, and basic filters. This combination is simple to manage and works well for most websites.
 
@@ -66,33 +66,33 @@ To set it up, [create a Turnstile account](https://dash.cloudflare.com/sign-up) 
 
 In WordPress, go to **Contact → Integration**, find Turnstile, and paste your keys. Save the changes, and it will start working immediately.
 
-## **4. Add oopspam for Filtering**
+## **4. Add Oopspam for Filtering**
 
-[oopspam](https://www.oopspam.com/) (that's us 👋) works differently from Turnstile and CAPTCHA. Instead of asking users to complete a challenge, it analyzes each submission in the background. It looks at behavior, content, and technical signals to decide whether a message is spam.
+[Oopspam](https://www.oopspam.com/) (that's us 👋) works differently from Turnstile and CAPTCHA. Instead of asking users to complete a challenge, it analyzes each submission in the background. It looks at behavior, content, and technical signals to decide whether a message is spam.
 
 This makes it effective even against more advanced spam that mimics real users.
 
 ### **How to set it up**
 
-Start by installing the plugin. Go to **Plugins → Add New**, search for **“[oopspam Anti-Spam](https://www.oopspam.com/wordpress),”** then install and activate it.
+Start by installing the plugin. Go to **Plugins → Add New**, search for **“[Oopspam Anti-Spam](https://www.oopspam.com/wordpress),”** then install and activate it.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-Once activated, you need to connect your website to oopspam using an API key.
+Once activated, you need to connect your website to Oopspam using an API key.
 
-[Create an account](https://app.oopspam.com/Identity/Account/Login) on the oopspam website. After signing in, you will find your **API key** in the dashboard. Copy this key.
+[Create an account](https://app.oopspam.com/Identity/Account/Login) on the Oopspam website. After signing in, you will find your **API key** in the dashboard. Copy this key.
 
-![oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam dashboard")
+![Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam dashboard")
 
-Next, go back to WordPress and open **Settings → oopspam**. Paste your API key into the field provided and save your changes.
+Next, go back to WordPress and open **Settings → Oopspam**. Paste your API key into the field provided and save your changes.
 
-![oopspam Settings](/blog/assets/posts/oopspam-api-key.png "oopspam Settings")
+![Oopspam Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam Settings")
 
 At this point, the plugin is connected, but you still need to activate spam protection for Contact Form 7.
 
 ![Activate spam protection for Contact Form 7](/blog/assets/posts/activate-contact-form-7.png "Activate spam protection for Contact Form 7")
 
-Scroll through the oopspam settings page and find the **Contact Form 7 integration option**. Turn it on. Once enabled, oopspam will start filtering submissions automatically.
+Scroll through the Oopspam settings page and find the **Contact Form 7 integration option**. Turn it on. Once enabled, Oopspam will start filtering submissions automatically.
 
 ### **Adjusting your settings**
 
@@ -107,9 +107,9 @@ However, you can fine-tune the protection if needed. On the settings page, you c
 
 If you are unsure, keep the sensitivity on the default “moderate” level and adjust later based on results.
 
-### **What oopspam checks behind the scenes**
+### **What Oopspam checks behind the scenes**
 
-oopspam uses multiple signals to [detect spam without interrupting users](https://www.oopspam.com/spam-filter-for-contactform7).
+Oopspam uses multiple signals to [detect spam without interrupting users](https://www.oopspam.com/spam-filter-for-contactform7).
 
 It evaluates things like [repeated submissions](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-contact-form-7), suspicious IP behavior, and content patterns. It can also detect traffic [coming from VPNs](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-contact-form-7), proxies, or disposable email services.
 
@@ -183,6 +183,6 @@ Contact Form 7 spam is manageable once the right tools are in place. 
 
 Spam patterns change over time, so it helps to review your form activity occasionally.
 
-Check your oopspam logs and look for patterns in blocked submissions. You might notice repeated phrases, email formats, or locations. Use that information to refine your filters, update your disallowed list, or adjust settings.
+Check your Oopspam logs and look for patterns in blocked submissions. You might notice repeated phrases, email formats, or locations. Use that information to refine your filters, update your disallowed list, or adjust settings.
 
 A few small adjustments can make a big difference over time.

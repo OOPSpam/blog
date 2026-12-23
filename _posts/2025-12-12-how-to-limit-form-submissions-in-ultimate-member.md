@@ -5,7 +5,7 @@ date: 2025-12-11T07:11:00.000+08:00
 author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/limitform_um.jpg
-description: Learn how to limit Ultimate Member form submissions with oopspam
+description: Learn how to limit Ultimate Member form submissions with Oopspam
   and built-in tools that reduce spam, repeated attempts, and abusive
   registrations.
 tags:
@@ -14,7 +14,7 @@ tags:
 ---
 ![Ultimate Member](/blog/assets/posts/ultimate-member-header.png "Ultimate Member")
 
-Ultimate Member cannot limit form submissions by itself. To control repeated registrations, spam attempts, or abusive activity, you must add rate limiting, spam detection, or a third-party form plugin. The easiest method is using oopspam with Ultimate Member.
+Ultimate Member cannot limit form submissions by itself. To control repeated registrations, spam attempts, or abusive activity, you must add rate limiting, spam detection, or a third-party form plugin. The easiest method is using Oopspam with Ultimate Member.
 
 ## **Ultimate Member Does Not Offer Form Submission Limits**
 
@@ -33,7 +33,7 @@ These tools help reduce low-quality signups, but they do not stop repeated or au
 
 Spam bots often submit the registration form many times within minutes. Since UM cannot block these repeated attempts, a layer of rate limiting and spam scoring is necessary.
 
-**[oopspam](https://www.oopspam.com/)** (that’s us 👋) provides:
+**[Oopspam](https://www.oopspam.com/)** (that’s us 👋) provides:
 
 * [Spam detection](https://www.oopspam.com/blog/spam-protection-for-ultimate-member)
 * Rate limiting
@@ -42,13 +42,13 @@ Spam bots often submit the registration form many times within minutes. Since UM
 
 This gives you full control over how often the form can be submitted.
 
-## **How to Set Up oopspam for Ultimate Member**
+## **How to Set Up Oopspam for Ultimate Member**
 
-![oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam")
+![Oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam")
 
 ### **Step 1 — Install the Plugin**
 
-Go to **Plugins → Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, install, and activate.
+Go to **Plugins → Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, install, and activate.
 
 ### **Step 2 — Connect Your API Key**
 
@@ -56,9 +56,9 @@ Create an account at [oopspam.com](https://app.oopspam.com/Identity/Account/Logi
 
 ![Connect Your API Key](/blog/assets/posts/oopspam-dashboard-api.png "Connect Your API Key")
 
-In WordPress, open **oopspam → General Settings**, paste your key, and save.
+In WordPress, open **Oopspam → General Settings**, paste your key, and save.
 
-![oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "oopspam General Settings")
+![Oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam General Settings")
 
 ### **Step 3 — Enable Ultimate Member Protection**
 
@@ -68,7 +68,7 @@ Toggle **Ultimate Member Form Spam Protection** on. This ensures every registrat
 
 ### **Step 4 — Turn On Rate Limiting (The Feature UM Lacks)**
 
-Open **oopspam → Rate Limiting** tab and toggle **Enable Rate Limiting** on.
+Open **Oopspam → Rate Limiting** tab and toggle **Enable Rate Limiting** on.
 
 ![Turn On Rate Limiting](/blog/assets/posts/enabled-rate-limiting-settings.png "Turn On Rate Limiting")
 
@@ -76,14 +76,14 @@ Set limits such as:
 
 * **Max submissions per IP per hour** — Limits how many times the same IP address can submit within an hour.
 * **Max submissions per email per hour** — Prevents one email address from sending multiple repeated submissions.
-* **Block duration (hours)** — Sets how long oopspam will block an IP or email after it reaches the limit.
+* **Block duration (hours)** — Sets how long Oopspam will block an IP or email after it reaches the limit.
 * **Data cleanup schedule** — Automatically removes old submission records to keep rate limiting running smoothly.
 
 These settings stop rapid-fire form submissions from bots and abusive users. Save your changes to apply the limits.
 
 ## **Strengthen Your Protection Further**
 
-oopspam includes advanced filters that reduce false positives and catch sophisticated bots. Useful settings include:
+Oopspam includes advanced filters that reduce false positives and catch sophisticated bots. Useful settings include:
 
 * VPN / Proxy / TOR blocking
 * [Country allow/deny list](https://www.oopspam.com/blog/how-to-block-countries-in-ultimate-member)
@@ -93,13 +93,13 @@ oopspam includes advanced filters that reduce false positives and catch sophisti
 
 These features create a layered defense that Ultimate Member does not provide.
 
-## **If You Are Using oopspam**
+## **If You Are Using Oopspam**
 
-If oopspam is installed, you do **not** need to rely on Ultimate Member’s manual blocking tools. 
+If Oopspam is installed, you do **not** need to rely on Ultimate Member’s manual blocking tools. 
 
-![oopspam Manual Moderation](/blog/assets/posts/manual-moderation.png "oopspam Manual Moderation")
+![Oopspam Manual Moderation](/blog/assets/posts/manual-moderation.png "Oopspam Manual Moderation")
 
-oopspam allows you to manually control submissions before they reach Ultimate Member. From the **Manual Moderation** tab, you can:
+Oopspam allows you to manually control submissions before they reach Ultimate Member. From the **Manual Moderation** tab, you can:
 
 * Block email addresses to stop known spam sources
 * Block IP addresses that repeatedly abuse registration or login forms
@@ -108,9 +108,9 @@ oopspam allows you to manually control submissions before they reach Ultimate Me
 
 These rules are applied before Ultimate Member processes the form, which makes them more effective than UM’s built-in manual blocking.
 
-## **If You Are Not Using oopspam**
+## **If You Are Not Using Oopspam**
 
-If oopspam is not installed, Ultimate Member’s built-in options can still help reduce low-quality registrations. You can use:
+If Oopspam is not installed, Ultimate Member’s built-in options can still help reduce low-quality registrations. You can use:
 
 ### **Blocked Email Addresses**
 
@@ -144,6 +144,6 @@ These plugins handle submission limits, while Ultimate Member handles user roles
 
 ## **Final Thoughts**
 
-Ultimate Member does not offer submission limits. To protect your registration and login forms from repeated attempts, you need [rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) and advanced spam filtering. oopspam provides this through IP and email caps, country filtering, proxy blocking, and contextual detection. Ultimate Member’s built-in settings help reinforce your defenses.
+Ultimate Member does not offer submission limits. To protect your registration and login forms from repeated attempts, you need [rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) and advanced spam filtering. Oopspam provides this through IP and email caps, country filtering, proxy blocking, and contextual detection. Ultimate Member’s built-in settings help reinforce your defenses.
 
 Together, these tools keep your membership site clean, secure, and free from automated abuse.

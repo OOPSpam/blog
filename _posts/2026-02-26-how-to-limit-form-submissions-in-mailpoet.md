@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/maipoet_meta.jpg
 description: Learn how to limit form submissions in MailPoet using list
-  controls, signup settings, and oopspam rate limiting to reduce spam and abuse.
+  controls, signup settings, and Oopspam rate limiting to reduce spam and abuse.
 tags:
   - MailPoet
 ---
@@ -14,7 +14,7 @@ tags:
 
 MailPoet does not include built-in submission throttling. That means bots can submit forms repeatedly, use disposable emails, and inflate your subscriber count. Over time, this affects deliverability and engagement rates. The solution is to control validation first, then control frequency.
 
-To limit form submissions in [MailPoet](https://www.mailpoet.com/), enable double opt-in, restrict how your forms are displayed, and add rate limiting with oopspam. These three steps prevent fake signups, reduce list pollution, and protect your sender reputation.
+To limit form submissions in [MailPoet](https://www.mailpoet.com/), enable double opt-in, restrict how your forms are displayed, and add rate limiting with Oopspam. These three steps prevent fake signups, reduce list pollution, and protect your sender reputation.
 
 Below is the exact setup.
 
@@ -67,31 +67,31 @@ This reduces unnecessary visibility and lowers automated scanning. You can also 
 
 Display control reduces surface area. It does not stop bots entirely.
 
-## **3. Add Rate Limiting with oopspam**
+## **3. Add Rate Limiting with Oopspam**
 
 MailPoet does not include per-IP or per-email rate limits by default. Without [rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam), a bot can submit your signup form many times within minutes.
 
-[oopspam](https://www.oopspam.com/) (that's us 👋) adds this control. It checks submissions before MailPoet processes them and blocks repeated abuse automatically.
+[Oopspam](https://www.oopspam.com/) (that's us 👋) adds this control. It checks submissions before MailPoet processes them and blocks repeated abuse automatically.
 
-### **Step 1: Install oopspam**
+### **Step 1: Install Oopspam**
 
-Go to **Plugins → Add New**. Search for **[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**. Install and activate the plugin.
+Go to **Plugins → Add New**. Search for **[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**. Install and activate the plugin.
 
-![oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam")
+![Oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam")
 
 [Create an account](https://app.oopspam.com/Identity/Account/Login) at oopspam.com and copy your API key.
 
-![oopspam account ](/blog/assets/posts/oopspam-dashboard-api.png "oopspam account ")
+![Oopspam account ](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam account ")
 
-In WordPress, go to **oopspam → General Settings**, paste your API key, and save.
+In WordPress, go to **Oopspam → General Settings**, paste your API key, and save.
 
-![oopspam - General Settings](/blog/assets/posts/oopspam-api-key.png "oopspam - General Settings")
+![Oopspam - General Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam - General Settings")
 
 Your site is now connected.
 
 ### **Step 2: Enable Protection for MailPoet Forms**
 
-In oopspam settings, enable spam protection for MailPoet or general WordPress forms.
+In Oopspam settings, enable spam protection for MailPoet or general WordPress forms.
 
 ![Enable Protection for MailPoet Forms](/blog/assets/posts/enable-spam-protection-for-mailpoet.png "Enable Protection for MailPoet Forms")
 
@@ -116,7 +116,7 @@ This stops rapid bot-driven signups.
 
 ## **Strengthen Protection with Advanced Filters**
 
-oopspam also provides additional controls:
+Oopspam also provides additional controls:
 
 * [VPN](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-givewp-donation-forms), proxy, and TOR blocking
 * [Country allow](https://www.oopspam.com/blog/how-to-block-countries-in-givewp-donation-forms) or deny lists
@@ -126,7 +126,7 @@ oopspam also provides additional controls:
 
 You can also use manual moderation to block specific emails, IP addresses, or keywords, and allow trusted users to bypass checks.
 
-![oopspam manual moderation](/blog/assets/posts/manual-moderation-settings-oopspam.png "oopspam manual moderation")
+![Oopspam manual moderation](/blog/assets/posts/manual-moderation-settings-oopspam.png "Oopspam manual moderation")
 
 These features create layered protection and reduce false positives.
 

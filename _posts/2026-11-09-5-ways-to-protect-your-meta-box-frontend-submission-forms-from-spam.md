@@ -6,11 +6,11 @@ author: daniella
 hub: wordpress-forms
 image: /blog/assets/posts/meta_metabox_protect_spam.png
 description: "Stop spam on Meta Box Frontend Submission forms with 5 methods:
-  Turnstile or reCAPTCHA, pending status, validation and oopspam."
+  Turnstile or reCAPTCHA, pending status, validation and Oopspam."
 tags:
   - Meta Box
 ---
-The best way to stop spam on Meta Box Frontend Submission forms is to layer protections. Start with the free built-in tools: add Cloudflare Turnstile or Google reCAPTCHA v3, hold new submissions for review, and add validation rules. Then add a server-side spam filter such as oopspam Anti-Spam (that's us 👋), which supports Meta Box Frontend Submission natively and catches what the built-in tools miss.
+The best way to stop spam on Meta Box Frontend Submission forms is to layer protections. Start with the free built-in tools: add Cloudflare Turnstile or Google reCAPTCHA v3, hold new submissions for review, and add validation rules. Then add a server-side spam filter such as Oopspam Anti-Spam (that's us 👋), which supports Meta Box Frontend Submission natively and catches what the built-in tools miss.
 
 [Meta Box](https://metabox.io/) is a custom fields framework for WordPress. Its **[MB Frontend Submission](https://docs.metabox.io/extensions/mb-frontend-submission/)** extension turns a field group into a form on the front end, so visitors can submit posts, listings, reviews or custom data without opening the WordPress admin. Every entry creates content on your site, so spam doesn't just fill an inbox. It fills your database and can end up published. This guide covers 5 ways to protect these forms, ordered by setup effort: free built-in options first, then a server-side filter that catches what they miss.
 
@@ -83,38 +83,38 @@ Replace `your-field-group` with your field group ID and `message` with your fiel
 
 A server-side filter checks each submission after it reaches your server. Bots can't skip it, and visitors see no challenge. It's the only layer here that catches human spammers, AI-written messages and junk with real-looking details.
 
-**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports Meta Box Frontend Submission natively. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked submission is logged with a reason.
+**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports Meta Box Frontend Submission natively. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked submission is logged with a reason.
 
-### **How to Set Up oopspam with Meta Box Frontend Submission**
+### **How to Set Up Oopspam with Meta Box Frontend Submission**
 
 Setup takes about five minutes. You don't need to edit your field groups.
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
-Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
 Find the **Meta Box Frontend Submission** section and turn on **Activate Spam Protection**. This covers every Meta Box frontend form on your site. Two optional settings help with special cases:
 
-* **Content field mapping:** by default, oopspam checks every text field of the form. To check only the message, add the **Form ID** and **Field ID**, then click **Add Pair**. The Form ID is the meta box ID used in the shortcode, for example `metabox-form`. The Field ID is the field ID in MB Builder, for example `message`. If you add several Field IDs for one form, their values are checked together.
+* **Content field mapping:** by default, Oopspam checks every text field of the form. To check only the message, add the **Form ID** and **Field ID**, then click **Add Pair**. The Form ID is the meta box ID used in the shortcode, for example `metabox-form`. The Field ID is the field ID in MB Builder, for example `message`. If you add several Field IDs for one form, their values are checked together.
 * **Don't protect these forms:** enter the meta box IDs of forms you want to skip, separated by commas.
 
 ![Turn on Activate Spam Protection in the Meta Box Frontend Submission section](/blog/assets/posts/metabox-frontend-submission-section.png "Turn on Activate Spam Protection in the Meta Box Frontend Submission section")
 
-***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so oopspam sees real visitor IPs.
+***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so Oopspam sees real visitor IPs.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
 ### **Set the Message Visitors See**
 
-When oopspam blocks a submission, Meta Box shows the **Meta Box Frontend Submission Spam Message** from oopspam's settings in place of the form. Write one that helps real visitors, for example: "Our spam detection classified your submission as spam. Please contact us at name@example.com."
+When Oopspam blocks a submission, Meta Box shows the **Meta Box Frontend Submission Spam Message** from Oopspam's settings in place of the form. Write one that helps real visitors, for example: "Our spam detection classified your submission as spam. Please contact us at name@example.com."
 
 The message only appears when the form submits with Ajax. In the Submission Form block settings, turn on **Enable ajax submission**. If you use the shortcode, add `ajax="true"`. Without Ajax, a blocked submission sends the visitor to your **404 Not Found** page instead.
 
@@ -167,7 +167,7 @@ If a real submission gets blocked, open **[Form Spam Entries](https://help.oopsp
     <tr><td>Pending post status</td><td>Keeps spam off the live site</td><td>Keeps spam off the live site</td><td>None</td><td>Free, built in (your review time)</td></tr>
     <tr><td>Validation rules</td><td>Junk input from browsers</td><td>No</td><td>None</td><td>Free, built in</td></tr>
     <tr><td>Custom validation filter</td><td>The patterns you code</td><td>The patterns you code</td><td>None</td><td>Free, needs code</td></tr>
-    <tr><td>oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
+    <tr><td>Oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
   </tbody>
 </table>
 
@@ -177,9 +177,9 @@ If a real submission gets blocked, open **[Form Spam Entries](https://help.oopsp
 
 Yes, Google reCAPTCHA v3 or Cloudflare Turnstile, plus field validation and the option to hold submissions as pending. These stop many bots, but not human spammers, AI-written messages or bots that post the form request directly.
 
-### **Does oopspam work with Meta Box Frontend Submission?**
+### **Does Oopspam work with Meta Box Frontend Submission?**
 
-Yes. oopspam Anti-Spam supports Meta Box Frontend Submission natively. Turn on **Activate Spam Protection** in the **Meta Box Frontend Submission** section of the plugin settings.
+Yes. Oopspam Anti-Spam supports Meta Box Frontend Submission natively. Turn on **Activate Spam Protection** in the **Meta Box Frontend Submission** section of the plugin settings.
 
 ### **Why do blocked visitors see a 404 page?**
 
@@ -187,15 +187,15 @@ The form isn't using Ajax. Turn on **Enable ajax submission** in the Submission 
 
 ### **Can I block countries or VPNs in Meta Box Frontend Submission?**
 
-Not with Meta Box alone. Use oopspam's country filtering and IP filtering. See [How to block countries in Meta Box Frontend Submission forms](https://www.oopspam.com/blog/how-to-block-countries-in-meta-box-frontend-submission-forms) and [How to block VPN and data center IP submissions in Meta Box Frontend Submission forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-meta-box-frontend-submission-forms).
+Not with Meta Box alone. Use Oopspam's country filtering and IP filtering. See [How to block countries in Meta Box Frontend Submission forms](https://www.oopspam.com/blog/how-to-block-countries-in-meta-box-frontend-submission-forms) and [How to block VPN and data center IP submissions in Meta Box Frontend Submission forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-meta-box-frontend-submission-forms).
 
-### **Should I use a CAPTCHA and oopspam together?**
+### **Should I use a CAPTCHA and Oopspam together?**
 
-You can, but most sites don't need both. oopspam works without adding a challenge to your forms. Add Turnstile or reCAPTCHA only if a specific form still gets bot spam.
+You can, but most sites don't need both. Oopspam works without adding a challenge to your forms. Add Turnstile or reCAPTCHA only if a specific form still gets bot spam.
 
 ## **Final Thoughts**
 
-No single tool stops all spam. Meta Box's CAPTCHA support, pending status and validation handle simple bots and keep junk off your live site. A server-side filter like oopspam catches the rest, including human spam, without adding friction to your forms.
+No single tool stops all spam. Meta Box's CAPTCHA support, pending status and validation handle simple bots and keep junk off your live site. A server-side filter like Oopspam catches the rest, including human spam, without adding friction to your forms.
 
 ## Related guides
 

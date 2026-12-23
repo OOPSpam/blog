@@ -6,7 +6,7 @@ last_modified_at: 2026-01-06T11:36:00.000+08:00
 author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/toolset_header.png
-description: Toolset Forms lacks country blocking. Use oopspam for form-level
+description: Toolset Forms lacks country blocking. Use Oopspam for form-level
   filtering or Cloudflare Firewall to block countries and stop spam effectively.
 tags:
   - Toolset Forms
@@ -16,12 +16,12 @@ tags:
 
 [Toolset Forms](https://toolset.com/home/cred/) does not include built-in [country blocking](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide). To stop spam or unwanted traffic, you need two options:
 
-1. Use [oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) (that’s us 👋) for form-level filtering.
+1. Use [Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) (that’s us 👋) for form-level filtering.
 2. Use [Cloudflare Firewall Rules](https://developers.cloudflare.com/firewall/) to block entire countries at the network level.
 
-## **Option 1: Block Countries in Toolset Forms with oopspam**
+## **Option 1: Block Countries in Toolset Forms with Oopspam**
 
-oopspam Anti-Spam integrates with WordPress and adds country and language filtering to your forms. It prevents unwanted submissions while letting legitimate users through.
+Oopspam Anti-Spam integrates with WordPress and adds country and language filtering to your forms. It prevents unwanted submissions while letting legitimate users through.
 
 ### **Key Features for Toolset Forms**
 
@@ -33,13 +33,13 @@ oopspam Anti-Spam integrates with WordPress and adds country and language filter
 
 ### **How to Set It Up**
 
-Install the oopspam plugin from **Plugins > Add New** in WordPress. Create an account at [oopspam.com](https://app.oopspam.com/Identity/Account/Login) and generate an API key.
+Install the Oopspam plugin from **Plugins > Add New** in WordPress. Create an account at [oopspam.com](https://app.oopspam.com/Identity/Account/Login) and generate an API key.
 
-![oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam dashboard")
+![Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam dashboard")
 
-Paste the API key into **oopspam Anti-Spam > Settings**.
+Paste the API key into **Oopspam Anti-Spam > Settings**.
 
-![Paste the API key into oopspam Anti-Spam](/blog/assets/posts/oopspam-api-key.png "Paste the API key into oopspam Anti-Spam")
+![Paste the API key into Oopspam Anti-Spam](/blog/assets/posts/oopspam-api-key.png "Paste the API key into Oopspam Anti-Spam")
 
 Enable protection for **Toolset Forms** in the plugin settings.
 
@@ -53,11 +53,11 @@ Go to **Country Filtering** and choose whether to block certain countries or all
 
 Blocked and approved submissions appear in two places: inside WordPress under the Spam & Ham [logs](https://help.oopspam.com/wordpress/form-entries/):
 
-![oopspam WordPress under the Spam & Ham logs](/blog/assets/posts/form-spam-entries-oopspam.png "oopspam WordPress under the Spam & Ham logs")
+![Oopspam WordPress under the Spam & Ham logs](/blog/assets/posts/form-spam-entries-oopspam.png "Oopspam WordPress under the Spam & Ham logs")
 
-and in your oopspam Dashboard with more detailed filtering reports:
+and in your Oopspam Dashboard with more detailed filtering reports:
 
-![oopspam Dashboard logs](/blog/assets/posts/screenshot-1.png "oopspam Dashboard logs")
+![Oopspam Dashboard logs](/blog/assets/posts/screenshot-1.png "Oopspam Dashboard logs")
 
 This transparency lets you fine-tune settings and recover valid leads if needed.
 
@@ -79,12 +79,12 @@ Cloudflare will now block all visitors from those countries before they ever rea
 
 ## **Which Method Should You Choose?**
 
-* Use **oopspam** if you want precision — block only form submissions while leaving the rest of your site accessible.
+* Use **Oopspam** if you want precision — block only form submissions while leaving the rest of your site accessible.
 * Use **Cloudflare Firewall** if you need to block all access from a region for security, compliance, or server performance.
 
 ## **Final thoughts**
 
-Toolset Forms does not have built-in country blocking. But with [oopspam](https://www.oopspam.com/), you can filter submissions by region and keep your forms clean. For stronger protection, layer Cloudflare Firewall rules to block entire countries at the network level.
+Toolset Forms does not have built-in country blocking. But with [Oopspam](https://www.oopspam.com/), you can filter submissions by region and keep your forms clean. For stronger protection, layer Cloudflare Firewall rules to block entire countries at the network level.
 
 This combination gives you control, flexibility, and security,  without disrupting legitimate visitors.
 

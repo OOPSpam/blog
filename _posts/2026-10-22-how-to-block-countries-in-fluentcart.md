@@ -5,14 +5,14 @@ date: 2026-10-22T20:39:00.000+08:00
 author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_fluentcart_blockcountries.jpg
-description: Block countries in FluentCart with shipping zones, oopspam country
+description: Block countries in FluentCart with shipping zones, Oopspam country
   filtering, or Cloudflare rules. Stop fake orders from regions you do not sell
   to.
 tags:
   - FluentCart
   - Cloudflare
 ---
-FluentCart has no dedicated country-blocking setting. You can [block countries](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide) three ways. Exclude them in a shipping zone to stop physical-product orders. Use the oopspam Anti-Spam plugin to reject checkout attempts from blocked countries, including digital orders. Use a Cloudflare rule to stop traffic from those countries before it reaches your server.
+FluentCart has no dedicated country-blocking setting. You can [block countries](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide) three ways. Exclude them in a shipping zone to stop physical-product orders. Use the Oopspam Anti-Spam plugin to reject checkout attempts from blocked countries, including digital orders. Use a Cloudflare rule to stop traffic from those countries before it reaches your server.
 
 This guide shows each method, step by step, and when to use it.
 
@@ -26,7 +26,7 @@ The closest native option is shipping zones. Know these limits before you rely o
 * **Address, not location.** Zones read the address the buyer types. A bot can type any address it wants.
 * **No spam check.** FluentCart's Cloudflare Turnstile and its checkout rate limit (5 Place Order requests per 60 seconds per IP) stop simple bots. Neither filters by country.
 
-For real country blocking, add oopspam at checkout or Cloudflare at the edge.
+For real country blocking, add Oopspam at checkout or Cloudflare at the edge.
 
 ## **Method 1: Exclude Countries in FluentCart Shipping Zones**
 
@@ -54,23 +54,23 @@ FluentCart shows buyers only the shipping methods for the zone their address fal
 
 To sell to only a few countries, choose **Selected countries only** instead.
 
-## **Method 2: Block Countries at Checkout With oopspam**
+## **Method 2: Block Countries at Checkout With Oopspam**
 
 Use this to reject [fake orders, card testing, and checkout spam](https://www.oopspam.com/blog/how-to-protect-your-store-from-fake-orders-card-testing-and-checkout-spam) from countries you do not serve. It works for physical and digital products. The rest of your site stays open.
 
-**[oopspam](https://www.oopspam.com/)** checks each FluentCart order by the buyer's IP before it is processed. [FluentCart support](https://www.oopspam.com/blog/5-ways-to-stop-fake-orders-in-fluentcart) was added in oopspam Anti-Spam version 1.2.85.
+**[Oopspam](https://www.oopspam.com/)** checks each FluentCart order by the buyer's IP before it is processed. [FluentCart support](https://www.oopspam.com/blog/5-ways-to-stop-fake-orders-in-fluentcart) was added in Oopspam Anti-Spam version 1.2.85.
 
-Go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
+Go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
 
-![Go to Plugins > Add New, search for oopspam Anti-Spam, then install and activate it.](/blog/assets/posts/oopspam-anti-spam-overview.png "Go to Plugins > Add New, search for oopspam Anti-Spam, then install and activate it.")
+![Go to Plugins > Add New, search for Oopspam Anti-Spam, then install and activate it.](/blog/assets/posts/oopspam-anti-spam-overview.png "Go to Plugins > Add New, search for Oopspam Anti-Spam, then install and activate it.")
 
 [Create a free account](https://app.oopspam.com/Identity/Account/Register) and copy your API key.
 
 ![Create a free account and copy your API key.](/blog/assets/posts/oopspam-dashboard-api.png "Create a free account and copy your API key.")
 
-Go to **Settings > oopspam Anti-Spam** and paste the key.
+Go to **Settings > Oopspam Anti-Spam** and paste the key.
 
-![Go to Settings > oopspam Anti-Spam and paste the key.](/blog/assets/posts/oopspam-api-key.png "Go to Settings > oopspam Anti-Spam and paste the key.")
+![Go to Settings > Oopspam Anti-Spam and paste the key.](/blog/assets/posts/oopspam-api-key.png "Go to Settings > Oopspam Anti-Spam and paste the key.")
 
 Find the **FluentCart** section and turn on **Activate Spam Protection**.
 
@@ -83,14 +83,14 @@ Scroll to **Country Filtering** and pick a mode:
 Scroll to **Country Filtering** and fill in the lists you need:
 
 * **Trusted Countries:** orders from these countries are always allowed and skip all spam checks. Add only your core markets, such as your home country.
-* **Country Allowlist:** when you select countries here, oopspam processes orders only from these countries. Leave it empty to accept every country not on the blocklist.
+* **Country Allowlist:** when you select countries here, Oopspam processes orders only from these countries. Leave it empty to accept every country not on the blocklist.
 * **Country Blocklist:** orders from these countries are rejected, unless the country is also in Trusted Countries. 
 
 Use the quick buttons to add common sets in one click: **Add China and Russia**, **Add countries in Africa**, or **Add countries in the EU**.
 
 Click **Save Changes**.
 
-If your site runs behind Cloudflare or another proxy, turn on **Trust proxy headers**. Without it, oopspam may read the proxy's IP instead of the buyer's.
+If your site runs behind Cloudflare or another proxy, turn on **Trust proxy headers**. Without it, Oopspam may read the proxy's IP instead of the buyer's.
 
 ### **Add these for stronger coverage:**
 
@@ -132,7 +132,7 @@ Without step 5, the rule blocks your whole site for those countries. That includ
 
 ### **Which Method Should You Use?**
 
-Start with oopspam for most stores. Add shipping zones for physical goods and Cloudflare for heavy bot traffic.
+Start with Oopspam for most stores. Add shipping zones for physical goods and Cloudflare for heavy bot traffic.
 
 <style>
   .oopspam-table {
@@ -173,7 +173,7 @@ Start with oopspam for most stores. Add shipping zones for physical goods and Cl
       <td>Countries you cannot ship to</td>
     </tr>
     <tr>
-      <td>oopspam Anti-Spam</td>
+      <td>Oopspam Anti-Spam</td>
       <td>Checkout orders by IP country</td>
       <td>Yes</td>
       <td>Fake orders, card testing, logs</td>
@@ -191,4 +191,4 @@ Start with oopspam for most stores. Add shipping zones for physical goods and Cl
 
 Country blocking is IP-range blocking, not identity checking. VPNs and proxies can make a buyer look like they are somewhere else. Pair country rules with VPN blocking and rate limiting so attackers cannot simply switch locations.
 
-FluentCart's shipping zones control where you ship. oopspam controls who can place an order. Cloudflare controls who can reach your server. Use the layers you need, and review your spam logs weekly.
+FluentCart's shipping zones control where you ship. Oopspam controls who can place an order. Cloudflare controls who can reach your server. Use the layers you need, and review your spam logs weekly.

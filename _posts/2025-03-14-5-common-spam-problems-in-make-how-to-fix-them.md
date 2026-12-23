@@ -18,7 +18,7 @@ Spam can be a serious problem in Make automation workflows, causing fake leads, 
 
 ## **1. Spammy Contact Form Submissions Flooding Your Make Workflows**
 
-![Contact Form 7 connected to oopspam Anti-Spam and Airtable for spam detection and data storage.](/blog/assets/posts/oopspamapp-integromat.png "oopspam Integration with Contact Form 7 and Airtable")
+![Contact Form 7 connected to Oopspam Anti-Spam and Airtable for spam detection and data storage.](/blog/assets/posts/oopspamapp-integromat.png "Oopspam Integration with Contact Form 7 and Airtable")
 
 ### **The Problem**
 
@@ -30,17 +30,17 @@ Spammers use bots to scan the web for unprotected forms and flood them with fake
 
 ### **The Fix: Block Spam at the Entry Point**
 
-* [oopspam’s Make app](https://www.make.com/en/register?promo=oopspam-anti-spam-app-partner-program) analyzes submissions and assigns a spam score, helping you filter out fake entries. However, to prevent spam from hitting your workflows in the first place, use oopspam’s WordPress integration or other website-level solutions before the data reaches Make.
+* [Oopspam’s Make app](https://www.make.com/en/register?promo=oopspam-anti-spam-app-partner-program) analyzes submissions and assigns a spam score, helping you filter out fake entries. However, to prevent spam from hitting your workflows in the first place, use Oopspam’s WordPress integration or other website-level solutions before the data reaches Make.
 * Require email verification, add [reCAPTCHA](https://www.oopspam.com/recaptcha-alternative) (if available), and use dropdowns instead of open text fields where possible.
-* Use Make’s built-in filters to block high-risk entries. You can add a condition to your workflow that stops automation if a submission contains certain spammy words, domains, or has an oopspam spam score above a set threshold.
+* Use Make’s built-in filters to block high-risk entries. You can add a condition to your workflow that stops automation if a submission contains certain spammy words, domains, or has an Oopspam spam score above a set threshold.
 
-### **Stop Spam at the Source with oopspam WordPress Plugin**
+### **Stop Spam at the Source with Oopspam WordPress Plugin**
 
-The best way to block spam before it reaches Make is by filtering it at the website level. The [oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) helps prevent spam from entering contact forms and user registrations, reducing junk data before it even reaches your Make automation workflows.
+The best way to block spam before it reaches Make is by filtering it at the website level. The [Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) helps prevent spam from entering contact forms and user registrations, reducing junk data before it even reaches your Make automation workflows.
 
 ## **2. Fake Leads Polluting Your CRM**
 
-![Automation workflow connecting Jotform, oopspam Anti-Spam, and HubSpot CRM.](/blog/assets/posts/jotform-to-hubspot-crm-automation.png "Jotform to HubSpot CRM Automation with oopspam")
+![Automation workflow connecting Jotform, Oopspam Anti-Spam, and HubSpot CRM.](/blog/assets/posts/jotform-to-hubspot-crm-automation.png "Jotform to HubSpot CRM Automation with Oopspam")
 
 ### **The Problem**
 
@@ -52,8 +52,8 @@ If your Make automation automatically pushes every form submission into your CRM
 
 ### **The Fix: Validate Every Lead Before Storing It**
 
-* Use oopspam’s email verification feature in Make to detect temporary, disposable, or spam domain emails before they enter your workflows.
-* Check IP reputation before adding leads. oopspam can detect submissions from suspicious locations or flagged [IP addresses](https://www.oopspam.com/blog/how-to-block-ips-from-vpn-and-cloud-providers-in-make).
+* Use Oopspam’s email verification feature in Make to detect temporary, disposable, or spam domain emails before they enter your workflows.
+* Check IP reputation before adding leads. Oopspam can detect submissions from suspicious locations or flagged [IP addresses](https://www.oopspam.com/blog/how-to-block-ips-from-vpn-and-cloud-providers-in-make).
 * Store flagged leads in a separate table (Google Sheets or Airtable) for manual review instead of adding them directly to your CRM.
 
 ## **3. Spam in Google Forms, Airtable, and Other Data Collection Tools**
@@ -70,7 +70,7 @@ Public forms are a magnet for spambots, especially when they don’t require aut
 
 ### **The Fix: Add Multi-Layered Protection**
 
-* Connect [oopspam](https://www.oopspam.com/) to your Make workflow to analyze responses in real time. If a submission is flagged as spam, it won’t proceed.
+* Connect [Oopspam](https://www.oopspam.com/) to your Make workflow to analyze responses in real time. If a submission is flagged as spam, it won’t proceed.
 * Enable Google Forms’ built-in validation for emails and required fields.
 * Limit public access to your forms, where possible, require authentication to reduce bot submissions.
 
@@ -88,13 +88,13 @@ Make doesn’t filter emails unless you tell it to. If a spam submission enters 
 
 ### **The Fix: Only Send Alerts for Legitimate Submissions**
 
-* Use oopspam’s filtering to analyze messages before sending alerts.
+* Use Oopspam’s filtering to analyze messages before sending alerts.
 * Set up conditions in Make to block notifications if a spam score is too high.
 * Use digest emails instead of individual alerts. Make’s "[Aggregator](https://www.make.com/en/help/modules/aggregator)" module can batch clean submissions and send a summary instead of a notification for every form entry.
 
 ## **5. Malicious Spam Containing Phishing Links & Harmful Content**
 
-![oopspam Anti-Spam settings interface with various spam filtering options.](/blog/assets/posts/oopspam-anti-spam-settings-panel.png "oopspam Anti-Spam Settings Panel")
+![Oopspam Anti-Spam settings interface with various spam filtering options.](/blog/assets/posts/oopspam-anti-spam-settings-panel.png "Oopspam Anti-Spam Settings Panel")
 
 ### **The Problem**
 
@@ -106,31 +106,31 @@ Make processes data as-is, meaning phishing links can make their way into Slack,
 
 ### **The Fix: Stop Malicious Spam Before It Spreads**
 
-* Enable oopspam’s filtering options in Make to block spam submissions from disposable emails, cloud providers, VPNs, and proxies to prevent spam from reaching your workflows.
+* Enable Oopspam’s filtering options in Make to block spam submissions from disposable emails, cloud providers, VPNs, and proxies to prevent spam from reaching your workflows.
 * Set up keyword-based filters to block messages containing spam-triggering words like "urgent," "reset password," or "click here."
 * Manually review flagged messages before allowing them into customer-facing workflows.
 
-## **Integrating oopspam with Make**
+## **Integrating Oopspam with Make**
 
-If you’re using Make for automation, you can easily connect it with oopspam’s Make app to filter out spam without needing direct API integration. oopspam helps block fake leads, filter out spam form submissions, and [prevent malicious content](https://www.oopspam.com/blog/stop-off-topic-form-submissions-in-make-with-contextual-spam-detection) before it disrupts your workflows—all seamlessly within Make.
+If you’re using Make for automation, you can easily connect it with Oopspam’s Make app to filter out spam without needing direct API integration. Oopspam helps block fake leads, filter out spam form submissions, and [prevent malicious content](https://www.oopspam.com/blog/stop-off-topic-form-submissions-in-make-with-contextual-spam-detection) before it disrupts your workflows—all seamlessly within Make.
 
-### **Steps to Integrate oopspam in Make**
+### **Steps to Integrate Oopspam in Make**
 
-![ A screenshot of the oopspam dashboard showing API usage, average response time, active API key, and a "Test with your data" section featuring sample data for spam detection testing. ](/blog/assets/posts/dashboard-sample-data.png "oopspam Dashboard Overview with API Usage and Testing Features")
+![ A screenshot of the Oopspam dashboard showing API usage, average response time, active API key, and a "Test with your data" section featuring sample data for spam detection testing. ](/blog/assets/posts/dashboard-sample-data.png "Oopspam Dashboard Overview with API Usage and Testing Features")
 
-**1. Add oopspam to Your Make Scenario**
+**1. Add Oopspam to Your Make Scenario**
 
 * In your Make workflow, click the **"+" button** to add a new module.
-* Search for **oopspam Anti-Spam** and select **"Check for Spam."**
+* Search for **Oopspam Anti-Spam** and select **"Check for Spam."**
 
-**2. Create an oopspam Connection**
+**2. Create an Oopspam Connection**
 
 * Click **"Add"** to create a new connection.
-* Enter your **oopspam API key** (found in your oopspam dashboard; check the image above).
+* Enter your **Oopspam API key** (found in your Oopspam dashboard; check the image above).
 
-**3. Map the Form Fields to oopspam**
+**3. Map the Form Fields to Oopspam**
 
-![oopspam Anti-Spam integration settings with email and content filtering.](/blog/assets/posts/spam-settings.png "oopspam Anti-Spam Configuration in Workflow")
+![Oopspam Anti-Spam integration settings with email and content filtering.](/blog/assets/posts/spam-settings.png "Oopspam Anti-Spam Configuration in Workflow")
 
 * **Content** → Map to the **Message field**.
 * **Email** → Map to the **Email field**.
@@ -138,13 +138,13 @@ If you’re using Make for automation, you can easily connect it with oopspam’
 
 **4. Add a Router to Separate Spam and Legitimate Submissions**
 
-* After the oopspam module, add a **Router** to create two paths:
+* After the Oopspam module, add a **Router** to create two paths:
 * * **Spam submissions** (if spam score > 2).
   * **Legitimate submissions** (if spam score ≤ 2).
 
 **5. Handle Spam Submissions**
 
-![Automated spam filtering workflow integrating webhooks, oopspam Anti-Spam, Google Sheets, and email.](/blog/assets/posts/spam-workflow.png "Spam Filtering and Submission Routing Workflow")
+![Automated spam filtering workflow integrating webhooks, Oopspam Anti-Spam, Google Sheets, and email.](/blog/assets/posts/spam-workflow.png "Spam Filtering and Submission Routing Workflow")
 
 * Set a filter: **If spam score > 2, mark submission as spam.**
 * Store spam entries in **Google Sheets** for manual review instead of triggering further actions.
@@ -163,8 +163,8 @@ If you’re using Make for automation, you can easily connect it with oopspam’
 
 Make is a powerful automation tool, but spam can ruin its effectiveness if left unchecked.
 
-By [integrating oopspam with Make](https://help.oopspam.com/other-integrations/make/), you can filter out junk, fake leads, and malicious submissions before they enter your workflows. Whether you’re dealing with form spam, CRM junk, or phishing attempts, a few simple automation tweaks can save time and protect your data.
+By [integrating Oopspam with Make](https://help.oopspam.com/other-integrations/make/), you can filter out junk, fake leads, and malicious submissions before they enter your workflows. Whether you’re dealing with form spam, CRM junk, or phishing attempts, a few simple automation tweaks can save time and protect your data.
 
-Start by integrating oopspam and testing it on your most-used workflows. Check out our [documentation](https://www.oopspam.com/help) or [contact our support team](https://www.oopspam.com/#contact) if you need help setting up.
+Start by integrating Oopspam and testing it on your most-used workflows. Check out our [documentation](https://www.oopspam.com/help) or [contact our support team](https://www.oopspam.com/#contact) if you need help setting up.
 
 Have a spam-free day!

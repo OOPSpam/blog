@@ -6,15 +6,15 @@ author: daniella
 hub: automation
 image: /blog/assets/posts/meta_pardot_spam_prospects.png
 description: "Stop spam prospects in Account Engagement (Pardot) with reCAPTCHA,
-  honeypots, automation rules and oopspam via Zapier or API, before they reach
+  honeypots, automation rules and Oopspam via Zapier or API, before they reach
   Salesforce."
 tags:
   - Zapier
   - Salesforce
 ---
-The best way to stop spam in Account Engagement (Pardot) is to stop it before it becomes a prospect. Start with the free built-in options: turn on reCAPTCHA for Account Engagement forms, add a honeypot field to form handlers, and clean up what gets through with automation rules. To catch spam typed by real people and bots that skip reCAPTCHA, check each submission with oopspam (that's us 👋) before it reaches Account Engagement, either with Zapier or with the oopspam API.
+The best way to stop spam in Account Engagement (Pardot) is to stop it before it becomes a prospect. Start with the free built-in options: turn on reCAPTCHA for Account Engagement forms, add a honeypot field to form handlers, and clean up what gets through with automation rules. To catch spam typed by real people and bots that skip reCAPTCHA, check each submission with Oopspam (that's us 👋) before it reaches Account Engagement, either with Zapier or with the Oopspam API.
 
-Marketing Cloud Account Engagement, formerly Pardot, is Salesforce's B2B marketing automation platform. It collects leads two ways: forms you build inside Account Engagement, and form handlers that connect your own website forms to it. Spam reaches both. Fake prospects fill your database, sync to Salesforce, trigger completion actions and get added to email lists. Emails to fake addresses bounce, which hurts your sender reputation. This guide covers 5 ways to stop them, ordered by setup effort: free built-in options first, then oopspam.
+Marketing Cloud Account Engagement, formerly Pardot, is Salesforce's B2B marketing automation platform. It collects leads two ways: forms you build inside Account Engagement, and form handlers that connect your own website forms to it. Spam reaches both. Fake prospects fill your database, sync to Salesforce, trigger completion actions and get added to email lists. Emails to fake addresses bounce, which hurts your sender reputation. This guide covers 5 ways to stop them, ordered by setup effort: free built-in options first, then Oopspam.
 
 ## **Why Does Account Engagement Get Spam?**
 
@@ -61,22 +61,22 @@ If bots keep hitting one form handler, create a new form handler, update your we
 
 It's a quick reset, not a fix. A bot that reads your page will find the new URL too.
 
-## **5. Filter Submissions with oopspam Before They Reach Account Engagement**
+## **5. Filter Submissions with Oopspam Before They Reach Account Engagement**
 
-The methods above either miss human spam or clean up after the prospect exists. A spam filter in front of Account Engagement stops both. [oopspam](https://www.oopspam.com/) scores each submission's message, IP address and email, and returns a spam score from 0 to 6. A score of 3 or more means spam ([API docs](https://www.oopspam.com/docs/)). Optional rules block disposable emails, VPNs, data center IPs, countries and languages.
+The methods above either miss human spam or clean up after the prospect exists. A spam filter in front of Account Engagement stops both. [Oopspam](https://www.oopspam.com/) scores each submission's message, IP address and email, and returns a spam score from 0 to 6. A score of 3 or more means spam ([API docs](https://www.oopspam.com/docs/)). Optional rules block disposable emails, VPNs, data center IPs, countries and languages.
 
 You can connect it two ways:
 
 * **Zapier:** no code. Best if your form already works with Zapier, or you want to flag spam prospects automatically.
-* **The oopspam API:** a developer adds a check on your server before the data goes to the form handler. Best for custom website forms.
+* **The Oopspam API:** a developer adds a check on your server before the data goes to the form handler. Best for custom website forms.
 
-Both start the same way: [create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+Both start the same way: [create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
 ### **Option A: Filter Spam with Zapier (No Code)**
 
-Zapier connects your form, oopspam and Account Engagement. In Zapier, Account Engagement appears as **Pardot**. It offers triggers such as **New Form Submission** and **New Prospect**, and actions such as **Create Prospect**, **Find or Create Prospect** and **Add Prospect to List** ([Zapier](https://zapier.com/apps/pardot/integrations)). The oopspam app adds a **Check for Spam** action. A Zap with a filter step needs a paid Zapier plan, and each spam check uses one task.
+Zapier connects your form, Oopspam and Account Engagement. In Zapier, Account Engagement appears as **Pardot**. It offers triggers such as **New Form Submission** and **New Prospect**, and actions such as **Create Prospect**, **Find or Create Prospect** and **Add Prospect to List** ([Zapier](https://zapier.com/apps/pardot/integrations)). The Oopspam app adds a **Check for Spam** action. A Zap with a filter step needs a paid Zapier plan, and each spam check uses one task.
 
 There are two ways to set it up.
 
@@ -85,17 +85,17 @@ There are two ways to set it up.
 Use this for your website forms. Instead of posting to a form handler, your form sends each submission to Zapier, and only clean submissions become prospects.
 
 1. **Trigger:** if your form builder has a Zapier app, such as Webflow, Typeform or Jotform, choose it and its new-submission event. For Webflow, that's **New Form Submission**. For a custom HTML form, use **Webhooks by Zapier** with **Catch Hook**, and post your form data to the webhook URL Zapier gives you ([Zapier help](https://help.zapier.com/hc/en-us/articles/8496288690317-Trigger-Zaps-from-webhooks)).
-2. **Check for Spam:** add an **oopspam** step and choose **Check for Spam**. Connect your oopspam API key. Map the message to **Content**, the visitor's IP to **Sender IP** and the email to **Email**. Turn on extra options, such as blocking disposable emails, if you need them.
+2. **Check for Spam:** add an **Oopspam** step and choose **Check for Spam**. Connect your Oopspam API key. Map the message to **Content**, the visitor's IP to **Sender IP** and the email to **Email**. Turn on extra options, such as blocking disposable emails, if you need them.
 3. **Filter:** add [Filter by Zapier](https://help.zapier.com/hc/en-us/articles/8496276332557-Add-conditions-to-Zaps-with-filters). Set **Only continue if** to **Spam Score**, **(Number) Less than**, **3**.
 4. **Create the prospect:** add a **Pardot** step with **Create Prospect**, or **Find or Create Prospect** to avoid duplicates. Map the email, name and other fields.
 
-![Map the form fields to the oopspam Check for Spam action](/blog/assets/posts/zapier-oopspam-fields.png "Map the form fields to the oopspam Check for Spam action")
+![Map the form fields to the Oopspam Check for Spam action](/blog/assets/posts/zapier-oopspam-fields.png "Map the form fields to the Oopspam Check for Spam action")
 
-![A custom form posts to Webhooks by Zapier, oopspam checks it, and only submissions scoring under 3 create a prospect](/blog/assets/posts/zapier-pardot-webhook-zap.png "A custom form posts to Webhooks by Zapier, oopspam checks it, and only submissions scoring under 3 create a prospect")
+![A custom form posts to Webhooks by Zapier, Oopspam checks it, and only submissions scoring under 3 create a prospect](/blog/assets/posts/zapier-pardot-webhook-zap.png "A custom form posts to Webhooks by Zapier, Oopspam checks it, and only submissions scoring under 3 create a prospect")
 
 With Webflow, the Zap is the same except for the trigger:
 
-![A Webflow form submission checked by oopspam before it creates a prospect](/blog/assets/posts/zapier-pardot-webflow-zap.png "A Webflow form submission checked by oopspam before it creates a prospect")
+![A Webflow form submission checked by Oopspam before it creates a prospect](/blog/assets/posts/zapier-pardot-webflow-zap.png "A Webflow form submission checked by Oopspam before it creates a prospect")
 
 Test the filter with a normal entry. Zapier should report that your Zap would have continued.
 
@@ -108,15 +108,15 @@ If you keep your Account Engagement forms or form handlers, check each new prosp
 3. **Filter:** set **Only continue if** to **Spam Score**, **(Number) Greater than**, **2**, so submissions scoring 3 or more continue.
 4. **Flag:** add a **Pardot** step with **Add Prospect to List** and choose your "Spam" list. An automation rule can then stop those prospects from syncing to Salesforce.
 
-![A New Prospect trigger, oopspam check and filter that add spam prospects to a list](/blog/assets/posts/zapier-pardot-flag-spam-zap.png "A New Prospect trigger, oopspam check and filter that add spam prospects to a list")
+![A New Prospect trigger, Oopspam check and filter that add spam prospects to a list](/blog/assets/posts/zapier-pardot-flag-spam-zap.png "A New Prospect trigger, Oopspam check and filter that add spam prospects to a list")
 
 This flags spam rather than blocking it, because the prospect already exists. The Pardot trigger also checks for new prospects on a schedule, so there's a delay of a few minutes.
 
-For a full walkthrough of the oopspam steps, see [Add Spam Protection to Embedded Forms Using oopspam and Zapier](https://www.oopspam.com/blog/add-spam-protection-to-embedded-forms-using-oopspam-and-zapier).
+For a full walkthrough of the Oopspam steps, see [Add Spam Protection to Embedded Forms Using Oopspam and Zapier](https://www.oopspam.com/blog/add-spam-protection-to-embedded-forms-using-oopspam-and-zapier).
 
-### **Option B: Filter Spam with the oopspam API (For Developers)**
+### **Option B: Filter Spam with the Oopspam API (For Developers)**
 
-This is the most complete setup. Your website form posts to your own server instead of the form handler. Your server checks the submission with oopspam and forwards only clean submissions to Account Engagement, using a server-side post to the form handler ([Nebula Consulting](https://nebulaconsulting.co.uk/insights/using-account-engagement-form-handlers/)). Bots never see the form handler URL, so they can't post to it directly.
+This is the most complete setup. Your website form posts to your own server instead of the form handler. Your server checks the submission with Oopspam and forwards only clean submissions to Account Engagement, using a server-side post to the form handler ([Nebula Consulting](https://nebulaconsulting.co.uk/insights/using-account-engagement-form-handlers/)). Bots never see the form handler URL, so they can't post to it directly.
 
 1. Change your form's `action` to an endpoint on your server, for example `/contact`.
 2. On the server, send the message, the visitor's IP and the email to `https://api.oopspam.com/v1/spamdetection`, with your API key in the `X-Api-Key` header.
@@ -262,11 +262,11 @@ exit;
 
 A few things to know:
 
-* **Send the visitor's IP, not your server's.** oopspam checks `senderIP` against IP blocklists. Behind Cloudflare or a load balancer, read it from the forwarding header, as above.
+* **Send the visitor's IP, not your server's.** Oopspam checks `senderIP` against IP blocklists. Behind Cloudflare or a load balancer, read it from the forwarding header, as above.
 * **Add rules in the request.** Use `blockedCountries` or `allowedCountries`, `allowedLanguages`, `blockVPN` and `blockDC` to filter by location, language and network. The [API docs](https://www.oopspam.com/docs/) list every option.
 * **Tracking can change.** A submission forwarded from your server doesn't carry the visitor's browser cookie, so Account Engagement may not link the new prospect to their earlier page views. Test it before you switch your main forms.
 
-![Review checked submissions and their spam scores in the oopspam Logs](/blog/assets/posts/netcore/log-dashboard.png "Review checked submissions and their spam scores in the oopspam Logs")
+![Review checked submissions and their spam scores in the Oopspam Logs](/blog/assets/posts/netcore/log-dashboard.png "Review checked submissions and their spam scores in the Oopspam Logs")
 
 ## **Comparison**
 
@@ -339,15 +339,15 @@ A few things to know:
       <td>Free</td>
     </tr>
     <tr>
-      <td>oopspam with Zapier</td>
+      <td>Oopspam with Zapier</td>
       <td>Yes</td>
       <td>Yes</td>
       <td>Yes, when Zapier replaces the form handler</td>
       <td>Low, no code</td>
-      <td>Free oopspam plan, paid Zapier plan</td>
+      <td>Free Oopspam plan, paid Zapier plan</td>
     </tr>
     <tr>
-      <td>oopspam API</td>
+      <td>Oopspam API</td>
       <td>Yes</td>
       <td>Yes</td>
       <td>Yes</td>
@@ -361,7 +361,7 @@ A few things to know:
 
 ### **Does Account Engagement have built-in spam protection?**
 
-Yes, for forms built in Account Engagement. Turn on **Enable explicit bot protecting using reCAPTCHA** in the Advanced tab of the form's Look and Feel step. Form handlers have no built-in spam filter, so use a honeypot, automation rules or a filter like oopspam.
+Yes, for forms built in Account Engagement. Turn on **Enable explicit bot protecting using reCAPTCHA** in the Advanced tab of the form's Look and Feel step. Form handlers have no built-in spam filter, so use a honeypot, automation rules or a filter like Oopspam.
 
 ### **Can I add reCAPTCHA to a Pardot form handler?**
 
@@ -369,9 +369,9 @@ You can add reCAPTCHA to your own website form, but it only helps if your server
 
 ### **How do I delete spam prospects already in Account Engagement?**
 
-Build an automation rule that matches the spam, add those prospects to a list, stop them from syncing to Salesforce, then delete them from the list. The oopspam Zapier setup can add new spam prospects to that list for you.
+Build an automation rule that matches the spam, add those prospects to a list, stop them from syncing to Salesforce, then delete them from the list. The Oopspam Zapier setup can add new spam prospects to that list for you.
 
-### **Do I need a developer to use oopspam with Account Engagement?**
+### **Do I need a developer to use Oopspam with Account Engagement?**
 
 No. The Zapier setup needs no code. The API setup gives you the most control and keeps bots away from your form handler, but it needs someone who can change your server.
 
@@ -381,11 +381,11 @@ Yes, for the better. Spam stopped before Account Engagement never becomes a pros
 
 ## **Final Thoughts**
 
-Account Engagement's reCAPTCHA protects its own forms, and honeypots, automation rules and fresh form handlers reduce the damage on form handlers. None of them stop human spam, and most act after the prospect exists. oopspam checks each submission first, with Zapier or the API, so only real leads reach Account Engagement and Salesforce.
+Account Engagement's reCAPTCHA protects its own forms, and honeypots, automation rules and fresh form handlers reduce the damage on form handlers. None of them stop human spam, and most act after the prospect exists. Oopspam checks each submission first, with Zapier or the API, so only real leads reach Account Engagement and Salesforce.
 
 ## Related guides
 
-- [Add Spam Protection to Embedded Forms Using oopspam and Zapier](https://www.oopspam.com/blog/add-spam-protection-to-embedded-forms-using-oopspam-and-zapier)
+- [Add Spam Protection to Embedded Forms Using Oopspam and Zapier](https://www.oopspam.com/blog/add-spam-protection-to-embedded-forms-using-oopspam-and-zapier)
 - [How to Block Disposable and Fake Emails from Entering Your CRM via Zapier](https://www.oopspam.com/blog/how-to-block-disposable-and-fake-emails-from-entering-your-crm-via-zapier)
-- [Stop Spam on HubSpot Contact Forms Using Zapier and oopspam](https://www.oopspam.com/blog/hubspot-contactform-spam)
+- [Stop Spam on HubSpot Contact Forms Using Zapier and Oopspam](https://www.oopspam.com/blog/hubspot-contactform-spam)
 - [How to Reduce Zapier Costs by Filtering Spam from Your Contact Forms](https://www.oopspam.com/blog/how-to-reduce-zapier-costs-by-filtering-spam-from-your-contact-forms)

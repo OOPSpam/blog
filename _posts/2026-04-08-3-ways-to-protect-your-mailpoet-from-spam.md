@@ -6,7 +6,7 @@ last_modified_at: 2026-11-04T10:21:00.000Z
 author: chazie
 hub: email-lists
 image: /blog/assets/posts/header_mailpoet.png
-description: Protect MailPoet from spam with oopspam, double opt-in, CAPTCHA,
+description: Protect MailPoet from spam with Oopspam, double opt-in, CAPTCHA,
   and email authentication. Improve deliverability and keep your list clean.
 tags:
   - MailPoet
@@ -17,7 +17,7 @@ tags:
 
 Spam signups in [MailPoet](https://www.mailpoet.com/) do more than clutter your list. They affect deliverability, increase bounce rates, and can damage your sender reputation.
 
-The most effective way to protect MailPoet is to combine three key approaches: enable MailPoet’s built-in protections, secure your technical setup, and add a dedicated anti-spam plugin such as oopspam (that's us 👋). If you set these up properly, you can significantly reduce spam while keeping your forms easy to use.
+The most effective way to protect MailPoet is to combine three key approaches: enable MailPoet’s built-in protections, secure your technical setup, and add a dedicated anti-spam plugin such as Oopspam (that's us 👋). If you set these up properly, you can significantly reduce spam while keeping your forms easy to use.
 
 ## **1. Use MailPoet’s Built-In Protections**
 
@@ -137,27 +137,27 @@ To set up [Cloudflare](https://www.cloudflare.com/):
 
 A WAF is especially useful if your site receives high traffic or repeated spam attacks.
 
-## **3. Install an Anti-Spam Plugin (oopspam)**
+## **3. Install an Anti-Spam Plugin (Oopspam)**
 
 MailPoet includes basic protection, but it is not always enough for modern spam. Bots today can bypass simple checks and submit forms at scale.
 
-This is where a dedicated anti-spam plugin like oopspam helps.
+This is where a dedicated anti-spam plugin like Oopspam helps.
 
-[oopspam](https://www.oopspam.com/) filters submissions in real time by analyzing behavior, content, and origin. It works in the background, so users do not experience extra steps like puzzles or checkboxes.
+[Oopspam](https://www.oopspam.com/) filters submissions in real time by analyzing behavior, content, and origin. It works in the background, so users do not experience extra steps like puzzles or checkboxes.
 
 ### **How to set it up**
 
-Start by installing the plugin. Go to **Plugins → Add New**, search for **“[oopspam Anti-Spam](https://www.oopspam.com/wordpress)”**, then install and activate it.
+Start by installing the plugin. Go to **Plugins → Add New**, search for **“[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)”**, then install and activate it.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-Next, connect your site using an API key. [Create an account](https://app.oopspam.com/Identity/Account/Login) on the oopspam website and copy your API key from the dashboard.
+Next, connect your site using an API key. [Create an account](https://app.oopspam.com/Identity/Account/Login) on the Oopspam website and copy your API key from the dashboard.
 
-![oopspam account](/blog/assets/posts/oopspam-dashboard-api.png "oopspam account")
+![Oopspam account](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam account")
 
-Go to **Settings → oopspam** in WordPress and paste the API key and save.
+Go to **Settings → Oopspam** in WordPress and paste the API key and save.
 
-![oopspam Settings](/blog/assets/posts/oopspam-api-key.png "oopspam Settings")
+![Oopspam Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam Settings")
 
 Then **activate spam protection for your MailPoet**. 
 
@@ -167,7 +167,7 @@ Once activated, it begins filtering submissions automatically.
 
 ### **What it helps with**
 
-oopspam gives you control over how submissions are handled. You can:
+Oopspam gives you control over how submissions are handled. You can:
 
 * [Limit how many times](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-mailpoet) an IP or email can submit
 * Block or allow [specific countries](https://www.oopspam.com/blog/how-to-block-countries-in-mailpoet)
@@ -180,6 +180,6 @@ It also provides [logs](https://help.oopspam.com/wordpress/form-entries/), so yo
 
 MailPoet spam is not just a form issue. It affects your entire email system, from list quality to deliverability.
 
-Start with MailPoet’s built-in protections like double opt-in and CAPTCHA. Then strengthen your setup with proper email authentication and a firewall. Finally, add oopspam to filter the advanced spam that gets through.
+Start with MailPoet’s built-in protections like double opt-in and CAPTCHA. Then strengthen your setup with proper email authentication and a firewall. Finally, add Oopspam to filter the advanced spam that gets through.
 
 With these steps in place, you can reduce spam, protect your sender reputation, and maintain a clean, high-quality subscriber list.

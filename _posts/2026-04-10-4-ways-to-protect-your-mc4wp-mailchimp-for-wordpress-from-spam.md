@@ -7,7 +7,7 @@ author: chazie
 hub: email-lists
 image: /blog/assets/posts/mc4wp_header_meta.png
 description: "Protect your MC4WP: Mailchimp for WordPress forms from spam with 4
-  proven methods, including double opt-in, CAPTCHA, oopspam, and Cloudflare
+  proven methods, including double opt-in, CAPTCHA, Oopspam, and Cloudflare
   WAF."
 tags:
   - "MC4WP: Mailchimp for WordPress"
@@ -93,27 +93,27 @@ It also allows you to filter data center traffic, helping prevent automated atta
 3. Go to **Security → Settings** and set the level to **Medium** or higher
 4. Enable **Bot Protection / Bot Fight Mode**
 
-## **4. Add a Dedicated Anti-Spam Layer (oopspam)**
+## **4. Add a Dedicated Anti-Spam Layer (Oopspam)**
 
 Double opt-in helps, but it doesn’t stop everything, especially bots that repeatedly hit your MC4WP form or trigger Mailchimp API requests.
 
 That’s where a dedicated anti-spam layer becomes important.
 
-[oopspam](https://www.oopspam.com/) (that's us 👋) filters submissions before they are sent to Mailchimp. This means spam is blocked early, without affecting your audience or API usage. Unlike CAPTCHA-based tools, it runs in the background, so users don’t need to solve puzzles or take extra steps.
+[Oopspam](https://www.oopspam.com/) (that's us 👋) filters submissions before they are sent to Mailchimp. This means spam is blocked early, without affecting your audience or API usage. Unlike CAPTCHA-based tools, it runs in the background, so users don’t need to solve puzzles or take extra steps.
 
 ### **How to set it up**
 
-Go to **Plugins → Add New** in WordPress. Search for **“[oopspam Anti-Spam](https://www.oopspam.com/wordpress)”**, then install and activate.
+Go to **Plugins → Add New** in WordPress. Search for **“[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)”**, then install and activate.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-[Create an account](https://app.oopspam.com/Identity/Account/Login) on the oopspam website and copy your API key.
+[Create an account](https://app.oopspam.com/Identity/Account/Login) on the Oopspam website and copy your API key.
 
-![oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam dashboard")
+![Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam dashboard")
 
-Go to **Settings → oopspam** and paste your API key.
+Go to **Settings → Oopspam** and paste your API key.
 
-![oopspam Settings](/blog/assets/posts/oopspam-api-key.png "oopspam Settings")
+![Oopspam Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam Settings")
 
 Once connected, enable protection for your MC4WP. The plugin will start filtering submissions automatically.
 
@@ -121,7 +121,7 @@ Once connected, enable protection for your MC4WP. The plugin will start filterin
 
 ### **What it helps with**
 
-oopspam gives you more control over how form submissions are handled:
+Oopspam gives you more control over how form submissions are handled:
 
 * Blocks known [spam IPs and bot networks](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-mc4wp-mailchimp-for-wordpress)
 * Filters VPN, proxy, and data center traffic

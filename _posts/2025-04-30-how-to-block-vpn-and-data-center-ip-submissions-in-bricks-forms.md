@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /assets/posts/how-to-block-vpn-and-data-center-ip-submissions-in-bricks-forms.jpg
 description: Protect your Bricks Forms from spam and fake entries. Learn how to
-  block VPN and cloud traffic using oopspam or Cloudflare for a more secure
+  block VPN and cloud traffic using Oopspam or Cloudflare for a more secure
   WordPress site.
 tags:
   - Bricks Forms
@@ -17,7 +17,7 @@ tags:
 
 [Bricks](https://bricksbuilder.io/) builder gives developers and designers powerful tools to build fast, modern WordPress sites—including easy-to-integrate forms. But if you're using Bricks Forms, you've likely faced the issue of spam submissions. Many of these come from bots leveraging VPNs and cloud infrastructure to bypass filters.
 
-In this guide, we’ll explain why blocking VPN and data center traffic is essential for spam protection in Bricks Forms—and how to do it either manually via Cloudflare or instantly with the oopspam WordPress plugin.
+In this guide, we’ll explain why blocking VPN and data center traffic is essential for spam protection in Bricks Forms—and how to do it either manually via Cloudflare or instantly with the Oopspam WordPress plugin.
 
 ## **Why VPN and Cloud IP Blocking Matters in Bricks Forms**
 
@@ -67,11 +67,11 @@ Every network provider (including cloud platforms and VPN services) has a unique
 
 This method is best suited for developers or site managers comfortable with network-level tools.
 
-## **Method 2: Block VPN and Cloud IPs in Bricks Forms with oopspam (One-Click Setup)**
+## **Method 2: Block VPN and Cloud IPs in Bricks Forms with Oopspam (One-Click Setup)**
 
-![oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam WordPress plugin")
+![Oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam WordPress plugin")
 
-Prefer a faster, automated solution? The **[oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) works seamlessly with [Bricks Forms](https://bricksbuilder.io/forms/) and takes just minutes to set up.
+Prefer a faster, automated solution? The **[Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) works seamlessly with [Bricks Forms](https://bricksbuilder.io/forms/) and takes just minutes to set up.
 
 It includes two smart toggles under IP Filtering:
 
@@ -80,7 +80,7 @@ It includes two smart toggles under IP Filtering:
 
 With these enabled, you can reduce form spam at the source—no complex rule sets, no manual filtering.
 
-### **Why oopspam Works So Well with Bricks Forms**
+### **Why Oopspam Works So Well with Bricks Forms**
 
 The plugin connects to an intelligent, real-time database of:
 
@@ -88,23 +88,23 @@ The plugin connects to an intelligent, real-time database of:
 * VPN and proxy networks
 * Updated reputation and behavior data
 
-This means oopspam not only catches known threats but also adapts to block emerging spam sources—without bloating your site or requiring constant manual input.
+This means Oopspam not only catches known threats but also adapts to block emerging spam sources—without bloating your site or requiring constant manual input.
 
 It integrates quietly in the background and works alongside other Bricks Builder features without conflict.
 
-## **How to Enable VPN and Cloud IP Blocking with oopspam for Bricks Forms**
+## **How to Enable VPN and Cloud IP Blocking with Oopspam for Bricks Forms**
 
-![oopspam Anti-Spam Dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam Anti-Spam Dashboard")
+![Oopspam Anti-Spam Dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam Anti-Spam Dashboard")
 
 ### **Step 1: Install the Plugin**
 
 From your WordPress dashboard:
 
 * Go to **Plugins > Add New**
-* Search for **oopspam Anti-Spam**
+* Search for **Oopspam Anti-Spam**
 * Install and activate the latest version
 
-Then go to the [oopspam Dashboard](https://app.oopspam.com/Identity/Account/Login) and get your API key.
+Then go to the [Oopspam Dashboard](https://app.oopspam.com/Identity/Account/Login) and get your API key.
 
 ### **Step 2: Configure the Plugin Settings**
 
@@ -112,8 +112,8 @@ Then go to the [oopspam Dashboard](https://app.oopspam.com/Identity/Account/Logi
 
 In WordPress:
 
-* Navigate to **Settings > oopspam Anti-Spam**
-* Under the **General** tab, choose **oopspam Dashboard** as your source
+* Navigate to **Settings > Oopspam Anti-Spam**
+* Under the **General** tab, choose **Oopspam Dashboard** as your source
 * Paste your API key into the “**My API Key**” field
 
 When Bricks Forms is detected, a spam protection panel will be shown.
@@ -137,7 +137,7 @@ Click **Save Changes** and you’re done! Your Bricks Forms are now actively pro
 ## **Tips for Smarter Spam Prevention in Bricks**
 
 * **Monitor your audience:** VPN blocking can sometimes interfere with legitimate users—review flagged entries periodically.
-* **Use layered filtering:** Combine IP filtering with [oopspam’s](https://www.oopspam.com/) other features, such as:
+* **Use layered filtering:** Combine IP filtering with [Oopspam’s](https://www.oopspam.com/) other features, such as:
 * * Country restrictions
 
   * Keyword detection
@@ -152,6 +152,6 @@ This layered approach gives your forms the best chance at staying clean.
 
 Bricks Builder empowers you to design stunning, dynamic websites—but without the right protections, your Bricks Forms can become easy targets for spammers.
 
-Blocking VPN and data center IPs offers a powerful way to stop spam before it starts. And with the oopspam plugin, you can implement this protection in minutes—no technical headaches, just reliable results.
+Blocking VPN and data center IPs offers a powerful way to stop spam before it starts. And with the Oopspam plugin, you can implement this protection in minutes—no technical headaches, just reliable results.
 
-Ready to keep your [Bricks Forms spam-free](https://www.oopspam.com/blog/spam-protection-for-bricks)? Install oopspam today and enjoy the peace of mind that comes with intelligent form security.
+Ready to keep your [Bricks Forms spam-free](https://www.oopspam.com/blog/spam-protection-for-bricks)? Install Oopspam today and enjoy the peace of mind that comes with intelligent form security.

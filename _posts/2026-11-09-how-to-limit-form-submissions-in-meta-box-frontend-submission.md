@@ -6,12 +6,12 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_metabox_limit_submissions.png
 description: Meta Box can't limit submissions per IP, email or hour. Add rate
-  limiting to Meta Box Frontend Submission forms with oopspam or Cloudflare.
+  limiting to Meta Box Frontend Submission forms with Oopspam or Cloudflare.
 tags:
   - Meta Box
   - Cloudflare
 ---
-Meta Box has no setting to limit form submissions. MB Frontend Submission accepts as many entries as anyone sends, from the same IP or email. To cap how often one visitor can submit, add rate limiting with the oopspam Anti-Spam plugin (that's us 👋), which sets hourly limits per IP and per email. Cloudflare's rate limiting rules add a coarser limit at the network edge.
+Meta Box has no setting to limit form submissions. MB Frontend Submission accepts as many entries as anyone sends, from the same IP or email. To cap how often one visitor can submit, add rate limiting with the Oopspam Anti-Spam plugin (that's us 👋), which sets hourly limits per IP and per email. Cloudflare's rate limiting rules add a coarser limit at the network edge.
 
 [Meta Box](https://metabox.io/)'s **MB Frontend Submission** extension lets visitors submit posts, listings and other content from the front end. Without a limit, one bot can create hundreds of posts in minutes. This guide covers each option, step by step.
 
@@ -24,17 +24,17 @@ Meta Box has no setting to limit form submissions. MB Frontend Submission accept
 
 For real rate limiting, add it on top.
 
-## **Method 1: Rate Limit Submissions per IP and Email with oopspam**
+## **Method 1: Rate Limit Submissions per IP and Email with Oopspam**
 
-The [oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Meta Box Frontend Submission natively. It checks each submission on the server and blocks visitors who go over your hourly limit, before Meta Box saves anything.
+The [Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Meta Box Frontend Submission natively. It checks each submission on the server and blocks visitors who go over your hourly limit, before Meta Box saves anything.
 
 ### **How to Set It Up**
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
@@ -47,7 +47,7 @@ Open the **Rate Limiting** tab and turn on **Enable Rate Limiting**. Then set yo
 * **Max submissions per IP per hour:** how many times one IP address can submit in an hour.
 * **Max submissions per email per hour:** how many times one email address can submit in an hour.
 * **Block duration (in hours):** how long an IP or email stays blocked after hitting the limit.
-* **Data clean-up frequency (in hours):** how often oopspam clears the table it uses to track submissions.
+* **Data clean-up frequency (in hours):** how often Oopspam clears the table it uses to track submissions.
 
 Click **Save Changes**.
 
@@ -73,7 +73,7 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
 
 ### **Add More Filters**
 
-[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with oopspam's other filters:
+[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with Oopspam's other filters:
 
 * **VPN and data center blocking:** see [How to block VPN and data center IP submissions in Meta Box Frontend Submission forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-meta-box-frontend-submission-forms).
 * **Country filtering:** see [How to block countries in Meta Box Frontend Submission forms](https://www.oopspam.com/blog/how-to-block-countries-in-meta-box-frontend-submission-forms).
@@ -83,7 +83,7 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
 
 If your site runs behind [Cloudflare](https://www.cloudflare.com/), a [rate limiting rule](https://developers.cloudflare.com/waf/rate-limiting-rules/) can stop bursts of requests at the network edge, before they reach WordPress. The path to limit depends on how your form submits:
 
-* **With Ajax on** (needed for oopspam's spam message), the form posts to `/wp-admin/admin-ajax.php`.
+* **With Ajax on** (needed for Oopspam's spam message), the form posts to `/wp-admin/admin-ajax.php`.
 * **With Ajax off**, the form posts back to the page it sits on, for example `/submit-listing/`.
 
 1. In the [Cloudflare dashboard](https://dash.cloudflare.com/), go to **Security > Security Rules**.
@@ -99,7 +99,7 @@ Three things to know:
 * **It counts more than submissions.** On `admin-ajax.php`, other plugins' requests count too, such as live search or cart updates. On a page path, page views count too. Set the limit high enough that normal browsing never hits it, and test after deploying.
 * **It doesn't know about emails.** Cloudflare counts by IP only, so it can't stop one email address from submitting again from a new IP.
 
-Use Cloudflare for burst protection and oopspam for the hourly per-IP and per-email limits.
+Use Cloudflare for burst protection and Oopspam for the hourly per-IP and per-email limits.
 
 ## **Which Method Should You Use?**
 
@@ -135,8 +135,8 @@ Use Cloudflare for burst protection and oopspam for the hourly per-IP and per-em
     </tr>
   </thead>
   <tbody>
-    <tr><td>Stop one visitor from flooding a form</td><td>oopspam rate limiting per IP</td></tr>
-    <tr><td>Stop repeat submissions from one email address</td><td>oopspam rate limiting per email</td></tr>
+    <tr><td>Stop one visitor from flooding a form</td><td>Oopspam rate limiting per IP</td></tr>
+    <tr><td>Stop repeat submissions from one email address</td><td>Oopspam rate limiting per email</td></tr>
     <tr><td>Stop fast bursts before they reach WordPress</td><td>Cloudflare rate limiting rule</td></tr>
     <tr><td>Keep a flood off your live site</td><td>Meta Box pending post status</td></tr>
   </tbody>
@@ -146,7 +146,7 @@ Use Cloudflare for burst protection and oopspam for the hourly per-IP and per-em
 
 ### **Can Meta Box limit submissions per user?**
 
-No. MB Frontend Submission has no limit per IP, email, user or time period. Use oopspam for hourly limits per IP and per email.
+No. MB Frontend Submission has no limit per IP, email, user or time period. Use Oopspam for hourly limits per IP and per email.
 
 ### **What limit should I set?**
 
@@ -162,7 +162,7 @@ The form isn't using Ajax. Turn on **Enable ajax submission** in the Submission 
 
 ## **Final Thoughts**
 
-Meta Box can't limit submissions on its own. oopspam adds hourly limits per IP and per email in a few minutes, alongside its other spam checks. Cloudflare adds burst protection at the network edge. Holding submissions as pending keeps whatever gets through off your live site.
+Meta Box can't limit submissions on its own. Oopspam adds hourly limits per IP and per email in a few minutes, alongside its other spam checks. Cloudflare adds burst protection at the network edge. Holding submissions as pending keeps whatever gets through off your live site.
 
 ## Related guides
 

@@ -7,19 +7,19 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_bricksforge_blockcountries.png
 description: Bricksforge Pro Forms has no built-in country blocking. Learn how
-  to block or allow countries with oopspam at the form level, or with
+  to block or allow countries with Oopspam at the form level, or with
   Cloudflare site-wide.
 tags:
   - Bricksforge Forms
   - Cloudflare
 ---
-Bricksforge Pro Forms has no built-in country blocking. To block countries, use the [oopspam Anti-Spam](https://www.oopspam.com/wordpress) plugin (that's us 👋) to filter Pro Forms submissions by country, or use Cloudflare to block whole countries from your website. For most sites, form-level filtering is the better choice because your site stays open to everyone.
+Bricksforge Pro Forms has no built-in country blocking. To block countries, use the [Oopspam Anti-Spam](https://www.oopspam.com/wordpress) plugin (that's us 👋) to filter Pro Forms submissions by country, or use Cloudflare to block whole countries from your website. For most sites, form-level filtering is the better choice because your site stays open to everyone.
 
 [Bricksforge](https://bricksforge.io/) is an add-on for the [Bricks](https://bricksbuilder.io/) site builder. Its Pro Forms element can create posts, register users, send webhooks and take payments. That makes every spam submission more expensive than a junk email. If most of your spam comes from countries you don't serve, blocking those countries is a quick way to cut the noise.
 
 This guide covers two methods:
 
-* **oopspam:** blocks Pro Forms submissions from selected countries. Your site stays visible worldwide.
+* **Oopspam:** blocks Pro Forms submissions from selected countries. Your site stays visible worldwide.
 * **Cloudflare:** blocks visitors from selected countries before they reach your website.
 
 ## **Does Bricksforge Have Built-In Country Blocking?**
@@ -38,13 +38,13 @@ None of these look at where a visitor is located. Submit button conditions can c
 
 > **Using the native Bricks Form element instead of Bricksforge Pro Forms?** The steps are almost the same. See [How to block countries in Bricks Forms](https://www.oopspam.com/blog/how-to-block-countries-in-bricks-forms).
 
-## **Method 1: Block Countries in Bricksforge Forms with oopspam**
+## **Method 1: Block Countries in Bricksforge Forms with Oopspam**
 
-**[oopspam Anti-Spam](https://www.oopspam.com/)** supports Bricksforge Pro Forms natively from plugin version 1.2.87. It checks each submission on the server before Bricksforge runs any action, so a blocked entry never creates a post, user or webhook call.
+**[Oopspam Anti-Spam](https://www.oopspam.com/)** supports Bricksforge Pro Forms natively from plugin version 1.2.87. It checks each submission on the server before Bricksforge runs any action, so a blocked entry never creates a post, user or webhook call.
 
 Country filtering works at the form level. Visitors from blocked countries can still read your site. They just can't submit your forms.
 
-### **What oopspam adds to Bricksforge Forms**
+### **What Oopspam adds to Bricksforge Forms**
 
 * **Country filtering:** block or allow submissions from selected countries
 * **Trusted countries:** let your core markets skip spam checks
@@ -58,23 +58,23 @@ Country filtering works at the form level. Visitors from blocked countries can s
 
 Setup takes about five minutes. You don't need to edit your forms in the Bricks builder.
 
-**Step 1: Install the oopspam plugin**
+**Step 1: Install the Oopspam plugin**
 
-In WordPress, go to **Plugins > Add New**, search for **oopspam Anti-Spam**, then install and activate it. You can also download it from the [WordPress plugin directory](https://wordpress.org/plugins/oopspam-anti-spam/). Make sure you run version 1.2.87 or later.
+In WordPress, go to **Plugins > Add New**, search for **Oopspam Anti-Spam**, then install and activate it. You can also download it from the [WordPress plugin directory](https://wordpress.org/plugins/oopspam-anti-spam/). Make sure you run version 1.2.87 or later.
 
-![Install oopspam Anti-Spam from the WordPress plugin directory](/blog/assets/posts/oopspam-anti-spam-overview.png "Install oopspam Anti-Spam from the WordPress plugin directory")
+![Install Oopspam Anti-Spam from the WordPress plugin directory](/blog/assets/posts/oopspam-anti-spam-overview.png "Install Oopspam Anti-Spam from the WordPress plugin directory")
 
 **Step 2: Get your API key**
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
 **Step 3: Connect the API key**
 
-Go to **Settings > oopspam Anti-Spam**. Paste the key into **My API Key** and select **oopspam Dashboard** as the key source. Save your changes.
+Go to **Settings > Oopspam Anti-Spam**. Paste the key into **My API Key** and select **Oopspam Dashboard** as the key source. Save your changes.
 
-![Paste your API key into the My API Key field in oopspam settings](/blog/assets/posts/oopspam-api-key.png "Paste your API key into the My API Key field in oopspam settings")
+![Paste your API key into the My API Key field in Oopspam settings](/blog/assets/posts/oopspam-api-key.png "Paste your API key into the My API Key field in Oopspam settings")
 
 **Step 4: Turn on Bricksforge Forms protection**
 
@@ -92,19 +92,19 @@ Go to **Country Filtering** under the **General** tab. You'll see three options:
 
 Trusted Countries always override the blocklist. Pick the allowlist if you only serve a few countries. Pick the blocklist if most of your spam comes from a few countries. Save your settings.
 
-![Set up country filtering for Bricksforge Forms in oopspam](/blog/assets/posts/country-filtering-settings.png "Set up country filtering for Bricksforge Forms in oopspam")
+![Set up country filtering for Bricksforge Forms in Oopspam](/blog/assets/posts/country-filtering-settings.png "Set up country filtering for Bricksforge Forms in Oopspam")
 
 **Step 6: Turn on Trust proxy headers (if you use Cloudflare or another proxy)**
 
-If your site runs behind Cloudflare or another proxy, go to the **Misc** tab in oopspam settings and turn on **Trust proxy headers**. Without it, oopspam sees the proxy's IP address instead of the visitor's. Country rules would then match the proxy's location, not your visitor's.
+If your site runs behind Cloudflare or another proxy, go to the **Misc** tab in Oopspam settings and turn on **Trust proxy headers**. Without it, Oopspam sees the proxy's IP address instead of the visitor's. Country rules would then match the proxy's location, not your visitor's.
 
-![Enable Trust proxy headers in the Misc tab of oopspam settings](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab of oopspam settings")
+![Enable Trust proxy headers in the Misc tab of Oopspam settings](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab of Oopspam settings")
 
 **Step 7: Test your form**
 
 Connect to a VPN server in a country on your blocklist, then submit a Pro Form. The entry should appear in **Form Spam Entries** with the country as the reason. If you also block VPNs, the reason may say VPN instead, which still confirms the block works.
 
-When a submission is blocked, the visitor sees the spam message on the form. If you set a custom spam message in oopspam, they see that message instead of the default one.
+When a submission is blocked, the visitor sees the spam message on the form. If you set a custom spam message in Oopspam, they see that message instead of the default one.
 
 ![Spam message shown on a blocked Bricksforge Pro Form submission](/blog/assets/posts/bricksforge-forms-spam.png "Spam message shown on a blocked Bricksforge Pro Form submission")
 
@@ -118,12 +118,12 @@ Country blocking alone won't stop spammers who use a VPN. Combine it with:
 
 ### **Review blocked submissions**
 
-oopspam logs every entry it checks, so you can see why a submission was blocked and restore real leads. Each log shows the submission content, IP address, email, spam score, reason and timestamp.
+Oopspam logs every entry it checks, so you can see why a submission was blocked and restore real leads. Each log shows the submission content, IP address, email, spam score, reason and timestamp.
 
 You can review entries in two places:
 
-1. **WordPress dashboard:** go to **oopspam > Form Spam Entries** for blocked entries and **Form Ham Entries** for accepted ones. If a real lead was blocked, mark it as not spam. Learn more in the [form entries guide](https://help.oopspam.com/wordpress/form-entries/).
-2. **oopspam Dashboard:** see detailed reports, blocking reasons and spam trends over time.
+1. **WordPress dashboard:** go to **Oopspam > Form Spam Entries** for blocked entries and **Form Ham Entries** for accepted ones. If a real lead was blocked, mark it as not spam. Learn more in the [form entries guide](https://help.oopspam.com/wordpress/form-entries/).
+2. **Oopspam Dashboard:** see detailed reports, blocking reasons and spam trends over time.
 
 ![Blocked Bricksforge Forms submissions in Form Spam Entries](/blog/assets/posts/oopspam-logs-bulk-actions.png "Blocked Bricksforge Forms submissions in Form Spam Entries")
 
@@ -154,11 +154,11 @@ Visitors from those countries now get a Cloudflare block page on every URL of yo
 * You must restrict a region for legal or compliance reasons.
 * You want to cut server load from regions you never serve.
 
-For spam control alone, keep your site open and filter at the form level with oopspam. If you already use Cloudflare, remember to turn on **Trust proxy headers** in oopspam (Step 6 above).
+For spam control alone, keep your site open and filter at the form level with Oopspam. If you already use Cloudflare, remember to turn on **Trust proxy headers** in Oopspam (Step 6 above).
 
 ## **Which Method Should You Use?**
 
-Use oopspam if you want to stop spam and keep your site open. Add Cloudflare only when you need to block a region from your whole site.
+Use Oopspam if you want to stop spam and keep your site open. Add Cloudflare only when you need to block a region from your whole site.
 
 <style>
   table {
@@ -203,10 +203,10 @@ Use oopspam if you want to stop spam and keep your site open. Add Cloudflare onl
       <td>Needs a third-party tool</td>
     </tr>
     <tr>
-      <td>oopspam</td>
+      <td>Oopspam</td>
       <td>Form submissions only</td>
       <td>Yes</td>
-      <td>Yes (WordPress and oopspam Dashboard)</td>
+      <td>Yes (WordPress and Oopspam Dashboard)</td>
       <td>Spam control, region filtering, lead review</td>
     </tr>
     <tr>
@@ -219,7 +219,7 @@ Use oopspam if you want to stop spam and keep your site open. Add Cloudflare onl
   </tbody>
 </table>
 
-You can also use both: Cloudflare for regions you never want on your site, and oopspam for precise form-level rules on everything else.
+You can also use both: Cloudflare for regions you never want on your site, and Oopspam for precise form-level rules on everything else.
 
 ## **FAQ**
 
@@ -229,7 +229,7 @@ Not inside Bricksforge itself. Pro Forms has no country or IP rules. Without a p
 
 ### **Will country blocking stop spammers who use a VPN?**
 
-No. A VPN makes the visitor appear to be in the VPN server's country. Turn on oopspam's VPN, proxy and Tor blocking alongside country filtering to close that gap.
+No. A VPN makes the visitor appear to be in the VPN server's country. Turn on Oopspam's VPN, proxy and Tor blocking alongside country filtering to close that gap.
 
 ### **Should I use the allowlist or the blocklist?**
 
@@ -239,15 +239,15 @@ Use the allowlist if you only serve a few countries, such as a local business. U
 
 Country detection relies on IP geolocation databases, which are accurate for most traffic but can misplace some IP addresses. Check **Form Spam Entries** regularly and add your core markets to **Trusted Countries** to protect real leads.
 
-### **Does oopspam add a CAPTCHA or slow down my form?**
+### **Does Oopspam add a CAPTCHA or slow down my form?**
 
-No. oopspam checks submissions on the server after the visitor clicks submit. It adds no CAPTCHA and no visible challenge to your Pro Forms.
+No. Oopspam checks submissions on the server after the visitor clicks submit. It adds no CAPTCHA and no visible challenge to your Pro Forms.
 
 ## **Final thoughts**
 
-Bricksforge Pro Forms doesn't block countries on its own, but you can add it in a few minutes. oopspam filters submissions by country, language, IP reputation and content, while your site stays open to every visitor. Cloudflare is the heavier option when you need to keep a region off your whole site.
+Bricksforge Pro Forms doesn't block countries on its own, but you can add it in a few minutes. Oopspam filters submissions by country, language, IP reputation and content, while your site stays open to every visitor. Cloudflare is the heavier option when you need to keep a region off your whole site.
 
-For most Bricksforge sites, start with oopspam's country filter, add VPN blocking and rate limiting, and check your logs after the first week.
+For most Bricksforge sites, start with Oopspam's country filter, add VPN blocking and rate limiting, and check your logs after the first week.
 
 Using another form builder? We also cover country blocking for [Bricks Forms](https://www.oopspam.com/blog/how-to-block-countries-in-bricks-forms), [Elementor Atomic Forms](https://www.oopspam.com/blog/how-to-block-countries-in-elementor-atomic-forms), [Fluent Forms](https://www.oopspam.com/blog/how-to-block-countries-in-fluent-forms) and more in our [complete guide to blocking countries from your website](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide).
 

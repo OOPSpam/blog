@@ -3,18 +3,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   {% comment %}
-    Page title: "<post title> | oopspam" when that fits in 60 characters, otherwise just the post
+    Page title: "<post title> | Oopspam" when that fits in 60 characters, otherwise just the post
     title, so Google doesn't cut it off. jekyll-seo-tag still writes the description, canonical,
     Open Graph tags and structured data.
   {% endcomment %}
   {% if page.layout == 'home' and paginator and paginator.page > 1 %}
     {% comment %} Blog pages 2+: their own title so they don't duplicate page 1 {% endcomment %}
-    {% assign seo_page_title = "Spam Protection Guides – Page " | append: paginator.page | append: " | oopspam" %}
+    {% assign seo_page_title = "Spam Protection Guides – Page " | append: paginator.page | append: " | Oopspam" %}
   {% elsif page.layout == 'author' %}
-    {% assign seo_page_title = page.display_name | append: ", " | append: page.position | append: " | oopspam" %}
+    {% assign seo_page_title = page.display_name | append: ", " | append: page.position | append: " | Oopspam" %}
   {% elsif page.title %}
     {% assign seo_page_title = page.title | strip_html | strip %}
-    {% assign seo_full_title = seo_page_title | append: " | oopspam" %}
+    {% assign seo_full_title = seo_page_title | append: " | Oopspam" %}
     {% if seo_full_title.size <= 60 %}{% assign seo_page_title = seo_full_title %}{% endif %}
   {% else %}
     {% assign seo_page_title = site.title %}

@@ -6,7 +6,7 @@ author: chazie
 hub: wordpress-forms
 image: /blog/assets/posts/meta_metform.png
 description: Secure MetForm from spam using reCAPTCHA, Cloudflare Turnstile,
-  entry limits, and oopspam filtering. Step-by-step setup to block bots and
+  entry limits, and Oopspam filtering. Step-by-step setup to block bots and
   protect form data.
 tags:
   - reCAPTCHA
@@ -15,7 +15,7 @@ tags:
 ---
 ![MetForm ](/blog/assets/posts/metform.png "MetForm ")
 
-To effectively secure [MetForm](https://wpmet.com/plugin/metform/), combine its built-in anti-spam options with Cloudflare Turnstile and oopspam’s ML spam protection + rate-limiting. This layered method blocks automated bots, human-generated spam, VPN abuse, and repeat attacks without harming legitimate users or lead flow.
+To effectively secure [MetForm](https://wpmet.com/plugin/metform/), combine its built-in anti-spam options with Cloudflare Turnstile and Oopspam’s ML spam protection + rate-limiting. This layered method blocks automated bots, human-generated spam, VPN abuse, and repeat attacks without harming legitimate users or lead flow.
 
 Modern spam tactics can bypass basic CAPTCHAs. The following steps ensure your MetForm forms remain secure and reliable.
 
@@ -81,9 +81,9 @@ MetForm natively supports [reCAPTCHA](https://wpmet.com/how-to-add-recaptcha-to-
 
 > Best for event forms, giveaways, lead magnets, and periods of elevated spam activity.
 
-## **4. Implement oopspam for Advanced Filtering** 
+## **4. Implement Oopspam for Advanced Filtering** 
 
-Today’s spam campaigns bypass simple CAPTCHA. **[oopspam](https://www.oopspam.com/)** (that’s us 👋) provides intelligent screening and rate limiting, ensuring MetForm receives real submissions only.
+Today’s spam campaigns bypass simple CAPTCHA. **[Oopspam](https://www.oopspam.com/)** (that’s us 👋) provides intelligent screening and rate limiting, ensuring MetForm receives real submissions only.
 
 ### **Key Capabilities**
 
@@ -97,29 +97,29 @@ Today’s spam campaigns bypass simple CAPTCHA. **[oopspam](https://www.oopspam.
 
 This approach provides enterprise-grade protection while preserving user experience.
 
-### **How to Set Up oopspam for MetForm**
+### **How to Set Up Oopspam for MetForm**
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
-Go to **Plugins → Add New**. Search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Install and activate the plugin.
+Go to **Plugins → Add New**. Search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Install and activate the plugin.
 
-Create an [oopspam account](https://app.oopspam.com/Identity/Account/Login). Copy your **API Key** from the oopspam dashboard.
+Create an [Oopspam account](https://app.oopspam.com/Identity/Account/Login). Copy your **API Key** from the Oopspam dashboard.
 
-![Copy your API Key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API Key from the oopspam dashboard")
+![Copy your API Key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API Key from the Oopspam dashboard")
 
-In WordPress, open **oopspam → General Settings** and **paste your API Key**.
+In WordPress, open **Oopspam → General Settings** and **paste your API Key**.
 
-![Open oopspam → General Settings and paste your API Key](/blog/assets/posts/oopspam-api-key.png "Open oopspam → General Settings and paste your API Key")
+![Open Oopspam → General Settings and paste your API Key](/blog/assets/posts/oopspam-api-key.png "Open Oopspam → General Settings and paste your API Key")
 
 Turn on **MetForm Spam Protection** and click **Save Changes**.
 
 ![Turn on MetForm Spam Protection](/blog/assets/posts/activate-spam-protection-for-metform.png "Turn on MetForm Spam Protection")
 
-oopspam will now evaluate every form submission in real time.
+Oopspam will now evaluate every form submission in real time.
 
 ### **Enable Advanced Filters**
 
-Turn on the following options inside oopspam:
+Turn on the following options inside Oopspam:
 
 * **VPN/Proxy/TOR Blocking -** Blocks anonymous networks commonly used by bots and attackers.
 * **Country Rules** (allow only regions you serve) - Ensures only traffic from approved countries can submit forms.
@@ -173,7 +173,7 @@ These filters block modern spam vectors, including distributed bot networks and 
       <td>Prevents mass-submission attacks</td>
     </tr>
     <tr>
-      <td><b>oopspam</b></td>
+      <td><b>Oopspam</b></td>
       <td>ML spam scoring + rate limiting + advanced blocking</td>
     </tr>
   </tbody>

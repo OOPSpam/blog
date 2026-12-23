@@ -8,13 +8,13 @@ hub: wordpress-forms
 image: /blog/assets/posts/social-media-meta.png
 description: "Stop spam on Bricksforge Pro Forms with 7 reliable methods:
   honeypots, validation rules, duplicate limits, Turnstile, reCAPTCHA,
-  hCaptcha and oopspam."
+  hCaptcha and Oopspam."
 tags:
   - Bricksforge Forms
 ---
 ![Bricksforge Pro Forms](/blog/assets/posts/bricksforge-pro.png "Bricksforge Pro Forms")
 
-The best way to stop spam on Bricksforge Pro Forms is to layer protections. Start with the free built-in tools: a honeypot, validation rules, duplicate limits, and one CAPTCHA (Turnstile, reCAPTCHA v3 or hCaptcha). Then add a server-side spam filter such as [oopspam Anti-Spam](https://www.oopspam.com/) (that's us 👋), which supports Pro Forms natively and catches the AI-written and human spam that built-in tools miss.
+The best way to stop spam on Bricksforge Pro Forms is to layer protections. Start with the free built-in tools: a honeypot, validation rules, duplicate limits, and one CAPTCHA (Turnstile, reCAPTCHA v3 or hCaptcha). Then add a server-side spam filter such as [Oopspam Anti-Spam](https://www.oopspam.com/) (that's us 👋), which supports Pro Forms natively and catches the AI-written and human spam that built-in tools miss.
 
 [Bricksforge](https://bricksforge.io/) is an add-on for the[ Bricks](https://bricksbuilder.io/) site builder for WordPress. Its[ Pro Forms](https://docs.bricksforge.io/en/elements/pro-forms/) element adds nestable fields, multi-step flows, and database actions to Bricks forms. This guide covers 7 ways to protect them, ordered by setup effort: free built-in options first, then a server-side filter that catches what they miss.
 
@@ -53,9 +53,9 @@ Validation stops junk data before any action runs. Pro Forms runs validation on 
 
 Repeat submissions flood inboxes and databases. The **[Create Submission](https://docs.bricksforge.io/en/elements/pro-forms/#:~:text=within%20the%20document.-,Create%20Submission,-The%20Create%20Submission)** action in Pro Forms includes **Prevent Duplicates** and **Maximum Submissions**. Prevent Duplicates compares a field you choose, such as email, and blocks repeats with a custom message.
 
-These controls cap totals. They do not limit submissions per hour. For time-based limits, use the [rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) settings in oopspam.
+These controls cap totals. They do not limit submissions per hour. For time-based limits, use the [rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) settings in Oopspam.
 
-![Use the rate limiting settings in oopspam](/blog/assets/posts/rate-limiting-settings.png "Use the rate limiting settings in oopspam")
+![Use the rate limiting settings in Oopspam](/blog/assets/posts/rate-limiting-settings.png "Use the rate limiting settings in Oopspam")
 
 ## **4. Enable Cloudflare Turnstile**
 
@@ -87,25 +87,25 @@ Pro Forms also supports [hCaptcha](https://www.oopspam.com/hcaptcha-alternative)
 
 A server-side filter checks each submission after it reaches your server. Bots cannot skip it by blocking JavaScript, and visitors see no challenge. It is the only layer in this list that catches human spammers and AI-written messages.
 
-**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)** added native Pro Forms support in version 1.2.87. It also covers native Bricks Forms.
+**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)** added native Pro Forms support in version 1.2.87. It also covers native Bricks Forms.
 
 It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking, and disposable email detection. Each blocked entry is logged with a reason. It is a paid API after 40 free checks a month, and submissions are sent to its API for analysis.
 
-### **How to set up oopspam with Bricksforge Pro Forms**
+### **How to set up Oopspam with Bricksforge Pro Forms**
 
 Setup takes about five minutes. No changes inside the Bricks builder are needed.
 
-In WordPress, go to **Plugins > Add New**, search for **oopspam Anti-Spam**, then install and activate it. Make sure you run version 1.2.87 or later.
+In WordPress, go to **Plugins > Add New**, search for **Oopspam Anti-Spam**, then install and activate it. Make sure you run version 1.2.87 or later.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-[Create an oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create an Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Create an oopspam account and copy your API key from the dashboard.](/blog/assets/posts/oopspam-dashboard-api.png "Create an oopspam account and copy your API key from the dashboard.")
+![Create an Oopspam account and copy your API key from the dashboard.](/blog/assets/posts/oopspam-dashboard-api.png "Create an Oopspam account and copy your API key from the dashboard.")
 
-Go to **Settings > oopspam Anti-Spam**. Paste the key into **My API Key** and select **oopspam Dashboard** as the key source.
+Go to **Settings > Oopspam Anti-Spam**. Paste the key into **My API Key** and select **Oopspam Dashboard** as the key source.
 
-![Go to Settings > oopspam Anti-Spam. Paste the key into My API Key and select oopspam Dashboard as the key source.](/blog/assets/posts/oopspam-api-key.png "Go to Settings > oopspam Anti-Spam. Paste the key into My API Key and select oopspam Dashboard as the key source.")
+![Go to Settings > Oopspam Anti-Spam. Paste the key into My API Key and select Oopspam Dashboard as the key source.](/blog/assets/posts/oopspam-api-key.png "Go to Settings > Oopspam Anti-Spam. Paste the key into My API Key and select Oopspam Dashboard as the key source.")
 
 Find the **Bricksforge Forms** section and check **Activate Spam Protection**. Do the same for **[Bricks Forms](https://www.oopspam.com/blog/3-ways-to-protect-your-bricks-forms-from-spam)** if you also use native Bricks forms.
 
@@ -115,7 +115,7 @@ Find the **Bricksforge Forms** section and check **Activate Spam Protection**. D
 
 ![Set the sensitivity level, enable rate limiting, and add country, language, VPN, or disposable email filters.](/blog/assets/posts/oopspam-settings.png "Set the sensitivity level, enable rate limiting, and add country, language, VPN, or disposable email filters.")
 
-If your site runs behind Cloudflare or another proxy, enable **Trust proxy headers** so oopspam sees real visitor IPs.
+If your site runs behind Cloudflare or another proxy, enable **Trust proxy headers** so Oopspam sees real visitor IPs.
 
 ![Enable Trust proxy headers](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers")
 
@@ -206,7 +206,7 @@ Built-in tools block bots and bad data. Only a server-side filter catches human 
       <td>Free tier</td>
     </tr>
     <tr>
-      <td>oopspam Anti-Spam</td>
+      <td>Oopspam Anti-Spam</td>
       <td>Yes</td>
       <td>Yes</td>
       <td>None</td>

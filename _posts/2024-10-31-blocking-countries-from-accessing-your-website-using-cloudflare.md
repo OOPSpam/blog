@@ -138,23 +138,23 @@ Rules apply globally within seconds.
 
 If your goal is stopping spam (especially form spam), form-level filtering is usually the better option.
 
-## **Alternative: Control Countries and Stop Spam with oopspam**
+## **Alternative: Control Countries and Stop Spam with Oopspam**
 
-**[oopspam](https://www.oopspam.com/)** (that’s us 👋) lets you restrict countries where it matters (forms) while also blocking spam using behavioral and contextual detection. Unlike Cloudflare’s site-wide country blocking, oopspam combines country controls with advanced spam filtering, so you don’t have to choose one or the other.
+**[Oopspam](https://www.oopspam.com/)** (that’s us 👋) lets you restrict countries where it matters (forms) while also blocking spam using behavioral and contextual detection. Unlike Cloudflare’s site-wide country blocking, Oopspam combines country controls with advanced spam filtering, so you don’t have to choose one or the other.
 
-## **How to Use oopspam for Country Blocking** 
+## **How to Use Oopspam for Country Blocking** 
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
-### **Step 1: Install and Connect oopspam**
+### **Step 1: Install and Connect Oopspam**
 
-Install the **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** plugin (WordPress) and connect via API. 
+Install the **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** plugin (WordPress) and connect via API. 
 
-![Install and Connect oopspam](/blog/assets/posts/oopspam-dashboard-api.png "Install and Connect oopspam")
+![Install and Connect Oopspam](/blog/assets/posts/oopspam-dashboard-api.png "Install and Connect Oopspam")
 
-Create an account at **[oopspam.com](https://app.oopspam.com/Identity/Account/Login)** and copy your API key. Paste it into **oopspam → General Settings.**
+Create an account at **[oopspam.com](https://app.oopspam.com/Identity/Account/Login)** and copy your API key. Paste it into **Oopspam → General Settings.**
 
-![oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "oopspam General Settings")
+![Oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam General Settings")
 
 ### **Step 2: Enable Form Protection**
 
@@ -164,7 +164,7 @@ Turn on spam protection for your forms (e.g. WPForms, WS Form, Gravity Forms). T
 
 ### **Step 3: Configure Country Filtering**
 
-Go to **oopspam → Settings → Country Filtering** and choose one of the following:
+Go to **Oopspam → Settings → Country Filtering** and choose one of the following:
 
 * **Trusted Countries –** Always allow submissions from selected countries and skip spam checks
    (useful for low-risk regions or where your business operates)
@@ -206,10 +206,10 @@ Not if you leave search engines' home countries open. Googlebot crawls mostly fr
 
 ### Can visitors bypass Cloudflare country blocking?
 
-Yes. A VPN, proxy or Tor exit node in an allowed country gets through. For forms, combine country rules with VPN and proxy detection, such as [oopspam's country and VPN filtering](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide).
+Yes. A VPN, proxy or Tor exit node in an allowed country gets through. For forms, combine country rules with VPN and proxy detection, such as [Oopspam's country and VPN filtering](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide).
 
 ## **Final Thoughts**
 
 Blocking countries with Cloudflare is possible, but it’s not the silver bullet many guides make it out to be.
 
-Use country blocking when you truly need it. Use oopspam when your goal is stopping spam without blocking real users. If you want a secure site that stays accessible worldwide, focusing on behavior-based spam detection is usually the smarter choice.
+Use country blocking when you truly need it. Use Oopspam when your goal is stopping spam without blocking real users. If you want a secure site that stays accessible worldwide, focusing on behavior-based spam detection is usually the smarter choice.

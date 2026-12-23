@@ -7,7 +7,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/header_surecart.jpg
 description: Block countries in SureCart using shipping zones, conditional
-  blocks, oopspam for advanced spam filtering, or Cloudflare for full-site
+  blocks, Oopspam for advanced spam filtering, or Cloudflare for full-site
   protection by region.
 tags:
   - SureCart
@@ -20,7 +20,7 @@ Spam orders and fraudulent submissions from certain regions can impact revenue, 
 This guide explains:
 
 * How to [block countries](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide) using SureCart's built-in tools
-* How to enhance protection using the oopspam Anti-Spam plugin
+* How to enhance protection using the Oopspam Anti-Spam plugin
 * How to block entire countries at the DNS level using Cloudflare
 
 ## **1. Blocking Countries Using SureCart's Built-In Features**
@@ -51,15 +51,15 @@ Open **SureCart > Checkout Forms**, then select the form you want to edit. Add a
 
 You can now display a custom message, hide payment options, or even block checkout entirely based on the customer's location. This is useful if you only want to restrict access to specific payment gateways or discounts for certain regions.
 
-## **2. Advanced Country Blocking in SureCart Using oopspam**
+## **2. Advanced Country Blocking in SureCart Using Oopspam**
 
-![oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam plugin")
+![Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam plugin")
 
-If you're facing bot attacks, spam orders, or automated abuse from specific regions, the **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** plugin is a robust option.
+If you're facing bot attacks, spam orders, or automated abuse from specific regions, the **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** plugin is a robust option.
 
-**[oopspam](https://www.oopspam.com/)** (that’s us 👋) integrates with SureCart to help filter out unwanted form submissions and purchases before they reach your inbox or payment processor.
+**[Oopspam](https://www.oopspam.com/)** (that’s us 👋) integrates with SureCart to help filter out unwanted form submissions and purchases before they reach your inbox or payment processor.
 
-### **What oopspam Adds to SureCart**
+### **What Oopspam Adds to SureCart**
 
 * **Country Filtering**: Block or allow submissions based on the user's country.
 * **Language Filtering**: Reject messages written in specific languages.
@@ -68,13 +68,13 @@ If you're facing bot attacks, spam orders, or automated abuse from specific regi
 
 ### **How to Set It Up**
 
-Install the **oopspam Anti-Spam** plugin from your WordPress dashboard. Once active, go to **oopspam Anti-Spam > Settings**.
+Install the **Oopspam Anti-Spam** plugin from your WordPress dashboard. Once active, go to **Oopspam Anti-Spam > Settings**.
 
-![oopspam API key](/blog/assets/posts/oopspam-api-key.png "oopspam API key")
+![Oopspam API key](/blog/assets/posts/oopspam-api-key.png "Oopspam API key")
 
-Paste your **API key** from your [oopspam account](https://app.oopspam.com/Identity/Account/Register) to activate protection. 
+Paste your **API key** from your [Oopspam account](https://app.oopspam.com/Identity/Account/Register) to activate protection. 
 
-![oopspam account dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam account dashbaord")
+![Oopspam account dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam account dashbaord")
 
 Then, scroll to the **Country Filtering section** and choose the countries you want to block or allow.
 
@@ -84,11 +84,11 @@ Next, **Activate Spam Protection** by switching the toggle to the "**on**" posit
 
 ![SureCart Activate Spam Protection](/blog/assets/posts/surecart-active-spam-protection.png "SureCart Activate Spam Protection")
 
-Once saved, oopspam will filter submissions in the background, blocking unwanted entries while keeping the rest of your website accessible.
+Once saved, Oopspam will filter submissions in the background, blocking unwanted entries while keeping the rest of your website accessible.
 
 ### **Monitoring and Logs**
 
-Unlike SureCart's built-in shipping or form controls, oopspam offers [detailed logs](https://help.oopspam.com/wordpress/form-entries/) for each blocked or accepted submission. Each entry includes:
+Unlike SureCart's built-in shipping or form controls, Oopspam offers [detailed logs](https://help.oopspam.com/wordpress/form-entries/) for each blocked or accepted submission. Each entry includes:
 
 * [Country](https://www.oopspam.com/blog/filter-spam-by-country) and IP address
 * Spam score
@@ -97,9 +97,9 @@ Unlike SureCart's built-in shipping or form controls, oopspam offers [detailed l
 
 In your [WordPress](https://www.oopspam.com/wordpress) admin panel, you’ll find sections for **Form Spam Entries** (blocked) and **Form Ham Entries** (clean).
 
-Over in your oopspam dashboard, you’ll see detailed logs that include submission content, IP address, spam score, timestamp, and other useful data.
+Over in your Oopspam dashboard, you’ll see detailed logs that include submission content, IP address, spam score, timestamp, and other useful data.
 
-Here’s an example of what the log view looks like in your oopspam account:
+Here’s an example of what the log view looks like in your Oopspam account:
 
 ![Monitoring and Logs](/blog/assets/posts/screenshot-1.png "Monitoring and Logs")
 
@@ -158,7 +158,7 @@ This blocks all requests from those countries, including visits to your homepage
       <td>Regional sales restrictions or legal compliance</td>
     </tr>
     <tr>
-      <td>oopspam Anti-Spam</td>
+      <td>Oopspam Anti-Spam</td>
       <td>Form submissions & orders</td>
       <td>Spam filtering, language or IP blocking</td>
     </tr>
@@ -172,6 +172,6 @@ This blocks all requests from those countries, including visits to your homepage
 
 ## **Final thoughts**
 
-SureCart gives you flexible tools to restrict purchases based on country, but it doesn't filter out spam or bot activity. For a deeper layer of protection, oopspam integrates directly with SureCart and can block spammy or suspicious entries based on location, [rate limiting](https://www.oopspam.com/blog/how-to-rate-limit-orders-in-surecart), [IP filtering](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-surecart-forms), language, and more.
+SureCart gives you flexible tools to restrict purchases based on country, but it doesn't filter out spam or bot activity. For a deeper layer of protection, Oopspam integrates directly with SureCart and can block spammy or suspicious entries based on location, [rate limiting](https://www.oopspam.com/blog/how-to-rate-limit-orders-in-surecart), [IP filtering](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-surecart-forms), language, and more.
 
-If you're dealing with targeted abuse or bot attacks, consider adding oopspam and optionally Cloudflare rules for broader security.
+If you're dealing with targeted abuse or bot attacks, consider adding Oopspam and optionally Cloudflare rules for broader security.

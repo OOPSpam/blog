@@ -6,13 +6,13 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_spectra_limit_submissions.png
 description: Spectra can't limit submissions per IP, email or hour. Add rate
-  limiting to Spectra Forms and Spectra Pro Register with oopspam or
+  limiting to Spectra Forms and Spectra Pro Register with Oopspam or
   Cloudflare.
 tags:
   - Spectra
   - Cloudflare
 ---
-Spectra has no setting to limit form submissions. The Form block and the Spectra Pro Register block accept as many entries as anyone sends, from the same IP or email. To cap how often one visitor can submit, add rate limiting with the oopspam Anti-Spam plugin (that's us 👋), which sets hourly limits per IP and per email for both blocks. Cloudflare's rate limiting rules add a coarser limit at the network edge.
+Spectra has no setting to limit form submissions. The Form block and the Spectra Pro Register block accept as many entries as anyone sends, from the same IP or email. To cap how often one visitor can submit, add rate limiting with the Oopspam Anti-Spam plugin (that's us 👋), which sets hourly limits per IP and per email for both blocks. Cloudflare's rate limiting rules add a coarser limit at the network edge.
 
 [Spectra](https://wpspectra.com/) adds a **Form** block for contact and lead forms, and Spectra Pro adds a **Register** block for user sign-ups. Without a limit, one bot can send hundreds of messages or create hundreds of accounts in minutes. This guide covers each option, step by step.
 
@@ -25,17 +25,17 @@ Spectra's [Form block](https://wpspectra.com/docs/forms-block/) has no submissio
 
 For real rate limiting, add it on top.
 
-## **Method 1: Rate Limit Submissions per IP and Email with oopspam**
+## **Method 1: Rate Limit Submissions per IP and Email with Oopspam**
 
-The [oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Spectra Forms and Spectra Pro Register natively. It checks each submission on the server and blocks visitors who go over your hourly limit, on both blocks.
+The [Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Spectra Forms and Spectra Pro Register natively. It checks each submission on the server and blocks visitors who go over your hourly limit, on both blocks.
 
 ### **How to Set It Up**
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
@@ -48,7 +48,7 @@ Open the **Rate Limiting** tab and turn on **Enable Rate Limiting**. Then set yo
 * **Max submissions per IP per hour:** how many times one IP address can submit in an hour.
 * **Max submissions per email per hour:** how many times one email address can submit in an hour.
 * **Block duration (in hours):** how long an IP or email stays blocked after hitting the limit.
-* **Data clean-up frequency (in hours):** how often oopspam clears the table it uses to track submissions.
+* **Data clean-up frequency (in hours):** how often Oopspam clears the table it uses to track submissions.
 
 Click **Save Changes**.
 
@@ -62,9 +62,9 @@ If your site runs behind Cloudflare or another proxy, open the **Misc** tab and 
 
 ### **Set the Failure Message and Test**
 
-When oopspam blocks a Form block submission, Spectra shows the form's own **failure message**. Select the Form block, open its **General** settings and edit the **Error Message Text** so real visitors know what to do, for example: "We couldn't send your message. Please try again later or email us at name@example.com."
+When Oopspam blocks a Form block submission, Spectra shows the form's own **failure message**. Select the Form block, open its **General** settings and edit the **Error Message Text** so real visitors know what to do, for example: "We couldn't send your message. Please try again later or email us at name@example.com."
 
-The Register block shows oopspam's **Spectra Spam Message** instead, so set that too.
+The Register block shows Oopspam's **Spectra Spam Message** instead, so set that too.
 
 Then submit the form a few more times than your limit allows. The blocked attempt shows your failure message.
 
@@ -74,7 +74,7 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
 
 ### **Add More Filters**
 
-[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with oopspam's other filters:
+[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with Oopspam's other filters:
 
 * **VPN and data center blocking:** see [How to block VPN and data center IP submissions in Spectra Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-spectra-forms).
 * **Country filtering:** see [How to block countries in Spectra Forms](https://www.oopspam.com/blog/how-to-block-countries-in-spectra-forms).
@@ -99,7 +99,7 @@ Three things to know:
 * **It counts all AJAX traffic.** Other plugins use `admin-ajax.php` too, such as live search or cart updates. Set the limit high enough that normal browsing never hits it, and test after deploying.
 * **It doesn't know about emails.** Cloudflare counts by IP only, so it can't stop one email address from submitting again from a new IP.
 
-Use Cloudflare for burst protection and oopspam for the hourly per-IP and per-email limits.
+Use Cloudflare for burst protection and Oopspam for the hourly per-IP and per-email limits.
 
 ## **Which Method Should You Use?**
 
@@ -135,9 +135,9 @@ Use Cloudflare for burst protection and oopspam for the hourly per-IP and per-em
     </tr>
   </thead>
   <tbody>
-    <tr><td>Stop one visitor from flooding a contact form</td><td>oopspam rate limiting per IP</td></tr>
-    <tr><td>Stop repeat submissions from one email address</td><td>oopspam rate limiting per email</td></tr>
-    <tr><td>Stop fake sign-ups on the Register block</td><td>oopspam rate limiting, plus disposable email blocking</td></tr>
+    <tr><td>Stop one visitor from flooding a contact form</td><td>Oopspam rate limiting per IP</td></tr>
+    <tr><td>Stop repeat submissions from one email address</td><td>Oopspam rate limiting per email</td></tr>
+    <tr><td>Stop fake sign-ups on the Register block</td><td>Oopspam rate limiting, plus disposable email blocking</td></tr>
     <tr><td>Stop very fast bursts before they reach WordPress</td><td>Cloudflare rate limiting rule</td></tr>
     <tr><td>Close registration when you don't need it</td><td>Turn off Anyone can register in WordPress</td></tr>
   </tbody>
@@ -147,11 +147,11 @@ Use Cloudflare for burst protection and oopspam for the hourly per-IP and per-em
 
 ### **Can Spectra limit form submissions on its own?**
 
-No. The Form block has no submission limits, and the Register block only relies on WordPress refusing duplicate usernames and emails. Use oopspam or Cloudflare to add limits.
+No. The Form block has no submission limits, and the Register block only relies on WordPress refusing duplicate usernames and emails. Use Oopspam or Cloudflare to add limits.
 
 ### **Does rate limiting work on the Spectra Pro Register block?**
 
-Yes. oopspam's rate limits apply to both the Form block and the Register block once **Activate Spam Protection** is on.
+Yes. Oopspam's rate limits apply to both the Form block and the Register block once **Activate Spam Protection** is on.
 
 ### **Will rate limiting block real visitors?**
 
@@ -163,7 +163,7 @@ On the Form block, Spectra always shows the block's own **Error Message Text** w
 
 ## **Final Thoughts**
 
-Spectra doesn't limit submissions, so add the limit yourself. oopspam's hourly per-IP and per-email limits cover both the Form block and the Register block. A Cloudflare rate limiting rule adds burst protection at the edge. Together they keep your forms open to real people and closed to floods.
+Spectra doesn't limit submissions, so add the limit yourself. Oopspam's hourly per-IP and per-email limits cover both the Form block and the Register block. A Cloudflare rate limiting rule adds burst protection at the edge. Together they keep your forms open to real people and closed to floods.
 
 ## Related guides
 

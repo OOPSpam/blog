@@ -35,7 +35,7 @@ Most Cloudflare Turnstile errors in WordPress come down to three things: the sit
 | ["Turnstile token missing"](#8-turnstile-token-missing) | No `cf-turnstile-response` reached the server | Make sure the widget renders and AJAX forms send the token |
 | ["Invalid Turnstile captcha response" / "Incorrect or missing Turnstile token"](#8-turnstile-token-missing) | The token was missing, expired or already used | Exclude the form page from cache and reset the widget before each new submit |
 
-> 💡 **Tired of fixing Turnstile errors?** oopspam stops spam on your server, with no widget for visitors, no challenge script, and no tokens to expire. See our [Cloudflare Turnstile alternative for WordPress](https://www.oopspam.com/turnstile-alternative).
+> 💡 **Tired of fixing Turnstile errors?** Oopspam stops spam on your server, with no widget for visitors, no challenge script, and no tokens to expire. See our [Cloudflare Turnstile alternative for WordPress](https://www.oopspam.com/turnstile-alternative).
 
 <!-- Quick Links (Table of Contents) for: Common Cloudflare Turnstile Errors in WordPress Forms -->
 
@@ -63,7 +63,7 @@ Most Cloudflare Turnstile errors in WordPress come down to three things: the sit
     <li><a href="#9-client-side-execution-errors-300010-300030-300031">Errors 300010, 300030, 300031</a></li>
     <li><a href="#10-challenge-execution-failure-600010">Error 600010</a></li>
     <li><a href="#technical-turnstile-error-codes-and-what-they-mean">Turnstile error codes and what they mean</a></li>
-    <li><a href="#use-oopspam-for-advanced-spam-filtering">Use oopspam for advanced spam filtering</a></li>
+    <li><a href="#use-oopspam-for-advanced-spam-filtering">Use Oopspam for advanced spam filtering</a></li>
     <li><a href="#final-thoughts">Final thoughts</a></li>
   </ul>
 </nav>
@@ -501,15 +501,15 @@ These are the codes Cloudflare currently documents. They show up in the browser 
 
 Source: Cloudflare's [Turnstile error codes](https://developers.cloudflare.com/turnstile/troubleshooting/client-side-errors/error-codes/), checked 8 October 2026. A `*` means the remaining digits vary. Codes like `106010`, `110420` and `110430` aren't in the current table; see their sections above.
 
-## **Use oopspam for Advanced Spam Filtering**
+## **Use Oopspam for Advanced Spam Filtering**
 
 Turnstile helps reduce automated form abuse, but it is not the whole solution. Some spam still gets through, and some attacks focus on content quality rather than pure automation.
 
-**[oopspam WordPress plugin](https://www.oopspam.com/wordpress)** (that’s us 👋) adds a second layer that helps catch nuisance submissions, patterns, and language based abuse, without adding more friction for real users.
+**[Oopspam WordPress plugin](https://www.oopspam.com/wordpress)** (that’s us 👋) adds a second layer that helps catch nuisance submissions, patterns, and language based abuse, without adding more friction for real users.
 
-![oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam WordPress plugin")
+![Oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam WordPress plugin")
 
-Benefits of using **[oopspam](https://www.oopspam.com/)**:
+Benefits of using **[Oopspam](https://www.oopspam.com/)**:
 
 * Works silently in the background (no CAPTCHA)
 * Compatible with major form plugins
@@ -517,12 +517,12 @@ Benefits of using **[oopspam](https://www.oopspam.com/)**:
 * Country blocking to stop spam from specific regions
 * No impact on performance or user experience
 
-[Turnstile alternative](https://www.oopspam.com/turnstile-alternative) solutions like oopspam gives you layered protection without overburdening your users.
+[Turnstile alternative](https://www.oopspam.com/turnstile-alternative) solutions like Oopspam gives you layered protection without overburdening your users.
 
 ## **Final Thoughts**
 
 Most Cloudflare Turnstile issues in WordPress come down to configuration, script loading, or token handling. Once keys are verified, caching is controlled, and server-side validation is confirmed, most errors resolve quickly.
 
-For stronger protection and fewer false positives, combining Turnstile with background spam filtering provides a more reliable approach without hurting user experience. Whether you're already using Turnstile or just exploring spam protection options, it’s a great time to [get started with oopspam](https://app.oopspam.com/Identity/Account/Register) for advanced, frictionless form security.
+For stronger protection and fewer false positives, combining Turnstile with background spam filtering provides a more reliable approach without hurting user experience. Whether you're already using Turnstile or just exploring spam protection options, it’s a great time to [get started with Oopspam](https://app.oopspam.com/Identity/Account/Register) for advanced, frictionless form security.
 
 Stay secure and spam-free!

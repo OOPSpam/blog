@@ -6,7 +6,7 @@ last_modified_at: 2026-01-06T11:36:00.000+08:00
 author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/pionet_header.png
-description: Discover how to block countries in Piotnet Forms using oopspam for
+description: Discover how to block countries in Piotnet Forms using Oopspam for
   form-level filtering or Cloudflare Firewall Rules for site-wide protection.
 tags:
   - Piotnet Forms
@@ -16,7 +16,7 @@ tags:
 
 If you’re using [Piotnet Forms](https://piotnetforms.com/), there’s no native option to [block countries](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide) directly. But you still have reliable solutions to filter unwanted traffic and keep your forms clean.
 
-This guide explains how you can achieve country-based blocking with oopspam Anti-Spam (for form-level filtering) or Cloudflare Firewall Rules (for site-wide blocking).
+This guide explains how you can achieve country-based blocking with Oopspam Anti-Spam (for form-level filtering) or Cloudflare Firewall Rules (for site-wide blocking).
 
 ### **No Built-In Country Blocking in Piotnet Forms**
 
@@ -24,20 +24,20 @@ Unlike some enterprise-level tools, Piotnet Forms does not provide a built-in fe
 
 The two most effective approaches are:
 
-* **oopspam Anti-Spam** – adds advanced spam detection, geo-filtering, and logs directly within your WordPress dashboard.
+* **Oopspam Anti-Spam** – adds advanced spam detection, geo-filtering, and logs directly within your WordPress dashboard.
 * **Cloudflare Firewall Rules** – blocks traffic from entire countries before they even reach your site.
 
 Let’s break down how each works.
 
-## **1. Block Countries in Piotnet Forms Using oopspam**
+## **1. Block Countries in Piotnet Forms Using Oopspam**
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-If you’re mainly dealing with spam entries (especially from certain countries), [oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) (that’s us 👋) is the most effective way. It integrates seamlessly with Piotnet Forms, giving you precise control at the form level without blocking legitimate site visitors.
+If you’re mainly dealing with spam entries (especially from certain countries), [Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) (that’s us 👋) is the most effective way. It integrates seamlessly with Piotnet Forms, giving you precise control at the form level without blocking legitimate site visitors.
 
-### **What oopspam Adds to Piotnet Forms**
+### **What Oopspam Adds to Piotnet Forms**
 
-When paired with Piotnet Forms, oopspam offers:
+When paired with Piotnet Forms, Oopspam offers:
 
 * **Country Filtering** – choose which countries to block or allow.
 * **Language Filtering** – exclude submissions written in specific languages.
@@ -50,11 +50,11 @@ This gives you control over spam without impacting genuine users outside the blo
 
 ### **How to Set It Up**
 
-Here’s how to connect oopspam with Piotnet Forms:
+Here’s how to connect Oopspam with Piotnet Forms:
 
-**Step 1: Install oopspam**
+**Step 1: Install Oopspam**
 
-From your WordPress dashboard, go to **Plugins > Add New**. Search for **oopspam Anti-Spam**.
+From your WordPress dashboard, go to **Plugins > Add New**. Search for **Oopspam Anti-Spam**.
 
 Install and activate the plugin.
 
@@ -64,7 +64,7 @@ Sign up at [oopspam.com](https://app.oopspam.com/Identity/Account/Login) and gen
 
 ![Connect Your API Key](/blog/assets/posts/oopspam-dashboard-api.png "Connect Your API Key")
 
-Go back to WordPress > **oopspam Anti-Spam > Settings**. Paste your API key in the designated field.
+Go back to WordPress > **Oopspam Anti-Spam > Settings**. Paste your API key in the designated field.
 
 ![Paste your API key in the designated field.](/blog/assets/posts/oopspam-api-key.png "Paste your API key in the designated field.")
 
@@ -78,7 +78,7 @@ Scroll down to the **Piotnet Forms** section and toggle **spam protection on**.
 * **Main Content Field ID (optional)** – if you use multiple fields, enter the field IDs here.
 * **Don’t Protect These Forms** – exclude specific forms by entering their IDs.
 
-This ensures all your Piotnet Forms are now filtered through [oopspam](https://www.oopspam.com/)’s system.
+This ensures all your Piotnet Forms are now filtered through [Oopspam](https://www.oopspam.com/)’s system.
 
 **Step 4: Set Country Filters**
 
@@ -95,7 +95,7 @@ Now, submissions from blocked countries won’t make it through your Piotnet For
 
 ### **Reviewing Blocked Submissions in Piotnet Forms**
 
-oopspam provides full transparency through [logs](https://help.oopspam.com/wordpress/form-entries/). You can check:
+Oopspam provides full transparency through [logs](https://help.oopspam.com/wordpress/form-entries/). You can check:
 
 * Submission content
 * IP address
@@ -109,9 +109,9 @@ Logs are available in two places:
 
 ![WordPress dashboard](/blog/assets/posts/form-spam-entries-oopspam.png "WordPress dashboard – see Form Spam Entries and Form Ham Entries.")
 
-* **oopspam dashboard** – with deeper filtering, search, and export options.
+* **Oopspam dashboard** – with deeper filtering, search, and export options.
 
-![oopspam dashboard](/blog/assets/posts/screenshot-1.png "oopspam dashboard – with deeper filtering, search, and export options.")
+![Oopspam dashboard](/blog/assets/posts/screenshot-1.png "Oopspam dashboard – with deeper filtering, search, and export options.")
 
 This makes it easy to:
 
@@ -123,7 +123,7 @@ This makes it easy to:
 
 If your issue goes beyond spam, like brute force logins, scraping, or [DDoS attacks](https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/), you may want to block traffic at the network level using [Cloudflare Firewall Rules](https://developers.cloudflare.com/firewall/cf-firewall-rules/).
 
-> Unlike oopspam, this blocks visitors from an entire country across your whole website, not just Piotnet Forms.
+> Unlike Oopspam, this blocks visitors from an entire country across your whole website, not just Piotnet Forms.
 
 ### **How to Set Up Country Blocking in Cloudflare**
 
@@ -156,12 +156,12 @@ This method is best when:
 
 Piotnet Forms doesn’t include country blocking by default, but with the right tools, you can manage it effectively.
 
-* Use oopspam Anti-Spam for precise, form-level filtering with country rules and detailed logs.
+* Use Oopspam Anti-Spam for precise, form-level filtering with country rules and detailed logs.
 * Use Cloudflare Firewall for wider protection when your entire site is under attack or needs compliance controls.
 
 Together, they give you flexible, layered defense against unwanted traffic.
 
-oopspam integrates with many other form builders as well, including [MailPoet](https://www.oopspam.com/blog/how-to-block-countries-in-mailpoet), [GiveWP Donation Forms](https://www.oopspam.com/blog/how-to-block-countries-in-givewp-donation-forms), [Paid Memberships Pro](https://www.oopspam.com/blog/how-to-block-countries-in-paid-memberships-pro), [Elementor Forms](https://www.oopspam.com/blog/how-to-block-countries-in-elementor-forms), and [more](https://wordpress.org/plugins/oopspam-anti-spam/#:~:text=Supported%20form%20%26%20comment%20solutions%3A), so if you switch platforms in the future, you won’t lose protection.
+Oopspam integrates with many other form builders as well, including [MailPoet](https://www.oopspam.com/blog/how-to-block-countries-in-mailpoet), [GiveWP Donation Forms](https://www.oopspam.com/blog/how-to-block-countries-in-givewp-donation-forms), [Paid Memberships Pro](https://www.oopspam.com/blog/how-to-block-countries-in-paid-memberships-pro), [Elementor Forms](https://www.oopspam.com/blog/how-to-block-countries-in-elementor-forms), and [more](https://wordpress.org/plugins/oopspam-anti-spam/#:~:text=Supported%20form%20%26%20comment%20solutions%3A), so if you switch platforms in the future, you won’t lose protection.
 
 ## Related guides
 

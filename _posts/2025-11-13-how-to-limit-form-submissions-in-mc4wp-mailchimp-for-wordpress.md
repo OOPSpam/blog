@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/mc4wp_rt.jpg
 description: Learn how to limit form submissions in MC4WP using advanced rate
-  limiting, spam filters, and oopspam for cleaner, safer sign-ups.
+  limiting, spam filters, and Oopspam for cleaner, safer sign-ups.
 tags:
   - MC4WP
   - Mailchimp
@@ -14,7 +14,7 @@ tags:
 ---
 ![MC4WP](/blog/assets/posts/mc4wp-forms-overview-page.webp "MC4WP")
 
-[MC4WP](https://www.mc4wp.com/) doesn’t have a built-in feature to limit how many times users can submit forms. To control this, connect it with a WordPress form builder that supports submission limits or use a spam protection plugin like [oopspam Anti-Spam](https://www.oopspam.com/). These tools help block bots, prevent duplicate sign-ups, and keep your Mailchimp lists clean.
+[MC4WP](https://www.mc4wp.com/) doesn’t have a built-in feature to limit how many times users can submit forms. To control this, connect it with a WordPress form builder that supports submission limits or use a spam protection plugin like [Oopspam Anti-Spam](https://www.oopspam.com/). These tools help block bots, prevent duplicate sign-ups, and keep your Mailchimp lists clean.
 
 ### **Why Limit Form Submissions in MC4WP**
 
@@ -41,31 +41,31 @@ After setting limits, integrate your form with Mailchimp using MC4WP’s connect
 
 ![WPForms – Limit entries per IP or user.](/blog/assets/posts/wpforms-fom-locker-settings.png "WPForms – Limit entries per IP or user.")
 
-## **Option 2: Use oopspam for Rate Limiting and Spam Control**
+## **Option 2: Use Oopspam for Rate Limiting and Spam Control**
 
-oopspam Anti-Spam (that’s us 👋) gives you advanced protection and lets you control how often a user can submit a form. It uses machine learning to detect spam and includes rate limiting, [country blocking](https://www.oopspam.com/blog/how-to-block-countries-in-mc4wp-mailchimp-for-wordpress), and language filtering.
+Oopspam Anti-Spam (that’s us 👋) gives you advanced protection and lets you control how often a user can submit a form. It uses machine learning to detect spam and includes rate limiting, [country blocking](https://www.oopspam.com/blog/how-to-block-countries-in-mc4wp-mailchimp-for-wordpress), and language filtering.
 
-## **How to Set Up oopspam for MC4WP**
+## **How to Set Up Oopspam for MC4WP**
 
-Go to **Plugins → Add New** and search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Install and activate it.
+Go to **Plugins → Add New** and search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Install and activate it.
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
-### **Step 1: Get Your oopspam API Key**
+### **Step 1: Get Your Oopspam API Key**
 
 Create an account at **[oopspam.com](https://app.oopspam.com/Identity/Account/Login)**. Copy your **API Key** from the dashboard.
 
-![Get Your oopspam API Key](/blog/assets/posts/oopspam-dashboard-api.png "Get Your oopspam API Key")
+![Get Your Oopspam API Key](/blog/assets/posts/oopspam-dashboard-api.png "Get Your Oopspam API Key")
 
 ### **Step 2: Paste the API Key in WordPress**
 
-In WordPress, go to **oopspam → General Settings**. **Paste the API key** and set the sensitivity to **Moderate (recommended)**. Click **Save Changes**.
+In WordPress, go to **Oopspam → General Settings**. **Paste the API key** and set the sensitivity to **Moderate (recommended)**. Click **Save Changes**.
 
 ![Paste the API Key in WordPress](/blog/assets/posts/oopspam-api-key.png "Paste the API Key in WordPress")
 
 ### **Step 3: Activate MC4WP Spam Protection**
 
-Enable **MC4WP Spam Protection** inside the oopspam settings and click **Save Changes** again.
+Enable **MC4WP Spam Protection** inside the Oopspam settings and click **Save Changes** again.
 
 ![Activate MC4WP Spam Protection](/blog/assets/posts/spam-protection-for-mc4wp.png "Activate MC4WP Spam Protection")
 
@@ -94,14 +94,14 @@ For best results, enable these filters:
 
 ## **Testing and Verifying Your Setup**
 
-After setup, test your MC4WP form by submitting it multiple times. If limits work correctly, oopspam will block repeated or fake entries while allowing legitimate users to subscribe.
+After setup, test your MC4WP form by submitting it multiple times. If limits work correctly, Oopspam will block repeated or fake entries while allowing legitimate users to subscribe.
 
-Check your [oopspam logs](https://help.oopspam.com/wordpress/form-entries/) to confirm accurate filtering.
+Check your [Oopspam logs](https://help.oopspam.com/wordpress/form-entries/) to confirm accurate filtering.
 
-![oopspam logs](/blog/assets/posts/screenshot-1.png "oopspam logs")
+![Oopspam logs](/blog/assets/posts/screenshot-1.png "Oopspam logs")
 
 ## **Final thoughts**
 
-Limiting form submissions in MC4WP protects your audience data and improves email campaign quality. While MC4WP focuses on connecting WordPress to Mailchimp, combining it with oopspam or a compatible form builder gives you full control over form activity.
+Limiting form submissions in MC4WP protects your audience data and improves email campaign quality. While MC4WP focuses on connecting WordPress to Mailchimp, combining it with Oopspam or a compatible form builder gives you full control over form activity.
 
-Together, these solutions prevent spam, reduce fake sign-ups, and ensure your Mailchimp campaigns reach the right people. For full instructions on setting up oopspam and using its advanced features, visit [oopspam’s support center](https://help.oopspam.com/).
+Together, these solutions prevent spam, reduce fake sign-ups, and ensure your Mailchimp campaigns reach the right people. For full instructions on setting up Oopspam and using its advanced features, visit [Oopspam’s support center](https://help.oopspam.com/).

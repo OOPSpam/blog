@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/acf_header_rt.jpg
 description: Learn how to limit form submissions in ACF Frontend Forms using
-  Advanced Forms Pro, oopspam rate limiting, or custom PHP for full control.
+  Advanced Forms Pro, Oopspam rate limiting, or custom PHP for full control.
 tags:
   - Advanced Custom Fields (ACF)
   - Advanced Forms Pro
@@ -15,7 +15,7 @@ tags:
 
 ![Advanced Custom Fields (ACF)](/blog/assets/posts/acf-advanced-custom-fields.png "Advanced Custom Fields (ACF)")
 
-[Advanced Custom Fields](https://www.advancedcustomfields.com/) (ACF) does not include built-in submission limits. To control how often users can submit your ACF frontend forms, you must use a third-party plugin or write custom PHP. The three best options are Advanced Forms Pro, oopspam Anti-Spam, and custom validation code.
+[Advanced Custom Fields](https://www.advancedcustomfields.com/) (ACF) does not include built-in submission limits. To control how often users can submit your ACF frontend forms, you must use a third-party plugin or write custom PHP. The three best options are Advanced Forms Pro, Oopspam Anti-Spam, and custom validation code.
 
 ### **Why You Need Submission Limits in ACF Forms**
 
@@ -48,15 +48,15 @@ These settings apply immediately because the plugin manages form rendering and p
 
 Advanced Forms Pro is useful when you want simple limits without coding. It works well for small campaigns, event registrations, or any form with low-volume submissions.
 
-## **Use oopspam for Strong Spam Filtering and Advanced Rate Limiting**
+## **Use Oopspam for Strong Spam Filtering and Advanced Rate Limiting**
 
-**[oopspam](https://www.oopspam.com/)** (that’s us 👋) is the best option for controlling ACF form submissions because it combines spam filtering, rate limiting, country rules, and detailed logs. It protects your forms at a deeper level than simple submission caps. 
+**[Oopspam](https://www.oopspam.com/)** (that’s us 👋) is the best option for controlling ACF form submissions because it combines spam filtering, rate limiting, country rules, and detailed logs. It protects your forms at a deeper level than simple submission caps. 
 
-oopspam works with ACF Frontend Forms automatically once enabled. You do not need custom code.
+Oopspam works with ACF Frontend Forms automatically once enabled. You do not need custom code.
 
-### **Why oopspam Works Better**
+### **Why Oopspam Works Better**
 
-ACF forms are often targeted by bots because they do not include built-in spam protection or throttling. oopspam fills that gap with:
+ACF forms are often targeted by bots because they do not include built-in spam protection or throttling. Oopspam fills that gap with:
 
 * Machine-learning [spam detection](https://www.oopspam.com/blog/4-ways-to-protect-your-acf-frontend-forms-from-spam)
 * VPN, Proxy, and TOR blocking
@@ -66,11 +66,11 @@ ACF forms are often targeted by bots because they do not include built-in spam p
 
 This gives you both quality filtering and submission control at the same time.
 
-### **Install oopspam**
+### **Install Oopspam**
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
-Go to **Plugins → Add New** and search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Install and activate the plugin.
+Go to **Plugins → Add New** and search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Install and activate the plugin.
 
 ### **Connect Your API Key**
 
@@ -80,19 +80,19 @@ Go to **Plugins → Add New** and search for **[oopspam Anti-Spam](https://wordp
 
 ![Paste your key into the API field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the API field")
 
-In WordPress, go to **oopspam → General Settings**. Paste your key into the API field. Save settings.
+In WordPress, go to **Oopspam → General Settings**. Paste your key into the API field. Save settings.
 
 ### **Enable ACF Form Protection**
 
 ![Enable ACF Form Protection](/blog/assets/posts/acf-spam-protection.png "Enable ACF Form Protection")
 
-In the oopspam settings, make sure **ACF Frontend Forms spam protection** is turned ON. 
+In the Oopspam settings, make sure **ACF Frontend Forms spam protection** is turned ON. 
 
 ### **Turn On Rate Limiting**
 
 ![Turn On Rate Limiting](/blog/assets/posts/enabled-rate-limiting-settings.png "Turn On Rate Limiting")
 
-Go to **oopspam → Rate Limiting** tab and toggle **Enable Rate Limiting** to ON.
+Go to **Oopspam → Rate Limiting** tab and toggle **Enable Rate Limiting** to ON.
 
 Configure your limits:
 
@@ -147,14 +147,14 @@ This option is best when you need custom rules like per-user quotas, tiered acce
 1. Submit the form multiple times from the same IP.
 2. Try different emails.
 3. Use an incognito window to simulate another user.
-4. [Review logs](https://help.oopspam.com/wordpress/form-entries/) (oopspam) to confirm blocks.
+4. [Review logs](https://help.oopspam.com/wordpress/form-entries/) (Oopspam) to confirm blocks.
 5. Confirm custom error messages appear correctly.
 
 Testing ensures that legitimate users do not get blocked while abusive patterns are stopped.
 
 ## **Final Thoughts**
 
-ACF gives you control over custom fields, but it does not manage form security or submission limits. Adding limits prevents spam, protects your site, and ensures your forms work as intended. Whether you choose Advanced Forms Pro, [oopspam](https://www.oopspam.com/wordpress), or a custom PHP solution, each method gives you reliable control over how your ACF frontend forms behave.
+ACF gives you control over custom fields, but it does not manage form security or submission limits. Adding limits prevents spam, protects your site, and ensures your forms work as intended. Whether you choose Advanced Forms Pro, [Oopspam](https://www.oopspam.com/wordpress), or a custom PHP solution, each method gives you reliable control over how your ACF frontend forms behave.
 
 ## Related guides
 

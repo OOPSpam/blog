@@ -158,9 +158,9 @@ The injected script often hides from logged-in admins, search engine crawlers an
 
 Because the script hides from you, a hacked site can serve fake checks for weeks before anyone tells you. Browsers and search engines are often the first to notice: once they flag your domain as unsafe, visitors see a warning page and your traffic drops.
 
-oopspam (that's us 👋) can tell you when that happens. [Domain Reputation Watch](https://www.oopspam.com/blog/how-to-check-your-domain-reputation-and-what-to-do-if-its-bad) checks your domains every week against major browsers, search engines and email providers, and emails you as soon as one is flagged. A sudden flag on a site you haven't changed is a strong sign it's been compromised, so check it for an injected fake check straight away. Domain Reputation Watch is included in all paid plans, and you can add client domains too.
+Oopspam (that's us 👋) can tell you when that happens. [Domain Reputation Watch](https://www.oopspam.com/blog/how-to-check-your-domain-reputation-and-what-to-do-if-its-bad) checks your domains every week against major browsers, search engines and email providers, and emails you as soon as one is flagged. A sudden flag on a site you haven't changed is a strong sign it's been compromised, so check it for an injected fake check straight away. Domain Reputation Watch is included in all paid plans, and you can add client domains too.
 
-![Domain Reputation Watch in the oopspam dashboard](/blog/assets/posts/do-watch-screenshot.png "Domain Reputation Watch in the oopspam dashboard")
+![Domain Reputation Watch in the Oopspam dashboard](/blog/assets/posts/do-watch-screenshot.png "Domain Reputation Watch in the Oopspam dashboard")
 
 ### **Clean it up**
 
@@ -186,9 +186,9 @@ Nobody has confirmed a single entry point for these campaigns. Researchers point
 
 ClickFix works because people are used to verification boxes. Every real CAPTCHA your visitors complete teaches them that a "Verify you are human" step is normal.
 
-If your forms don't use a CAPTCHA at all, any verification prompt on your site is an immediate red flag for you and your visitors. oopspam checks form submissions on the server, using the message, IP address and email, so visitors never see a challenge. It's an alternative to [CAPTCHAs](https://www.oopspam.com/blog/best-captcha-alternatives) and [Turnstile](https://www.oopspam.com/blog/best-turnstile-alternatives) for stopping form spam.
+If your forms don't use a CAPTCHA at all, any verification prompt on your site is an immediate red flag for you and your visitors. Oopspam checks form submissions on the server, using the message, IP address and email, so visitors never see a challenge. It's an alternative to [CAPTCHAs](https://www.oopspam.com/blog/best-captcha-alternatives) and [Turnstile](https://www.oopspam.com/blog/best-turnstile-alternatives) for stopping form spam.
 
-oopspam doesn't remove malware or stop your site being hacked. Use it alongside the security steps above, not instead of them.
+Oopspam doesn't remove malware or stop your site being hacked. Use it alongside the security steps above, not instead of them.
 
 ## **FAQ**
 

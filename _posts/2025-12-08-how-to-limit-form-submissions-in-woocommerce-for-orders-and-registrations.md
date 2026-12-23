@@ -50,9 +50,9 @@ This makes Gravity Forms useful for WooCommerce stores that need controlled regi
 
 This method works only for forms created by the plugin. Default WooCommerce checkout and registration forms need a different solution.
 
-## **2. Limit Submissions on WooCommerce Checkout & Registration Using oopspam**
+## **2. Limit Submissions on WooCommerce Checkout & Registration Using Oopspam**
 
-[oopspam](https://www.oopspam.com/) (that’s us 👋) adds rate limiting, spam filtering, contextual scoring, and [IP controls](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-traffic-in-your-woocommerce-shop) to WooCommerce forms. WooCommerce’s built-in forms do not support submission limits. But [oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) adds a server-side limit that controls how many times a user can submit your forms within a set timeframe.
+[Oopspam](https://www.oopspam.com/) (that’s us 👋) adds rate limiting, spam filtering, contextual scoring, and [IP controls](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-traffic-in-your-woocommerce-shop) to WooCommerce forms. WooCommerce’s built-in forms do not support submission limits. But [Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) adds a server-side limit that controls how many times a user can submit your forms within a set timeframe.
 
 This prevents:
 
@@ -63,13 +63,13 @@ This prevents:
 * Fake emails and mass IP submissions
 * Failed orders coming from unknown or suspicious origins
 
-## **How to Set Up oopspam for WooCommerce (Step-by-Step)**
+## **How to Set Up Oopspam for WooCommerce (Step-by-Step)**
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
 ### **Step 1: Install the Plugin**
 
-Go to **Plugins → Add New**. Search for **oopspam Anti-Spam**. Install and activate.
+Go to **Plugins → Add New**. Search for **Oopspam Anti-Spam**. Install and activate.
 
 ### **Step 2: Get Your API Key**
 
@@ -81,7 +81,7 @@ Create an account on **[oopspam.com](https://app.oopspam.com/Identity/Account/Lo
 
 ![Add API Key in WordPress](/blog/assets/posts/oopspam-api-key.png "Add API Key in WordPress")
 
-Go back to **oopspam → General Settings** and paste your API key. Adjust sensitivity if needed.
+Go back to **Oopspam → General Settings** and paste your API key. Adjust sensitivity if needed.
 
 ### **Step 4: Activate WooCommerce Spam Protection**
 
@@ -95,7 +95,7 @@ Scroll down and turn on **WooCommerce Spam Protection** and configure the option
 * **Enable honeypot protection** – Adds an invisible field to catch basic bots.
 * **Disable checkout via REST API (optional)** – Prevents automated API-based order submissions.
 
-After adjusting these settings, click Save. This activates oopspam’s core detection engine for your WooCommerce forms.
+After adjusting these settings, click Save. This activates Oopspam’s core detection engine for your WooCommerce forms.
 
 ### **Step 4: Enable Rate Limiting**
 
@@ -112,7 +112,7 @@ Configure:
 
 Click **Save**.
 
-oopspam will now block spam and [limit how often](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) a customer can submit WooCommerce registration and checkout forms.
+Oopspam will now block spam and [limit how often](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) a customer can submit WooCommerce registration and checkout forms.
 
 ## **Strengthen Protection Further**
 
@@ -153,7 +153,7 @@ This method protects inventory and reduces order abuse.
 WooCommerce does not limit form submissions by itself. To control registrations, orders, and product purchasing behavior, you must add plugins that enforce submission caps, rate limits, and product restrictions. Most stores benefit from using all three, because they solve different problems:
 
 * Use form builder limits when you have custom forms.
-* Use oopspam advanced rate limiting to protect WooCommerce’s built-in forms.
+* Use Oopspam advanced rate limiting to protect WooCommerce’s built-in forms.
 * Use Maximum Products per User to control purchase quantity.
 
 By using a layered approach you protect your store, reduce spam, and keep your WooCommerce workflow clean and stable.

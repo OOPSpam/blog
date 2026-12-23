@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/um_meta.jpg
 description: Learn how to block VPN and data center IP submissions in Ultimate
-  Member using oopspam and Cloudflare to stop fake registrations and spam
+  Member using Oopspam and Cloudflare to stop fake registrations and spam
   accounts.
 tags:
   - Cloudflare
@@ -14,7 +14,7 @@ tags:
 ---
 ![Ultimate Member](/blog/assets/posts/ultimate-member-header.png "Ultimate Member")
 
-[Ultimate Member](https://ultimatemember.com/) does not natively block VPN or data center traffic. If spam registrations are coming from cloud infrastructure or anonymized networks, you must add a third-party filtering layer. The most reliable options are form-level IP filtering with oopspam and network-level blocking with Cloudflare.
+[Ultimate Member](https://ultimatemember.com/) does not natively block VPN or data center traffic. If spam registrations are coming from cloud infrastructure or anonymized networks, you must add a third-party filtering layer. The most reliable options are form-level IP filtering with Oopspam and network-level blocking with Cloudflare.
 
 This guide explains both methods, when to use each one, and how to configure them safely for Ultimate Member sites.
 
@@ -32,11 +32,11 @@ Because Ultimate Member has no IP reputation system, these submissions are treat
 
 Blocking these sources reduces automated abuse, but it must be done carefully to avoid false positives.
 
-## **Method 1: Automatically Block VPN And Cloud IPs Using oopspam**
+## **Method 1: Automatically Block VPN And Cloud IPs Using Oopspam**
 
-[oopspam](https://www.oopspam.com/) (that’s us 👋) is a WordPress anti-spam plugin that integrates directly with Ultimate Member. It evaluates submissions in real time using a continuously updated threat database.
+[Oopspam](https://www.oopspam.com/) (that’s us 👋) is a WordPress anti-spam plugin that integrates directly with Ultimate Member. It evaluates submissions in real time using a continuously updated threat database.
 
-Unlike CAPTCHA or honeypots, oopspam analyzes network characteristics. This includes:
+Unlike CAPTCHA or honeypots, Oopspam analyzes network characteristics. This includes:
 
 * IP ranges from over 1,500 cloud infrastructure providers
 * Known VPN and proxy networks
@@ -44,21 +44,21 @@ Unlike CAPTCHA or honeypots, oopspam analyzes network characteristics. This incl
 
 Filtering happens before Ultimate Member processes the registration, which keeps fake accounts out of your database.
 
-**Step 1: Install the oopspam Plugin**
+**Step 1: Install the Oopspam Plugin**
 
-![oopspam Plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Plugin")
+![Oopspam Plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Plugin")
 
-Log in to your WordPress dashboard, go to **Plugins → Add New**, search for **[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, and install and activate the plugin. 
+Log in to your WordPress dashboard, go to **Plugins → Add New**, search for **[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, and install and activate the plugin. 
 
-![oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam dashboard")
+![Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam dashboard")
 
-After activation, [create a free account](https://app.oopspam.com/Identity/Account/Login) in the oopspam dashboard and copy your API key.
+After activation, [create a free account](https://app.oopspam.com/Identity/Account/Login) in the Oopspam dashboard and copy your API key.
 
 **Step 2: Connect Your API Key**
 
 ![Connect Your API Key](/blog/assets/posts/oopspam-api-key.png "Connect Your API Key")
 
-Go to **Settings → oopspam Anti-Spam**, open the **General** tab, select **oopspam Dashboard** as the source, and paste your API key into the **My API Key** field. 
+Go to **Settings → Oopspam Anti-Spam**, open the **General** tab, select **Oopspam Dashboard** as the source, and paste your API key into the **My API Key** field. 
 
 Once Ultimate Member is detected, its protection options will become available automatically.
 
@@ -81,9 +81,9 @@ Click **Save Changes.** From this point forward, spam traffic is filtered automa
 
 ### **Using Manual Moderation When Spam Is Targeted**
 
-Manual moderation helps when abuse is persistent but limited and does not justify blocking entire networks. oopspam includes a **Manual Moderation** section for these cases.
+Manual moderation helps when abuse is persistent but limited and does not justify blocking entire networks. Oopspam includes a **Manual Moderation** section for these cases.
 
-![oopspam Manual Moderation](/blog/assets/posts/manual-moderation-settings-oopspam.png "oopspam Manual Moderation")
+![Oopspam Manual Moderation](/blog/assets/posts/manual-moderation-settings-oopspam.png "Oopspam Manual Moderation")
 
 Manual moderation allows you to:
 
@@ -129,6 +129,6 @@ For most Ultimate Member sites, Cloudflare should supplement, not replace, form-
 
 VPN and data center spam is no longer optional to address. Ultimate Member alone cannot detect it.
 
-oopspam provides the safest and most precise solution because it filters traffic at the form level and integrates directly with Ultimate Member. Cloudflare adds an extra layer when attacks escalate.
+Oopspam provides the safest and most precise solution because it filters traffic at the form level and integrates directly with Ultimate Member. Cloudflare adds an extra layer when attacks escalate.
 
 Block selectively. Monitor results. Escalate only when necessary. That balance keeps your Ultimate Member community clean without locking out real users.

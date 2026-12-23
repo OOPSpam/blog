@@ -6,7 +6,7 @@ last_modified_at: 2026-10-20T05:17:24.700Z
 author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_fluentcart_vpn_dc.jpg
-description: Block VPN and data center IP orders in FluentCart with oopspam’s IP
+description: Block VPN and data center IP orders in FluentCart with Oopspam’s IP
   Filtering or Cloudflare WAF rules. Stop card testing and fake checkouts in
   minutes.
 tags:
@@ -14,7 +14,7 @@ tags:
 ---
 ![FluentCart ](/blog/assets/posts/fluentcart-homepage.png "FluentCart ")
 
-FluentCart does not block VPN or data center IPs on its own. The fastest fix is the oopspam Anti-Spam plugin. Install it, turn on FluentCart protection, then enable Block VPNs and Block Cloud Providers under the IP Filtering tab. For a manual, network-level option, create Cloudflare WAF custom rules that block hosting provider ASNs and Tor traffic.
+FluentCart does not block VPN or data center IPs on its own. The fastest fix is the Oopspam Anti-Spam plugin. Install it, turn on FluentCart protection, then enable Block VPNs and Block Cloud Providers under the IP Filtering tab. For a manual, network-level option, create Cloudflare WAF custom rules that block hosting provider ASNs and Tor traffic.
 
 ## **Why VPN and Data Center IPs Are a Problem in FluentCart**
 
@@ -31,25 +31,25 @@ FluentCart already includes Cloudflare Turnstile, Stripe 3D Secure, and duplicat
 
 > Not sure where a suspicious IP comes from? Paste it into [IP Reputation Check](https://ipreputationcheck.com/) to see if it belongs to a VPN or data center.
 
-## **Method 1: Block VPN and Cloud IPs with oopspam**
+## **Method 1: Block VPN and Cloud IPs with Oopspam**
 
-The[ oopspam Anti-Spam plugin](https://www.oopspam.com/) supports FluentCart natively. It screens every order in the background, with no [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives) and no changes to your checkout. Its IP database covers known VPN and proxy ranges and thousands of data center networks, and it updates automatically.
+The[ Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports FluentCart natively. It screens every order in the background, with no [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives) and no changes to your checkout. Its IP database covers known VPN and proxy ranges and thousands of data center networks, and it updates automatically.
 
 ### **Step 1: Install the Plugin**
 
-In your WordPress dashboard, go to **Plugins > Add New**. Search for **[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
+In your WordPress dashboard, go to **Plugins > Add New**. Search for **[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
 
-![Step 1: Install the oopspam Anti-Spam Plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Step 1: Install the oopspam Anti-Spam Plugin")
+![Step 1: Install the Oopspam Anti-Spam Plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Step 1: Install the Oopspam Anti-Spam Plugin")
 
 ### **Step 2: Add Your API Key**
 
-Create a free account on the[ oopspam Dashboard](https://app.oopspam.com/Identity/Account/Register) and copy your API key. 
+Create a free account on the[ Oopspam Dashboard](https://app.oopspam.com/Identity/Account/Register) and copy your API key. 
 
 ![Step 2: Add Your API Key](/blog/assets/posts/oopspam-dashboard-api.png "Step 2: Add Your API Key")
 
-In WordPress, go to **Settings > oopspam Anti-Spam**. Under the **General** tab, select oopspam Dashboard as the source and paste your key into the **My API Key** field.
+In WordPress, go to **Settings > Oopspam Anti-Spam**. Under the **General** tab, select Oopspam Dashboard as the source and paste your key into the **My API Key** field.
 
-![Select oopspam Dashboard as the source and paste your key into the My API Key field.](/blog/assets/posts/oopspam-api-key.png "Select oopspam Dashboard as the source and paste your key into the My API Key field.")
+![Select Oopspam Dashboard as the source and paste your key into the My API Key field.](/blog/assets/posts/oopspam-api-key.png "Select Oopspam Dashboard as the source and paste your key into the My API Key field.")
 
 ### **Step 3: Activate FluentCart Protection**
 
@@ -66,13 +66,13 @@ Open the **IP Filtering** tab. You will see two toggles:
 * **Block Cloud Providers:** Blocks orders from hosting platforms and data centers. This is the safer, high-impact setting. Turn it on.
 * **Block VPNs:** Blocks orders from commercial VPNs, proxies, and Tor. Use it with care, since some real buyers use personal VPNs for privacy.
 
-Click **Save Changes**. oopspam now filters FluentCart orders automatically.
+Click **Save Changes**. Oopspam now filters FluentCart orders automatically.
 
 ### **Step 5: Add Extra Layers *(Optional)***
 
 ![Rate Limiting](/blog/assets/posts/enabled-rate-limiting-settings.png "Rate Limiting")
 
-Card testers often combine tactics. Two more oopspam settings help:
+Card testers often combine tactics. Two more Oopspam settings help:
 
 * **Rate Limiting:** [Cap checkout attempts](https://www.oopspam.com/blog/how-to-rate-limit-orders-in-fluentcart) per IP or email within a set time window. This stops rapid-fire card testing.
 * **Country Blocking:** Reject orders from countries you do not sell or ship to.
@@ -107,9 +107,9 @@ This covers DigitalOcean (14061), AWS (16509, 14618), Google Cloud (396982), Lin
 * **Rule limits.** Cloudflare’s Free plan allows only five custom rules.
 * **False positives.** Some legitimate businesses route traffic through cloud servers.
 
-This method suits developers and teams with time to maintain rules. It works best alongside oopspam, not instead of it. Cloudflare cuts server load. oopspam handles order-level checks, like email reputation, that a firewall cannot see.
+This method suits developers and teams with time to maintain rules. It works best alongside Oopspam, not instead of it. Cloudflare cuts server load. Oopspam handles order-level checks, like email reputation, that a firewall cannot see.
 
-## **oopspam vs Cloudflare: Quick Comparison**
+## **Oopspam vs Cloudflare: Quick Comparison**
 
 <style>
   .oopspam-table {
@@ -136,7 +136,7 @@ This method suits developers and teams with time to maintain rules. It works bes
   <thead>
     <tr>
       <th></th>
-      <th>oopspam</th>
+      <th>Oopspam</th>
       <th>Cloudflare</th>
     </tr>
   </thead>
@@ -178,11 +178,11 @@ This method suits developers and teams with time to maintain rules. It works bes
 
 * **Start with Block Cloud Providers.** It carries the lowest risk.
 * **Enable Block VPNs only if fake orders continue.** Privacy-focused buyers and remote workers may use VPNs.
-* **Review your logs weekly.** [oopspam logs](https://help.oopspam.com/wordpress/form-entries/) blocked entries in WordPress. Release any false positives and adjust settings.
+* **Review your logs weekly.** [Oopspam logs](https://help.oopspam.com/wordpress/form-entries/) blocked entries in WordPress. Release any false positives and adjust settings.
 * **Watch your payment dashboard.** A spike in small declined charges is the clearest sign of card testing.
 
 ## **Final Thoughts**
 
 Fake FluentCart orders cost money, server resources, and customer trust. Most of them come from VPNs and data centers. Blocking those sources stops a large share of card testing before it reaches your payment gateway.
 
-oopspam is the simplest fix: two toggles and no rule maintenance. Cloudflare adds a strong network-level layer for technical teams. Use one, or use both for full coverage.
+Oopspam is the simplest fix: two toggles and no rule maintenance. Cloudflare adds a strong network-level layer for technical teams. Use one, or use both for full coverage.

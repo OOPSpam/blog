@@ -6,11 +6,11 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_eform_limit_submissions.png
 description: Limit eForm submissions per email, IP, user, cookie or in total,
-  set dates and intervals, and add hourly rate limiting with oopspam.
+  set dates and intervals, and add hourly rate limiting with Oopspam.
 tags:
   - eForm
 ---
-eForm has some of the most complete built-in submission limits of any WordPress form builder. Under **Form Settings > Submission Limitation**, you can cap entries per email, IP address, registered user, browser cookie or in total, and set opening and expiration dates. These are lifetime counts. To limit how often anyone can submit per hour, add rate limiting with the oopspam Anti-Spam plugin (that's us 👋).
+eForm has some of the most complete built-in submission limits of any WordPress form builder. Under **Form Settings > Submission Limitation**, you can cap entries per email, IP address, registered user, browser cookie or in total, and set opening and expiration dates. These are lifetime counts. To limit how often anyone can submit per hour, add rate limiting with the Oopspam Anti-Spam plugin (that's us 👋).
 
 [eForm](https://eform.live/) is a WordPress form builder by WPQuark for quizzes, surveys, cost estimators, payments and registrations. Submission limits keep a survey to one answer per person, close a contest after a set number of entries, and stop one visitor from flooding a form. This guide covers each option, step by step.
 
@@ -91,17 +91,17 @@ Set a **Form Opening Date** to start accepting entries later, or a **Form Expira
 
 > **Limits of the built-in options:** the number-based limits are lifetime counts, and the interval only works for logged-in users. eForm has no per-hour limit for anonymous visitors, and bots that rotate IPs, emails and cookies get past count-based limits.
 
-## **Method 3: Rate Limit Submissions per IP and Email with oopspam**
+## **Method 3: Rate Limit Submissions per IP and Email with Oopspam**
 
-The [oopspam Anti-Spam plugin](https://www.oopspam.com/) supports eForm natively from version 1.2.87. It checks each submission on the server and blocks visitors who go over your hourly limit. It works for anonymous visitors too.
+The [Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports eForm natively from version 1.2.87. It checks each submission on the server and blocks visitors who go over your hourly limit. It works for anonymous visitors too.
 
 ### **How to Set It Up**
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
@@ -114,7 +114,7 @@ Open the **Rate Limiting** tab and turn on **Enable Rate Limiting**. Then set yo
 * **Max submissions per IP per hour:** how many times one IP address can submit in an hour.
 * **Max submissions per email per hour:** how many times one email address can submit in an hour.
 * **Block duration (in hours):** how long an IP or email stays blocked after hitting the limit.
-* **Data clean-up frequency (in hours):** how often oopspam clears the table it uses to track submissions.
+* **Data clean-up frequency (in hours):** how often Oopspam clears the table it uses to track submissions.
 
 Click **Save Changes**.
 
@@ -136,7 +136,7 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
 
 ### **Add More Filters**
 
-[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with oopspam's other filters:
+[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with Oopspam's other filters:
 
 * **VPN and data center blocking:** see [How to block VPN and data center IP submissions in eForm](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-eform).
 * **Country filtering:** see [How to block countries in eForm](https://www.oopspam.com/blog/how-to-block-countries-in-eform).
@@ -156,7 +156,7 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
     <tr><td>Close a form after a fixed total</td><td>eForm Total Submission Limit</td></tr>
     <tr><td>Time-limited campaign</td><td>eForm opening or expiration date</td></tr>
     <tr><td>Members only</td><td>Only Logged In user can submit</td></tr>
-    <tr><td>Stop floods on a public form</td><td>oopspam rate limiting</td></tr>
+    <tr><td>Stop floods on a public form</td><td>Oopspam rate limiting</td></tr>
   </tbody>
 </table>
 
@@ -164,11 +164,11 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
 
 ### **Can eForm limit submissions per IP address?**
 
-Yes. Use **Submission Limit Per IP Address** in **Form Settings > Submission Limitation**. It's a lifetime count, not per hour. For hourly limits, use oopspam rate limiting.
+Yes. Use **Submission Limit Per IP Address** in **Form Settings > Submission Limitation**. It's a lifetime count, not per hour. For hourly limits, use Oopspam rate limiting.
 
 ### **Can I limit eForm submissions per hour?**
 
-Only for logged-in users, with **Submission Interval (Minutes)**. For anonymous visitors, use oopspam's per-IP and per-email hourly limits.
+Only for logged-in users, with **Submission Interval (Minutes)**. For anonymous visitors, use Oopspam's per-IP and per-email hourly limits.
 
 ### **Why does the per-email limit need the Email element?**
 
@@ -180,7 +180,7 @@ Rarely, if your limits are sensible. Three submissions per hour is plenty for mo
 
 ## **Final Thoughts**
 
-Use eForm's built-in limits for the business rule: one entry per person, a total cap or a closing date. Use oopspam rate limiting to stop floods from anonymous visitors and bots. Together they keep your eForm forms open to real people and closed to abuse.
+Use eForm's built-in limits for the business rule: one entry per person, a total cap or a closing date. Use Oopspam rate limiting to stop floods from anonymous visitors and bots. Together they keep your eForm forms open to real people and closed to abuse.
 
 ## Related guides
 

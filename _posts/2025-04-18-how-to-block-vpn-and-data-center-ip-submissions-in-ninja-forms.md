@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /assets/posts/block-vpn-and-data-center-ip-submissions-in-ninja-forms.jpg
 description: Stop spam in Ninja Forms fast. Learn how to block VPN and data
-  center IP submissions using oopspam or Cloudflare to boost your form security
+  center IP submissions using Oopspam or Cloudflare to boost your form security
   effortlessly.
 tags:
   - Ninja Forms
@@ -17,7 +17,7 @@ tags:
 
 [Ninja Forms](https://ninjaforms.com/) is a user-friendly, drag-and-drop form builder for WordPress—but like many form plugins, it's vulnerable to spam. If you're noticing spammy submissions from unknown sources, chances are they’re coming from IPs tied to VPN services or cloud hosting providers.
 
-In this guide, we’ll walk through why these IPs are a common spam source and how to block them manually or automatically using the oopspam Anti-Spam plugin.
+In this guide, we’ll walk through why these IPs are a common spam source and how to block them manually or automatically using the Oopspam Anti-Spam plugin.
 
 ## **Why Block VPN and Cloud Provider IPs in Ninja Forms?**
 
@@ -65,11 +65,11 @@ While effective, this method comes with trade-offs:
 
 Unless you’re a developer or running a high-volume site, this method can be a bit complex.
 
-## **Method 2: Block VPN and Cloud IPs in Ninja Forms Using the oopspam Plugin (One-Click Setup)**
+## **Method 2: Block VPN and Cloud IPs in Ninja Forms Using the Oopspam Plugin (One-Click Setup)**
 
-![oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam WordPress plugin")
+![Oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam WordPress plugin")
 
-Want something easier and more automated? The **[oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) now supports Ninja Forms and gives you an instant [way to block spam](https://www.oopspam.com/blog/spam-protection-for-ninja-forms) from VPN and cloud sources.
+Want something easier and more automated? The **[Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) now supports Ninja Forms and gives you an instant [way to block spam](https://www.oopspam.com/blog/spam-protection-for-ninja-forms) from VPN and cloud sources.
 
 We’ve added two helpful toggles under the IP Filtering tab:
 
@@ -78,9 +78,9 @@ We’ve added two helpful toggles under the IP Filtering tab:
 
 Once enabled, these options will start filtering spam in your Ninja Forms submissions automatically—no IP research or ASN rules required.
 
-## **Why oopspam Works for Ninja Forms**
+## **Why Oopspam Works for Ninja Forms**
 
-oopspam uses a real-time database that tracks IP ranges from:
+Oopspam uses a real-time database that tracks IP ranges from:
 
 * Over 2,000+ cloud data centers
 * Known VPN and proxy providers
@@ -88,26 +88,26 @@ oopspam uses a real-time database that tracks IP ranges from:
 
 This means your Ninja Forms are protected from both known and emerging threats. The plugin works silently in the background, offering high accuracy with low risk of blocking genuine users.
 
-This same protection also applies to [oopspam’s API](https://www.oopspam.com/docs/#introduction) and other plugin integrations.
+This same protection also applies to [Oopspam’s API](https://www.oopspam.com/docs/#introduction) and other plugin integrations.
 
-## **How to Enable VPN and Cloud IP Blocking for Ninja Forms Using oopspam**
+## **How to Enable VPN and Cloud IP Blocking for Ninja Forms Using Oopspam**
 
 ### **Step 1: Install or Update the Plugin**
 
 In your WordPress admin dashboard:
 
 * Go to **Plugins** > **Add New**
-* Search for **oopspam Anti-Spam**, install it, and activate the latest version
+* Search for **Oopspam Anti-Spam**, install it, and activate the latest version
 
-![Search for oopspam Anti-Spam, install it, and activate the latest version](/blog/assets/posts/oopspam-dashboard-api.png "oopspam Anti-Spam dashboard")
+![Search for Oopspam Anti-Spam, install it, and activate the latest version](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam Anti-Spam dashboard")
 
-Visit the[ oopspam Dashboard](https://app.oopspam.com/Identity/Account/Login) to get your API key, then copy it.
+Visit the[ Oopspam Dashboard](https://app.oopspam.com/Identity/Account/Login) to get your API key, then copy it.
 
 ### **Step 2: Connect Your API Key & Enable Ninja Forms Protection**
 
-Head over to **Settings** > **oopspam Anti-Spam**.
+Head over to **Settings** > **Oopspam Anti-Spam**.
 
-* Under the **General** tab, choose “oopspam Dashboard” as the source
+* Under the **General** tab, choose “Oopspam Dashboard” as the source
 * Paste your API key in the **My API Key** field
 
 ![Paste your API key in the My API Key field](/blog/assets/posts/my-api-key-field.png "My API Key")
@@ -138,7 +138,7 @@ No other configuration is required. The plugin now protects your Ninja Forms fro
 
 * If you serve international or privacy-conscious users, test the VPN blocking feature first
 * Regularly review flagged entries to avoid missing important messages
-* For even better spam prevention, use [oopspam’s](https://www.oopspam.com/) additional filters like:
+* For even better spam prevention, use [Oopspam’s](https://www.oopspam.com/) additional filters like:
 * * Country-based blocking
 
   * Keyword detection
@@ -149,6 +149,6 @@ No other configuration is required. The plugin now protects your Ninja Forms fro
 
 Spambots are getting smarter, but that doesn’t mean you need to spend hours blocking IPs and fighting fake submissions. With just a few clicks, you can take back control of your Ninja Forms and enjoy cleaner inboxes and better lead quality.
 
-Whether you're collecting contact info, quote requests, or newsletter signups—blocking VPN and cloud IPs with oopspam gives you a solid, low-maintenance layer of protection.
+Whether you're collecting contact info, quote requests, or newsletter signups—blocking VPN and cloud IPs with Oopspam gives you a solid, low-maintenance layer of protection.
 
 *Need help getting started?* Our team is [happy to assist](https://www.oopspam.com/#contact) or guide you through how these features work with Ninja Forms and other supported form plugins like [Elementor Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-elementor-forms), [Fluent Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-fluent-forms), and [Gravity Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-gravity-forms).

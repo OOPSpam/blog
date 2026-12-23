@@ -6,7 +6,7 @@ last_modified_at: 2026-11-04T10:21:00.000Z
 author: chazie
 hub: wordpress-forms
 image: /blog/assets/posts/header_meta_pf.png
-description: Protect Piotnet Forms from spam using oopspam, reCAPTCHA, honeypot,
+description: Protect Piotnet Forms from spam using Oopspam, reCAPTCHA, honeypot,
   and WAF. Simple steps to reduce spam and keep your forms secure.
 tags:
   - Piotnet Forms
@@ -15,7 +15,7 @@ tags:
 ---
 ![Piotnet Forms](/blog/assets/posts/piotnet-forms.png "Piotnet Forms")
 
-If your [Piotnet Forms](https://piotnetforms.com/) are getting spam, start with reCAPTCHA and a honeypot field. Add a firewall if you need to block traffic before it reaches your site. Then install oopspam (that's us 👋) to filter the automated and repeated submissions that get through.
+If your [Piotnet Forms](https://piotnetforms.com/) are getting spam, start with reCAPTCHA and a honeypot field. Add a firewall if you need to block traffic before it reaches your site. Then install Oopspam (that's us 👋) to filter the automated and repeated submissions that get through.
 
 ### **Why Piotnet Forms Get Spam**
 
@@ -84,23 +84,23 @@ You can also use a service like [Cloudflare](https://www.cloudflare.com/) for ad
 
 A firewall is especially useful if your site receives high traffic or forms that are frequently targeted.
 
-## **4. Use oopspam for Filtering and Limits**
+## **4. Use Oopspam for Filtering and Limits**
 
-[oopspam](https://www.oopspam.com/) is one of the most effective ways to control spam in Piotnet Forms. It filters submissions in the background and gives you control over how forms are used. It does more than just block bots. It also helps manage repeated submissions and suspicious traffic.
+[Oopspam](https://www.oopspam.com/) is one of the most effective ways to control spam in Piotnet Forms. It filters submissions in the background and gives you control over how forms are used. It does more than just block bots. It also helps manage repeated submissions and suspicious traffic.
 
 ### **How to set it up**
 
-Start by installing the plugin. Go to **Plugins → Add New**, search for **“[oopspam Anti-Spam](https://www.oopspam.com/wordpress),”** then install and activate it.
+Start by installing the plugin. Go to **Plugins → Add New**, search for **“[Oopspam Anti-Spam](https://www.oopspam.com/wordpress),”** then install and activate it.
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
-Next, [create an account](https://app.oopspam.com/Identity/Account/Login) on oopspam and copy your **API key** from the dashboard.
+Next, [create an account](https://app.oopspam.com/Identity/Account/Login) on Oopspam and copy your **API key** from the dashboard.
 
-![Create an account on oopspam](/blog/assets/posts/oopspam-dashboard-api.png "Create an account on oopspam")
+![Create an account on Oopspam](/blog/assets/posts/oopspam-dashboard-api.png "Create an account on Oopspam")
 
-Go back to WordPress, open **Settings → oopspam**, paste your API key, and save.
+Go back to WordPress, open **Settings → Oopspam**, paste your API key, and save.
 
-![oopspam Settings](/blog/assets/posts/oopspam-api-key.png "oopspam Settings")
+![Oopspam Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam Settings")
 
 Scroll through the settings page and **activate** **Piotnet Forms spam protection**. Once enabled, filtering starts immediately.
 
@@ -108,7 +108,7 @@ Scroll through the settings page and **activate** **Piotnet Forms spam protectio
 
 ### **What you can control**
 
-oopspam gives you full control over how form submissions are handled. It does more than block spam, it lets you adjust how strict your filtering should be based on your needs.
+Oopspam gives you full control over how form submissions are handled. It does more than block spam, it lets you adjust how strict your filtering should be based on your needs.
 
 You can manage key settings such as:
 
@@ -126,6 +126,6 @@ You do not need to configure everything right away. The default setup already wo
 
 ## **Final Thoughts**
 
-Piotnet Forms spam is manageable with the right setup. Start with reCAPTCHA and a honeypot for simple bot protection. If needed, use a firewall to block unwanted traffic before it reaches your site. Then add oopspam to filter what gets through.
+Piotnet Forms spam is manageable with the right setup. Start with reCAPTCHA and a honeypot for simple bot protection. If needed, use a firewall to block unwanted traffic before it reaches your site. Then add Oopspam to filter what gets through.
 
 With these steps in place, you can reduce spam significantly while keeping your forms easy to use.

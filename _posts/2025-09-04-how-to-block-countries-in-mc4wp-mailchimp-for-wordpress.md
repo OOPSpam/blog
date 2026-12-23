@@ -7,7 +7,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/mc4wp_header.png
 description: Mailchimp for WordPress doesn’t block countries by itself. Stop
-  spam signups with oopspam or block traffic entirely using Cloudflare Firewall.
+  spam signups with Oopspam or block traffic entirely using Cloudflare Firewall.
 tags:
   - MC4WP
   - Mailchimp
@@ -15,7 +15,7 @@ tags:
 ---
 ![MC4WP: Mailchimp for WordPress](/blog/assets/posts/mc4wp-mailchimp.png "MC4WP: Mailchimp for WordPress")
 
-The short answer: [MC4WP](https://www.mc4wp.com/) doesn’t include [country blocking](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide). If you’re dealing with spam signups or traffic from unwanted regions, you’ll need to add another layer of protection. The quickest fix is to use the [oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) plugin (that’s us 👋), which filters submissions before they reach your Mailchimp list. For a stronger defense across your entire site, enable [Cloudflare Firewall Rules](https://developers.cloudflare.com/firewall/) to block traffic from specific countries at the network level.
+The short answer: [MC4WP](https://www.mc4wp.com/) doesn’t include [country blocking](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide). If you’re dealing with spam signups or traffic from unwanted regions, you’ll need to add another layer of protection. The quickest fix is to use the [Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) plugin (that’s us 👋), which filters submissions before they reach your Mailchimp list. For a stronger defense across your entire site, enable [Cloudflare Firewall Rules](https://developers.cloudflare.com/firewall/) to block traffic from specific countries at the network level.
 
 ### **Why This Gap Exists in MC4WP?**
 
@@ -23,9 +23,9 @@ Mailchimp for WordPress is built to connect forms to your Mailchimp account. Its
 
 Instead, think of MC4WP as the marketing bridge, and pair it with security tools designed to handle filtering, blocking, and protection.
 
-## **Option 1: Using oopspam for Form-Level Protection**
+## **Option 1: Using Oopspam for Form-Level Protection**
 
-[oopspam](https://www.oopspam.com/) adds the missing filter to your Mailchimp forms. You get to decide which countries can submit, and it blocks spam before it ever reaches Mailchimp.
+[Oopspam](https://www.oopspam.com/) adds the missing filter to your Mailchimp forms. You get to decide which countries can submit, and it blocks spam before it ever reaches Mailchimp.
 
 ### **Why it works:**
 
@@ -38,13 +38,13 @@ Instead, think of MC4WP as the marketing bridge, and pair it with security tools
 
 ### **Setup in a few steps:**
 
-Install the **oopspam Anti-Spam plugin** in WordPress. Create an account at **[oopspam.com](https://app.oopspam.com/Identity/Account/Login)** and generate an API key.
+Install the **Oopspam Anti-Spam plugin** in WordPress. Create an account at **[oopspam.com](https://app.oopspam.com/Identity/Account/Login)** and generate an API key.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-dashboard-api.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam Anti-Spam")
 
-Go to **Settings > oopspam Anti-Spam** in your dashboard and paste the key.
+Go to **Settings > Oopspam Anti-Spam** in your dashboard and paste the key.
 
-![Settings > oopspam Anti-Spam](/blog/assets/posts/oopspam-api-key.png "Settings > oopspam Anti-Spam")
+![Settings > Oopspam Anti-Spam](/blog/assets/posts/oopspam-api-key.png "Settings > Oopspam Anti-Spam")
 
 Enable protection for **MC4WP forms**.
 
@@ -82,7 +82,7 @@ From now on, your website will be inaccessible to visitors from those regions, p
 
 Here’s the bottom line:
 
-* Use oopspam if you want targeted, form-level filtering in MC4WP.
+* Use Oopspam if you want targeted, form-level filtering in MC4WP.
 * Use Cloudflare Firewall if you need site-wide protection against bad traffic.
 
 Neither tool replaces MC4WP’s job, they extend it. They give you the control and security Mailchimp for WordPress doesn’t have on its own.

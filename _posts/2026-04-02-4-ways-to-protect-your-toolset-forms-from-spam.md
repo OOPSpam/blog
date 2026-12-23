@@ -7,7 +7,7 @@ author: chazie
 hub: wordpress-forms
 image: /blog/assets/posts/toolset_meta_header.png
 description: Protect Toolset Forms from spam using reCAPTCHA, honeypots,
-  oopspam, and firewall protection. Simple steps to reduce spam and improve form
+  Oopspam, and firewall protection. Simple steps to reduce spam and improve form
   security.
 tags:
   - Toolset Forms
@@ -17,7 +17,7 @@ tags:
 
 If you’re seeing spam in your [Toolset Forms](https://toolset.com/home/cred/), the best approach is to build protection in layers. Start by enabling Google reCAPTCHA and adding a honeypot field to block most automated submissions early.
 
-From there, strengthen your setup with a filtering tool like oopspam or a firewall to catch more advanced or persistent spam. These methods are easy to manage and provide solid protection for most Toolset websites.
+From there, strengthen your setup with a filtering tool like Oopspam or a firewall to catch more advanced or persistent spam. These methods are easy to manage and provide solid protection for most Toolset websites.
 
 ### **Why Toolset Forms Get Spam**
 
@@ -84,32 +84,32 @@ This reduces the load on your Toolset Forms and prevents a large portion of spam
 
 A firewall is especially useful if your site receives high traffic and sees repeated spam attacks.
 
-## **4. Add oopspam for Advanced Filtering**
+## **4. Add Oopspam for Advanced Filtering**
 
-[oopspam](https://www.oopspam.com/) (that's us 👋) adds a stronger layer of protection by analyzing each submission instead of relying on user challenges. Unlike [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives), it does not ask users to complete anything. It runs in the background and evaluates signals such as:
+[Oopspam](https://www.oopspam.com/) (that's us 👋) adds a stronger layer of protection by analyzing each submission instead of relying on user challenges. Unlike [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives), it does not ask users to complete anything. It runs in the background and evaluates signals such as:
 
 * Message content and patterns
 * IP reputation and behavior
 * Repeated submissions from the same source
 * Use of [VPNs](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-toolset-forms), proxies, or disposable emails
-* [Create an account](https://app.oopspam.com/Identity/Account/Login) on the oopspam website
+* [Create an account](https://app.oopspam.com/Identity/Account/Login) on the Oopspam website
 
 This makes it effective against spam that looks more like real user activity.
 
 ### **How to set it up for Toolset Forms**
 
-Start by installing the plugin. Go to **Plugins → Add New**, search for **“[oopspam Anti-Spam](https://www.oopspam.com/wordpress)”**, then install and activate it.
+Start by installing the plugin. Go to **Plugins → Add New**, search for **“[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)”**, then install and activate it.
 
-![Add oopspam for Advanced Filtering](/blog/assets/posts/oopspam-anti-spam-overview.png "Add oopspam for Advanced Filtering")
+![Add Oopspam for Advanced Filtering](/blog/assets/posts/oopspam-anti-spam-overview.png "Add Oopspam for Advanced Filtering")
 
 Once activated, connect your website using an API key:
 
-* [Create an account](https://app.oopspam.com/Identity/Account/Login) on the oopspam website
+* [Create an account](https://app.oopspam.com/Identity/Account/Login) on the Oopspam website
 * Copy your API key from the dashboard
 
 ![Copy your API key from the dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the dashboard")
 
-Then in WordPress, go to **Settings → oopspam** and paste your API key and save.
+Then in WordPress, go to **Settings → Oopspam** and paste your API key and save.
 
 ![Paste your API key and save](/blog/assets/posts/oopspam-api-key.png "Paste your API key and save")
 
@@ -117,7 +117,7 @@ After connecting, scroll through the settings and enable spam protection for **T
 
 ![Enable spam protection for Toolset Forms](/blog/assets/posts/toolset-forms-protection.png "Enable spam protection for Toolset Forms")
 
-Once enabled, oopspam will begin filtering submissions automatically.
+Once enabled, Oopspam will begin filtering submissions automatically.
 
 ### **Adjusting your settings**
 
@@ -134,17 +134,17 @@ If needed, you can fine-tune:
 
 If unsure, keep the default “moderate” setting and adjust based on your results.
 
-### **How oopspam Improves Spam Filtering**
+### **How Oopspam Improves Spam Filtering**
 
-oopspam focuses on behavior and content, not just form interaction. This helps detect spam that basic tools may miss.
+Oopspam focuses on behavior and content, not just form interaction. This helps detect spam that basic tools may miss.
 
-For many Toolset Forms setups, oopspam can handle most of the filtering on its own. You do not need to rely on reCAPTCHA if it is already working effectively.
+For many Toolset Forms setups, Oopspam can handle most of the filtering on its own. You do not need to rely on reCAPTCHA if it is already working effectively.
 
 ## **Final Thoughts**
 
 Toolset Forms spam is manageable once you apply the right layers.
 
-Start with reCAPTCHA to handle basic bots. Then add oopspam to filter more advanced submissions. If needed, use a firewall to block unwanted traffic before it reaches your site.
+Start with reCAPTCHA to handle basic bots. Then add Oopspam to filter more advanced submissions. If needed, use a firewall to block unwanted traffic before it reaches your site.
 
 Spam patterns change over time, so it helps to review your form activity regularly. Check logs, look for repeated patterns, and adjust your settings as needed.
 

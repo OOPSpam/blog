@@ -7,7 +7,7 @@ author: chazie
 hub: wordpress-forms
 image: /assets/posts/stop-spam-on-your-paid-memberships-pro-membership-site.png
 description: Keep your Paid Memberships Pro site spam-free with machine learning
-  oopspam, PMPro’s built-in features, CAPTCHAs, and Cloudflare Turnstile for
+  Oopspam, PMPro’s built-in features, CAPTCHAs, and Cloudflare Turnstile for
   secure sign-ups.
 tags:
   - Paid Memberships Pro
@@ -17,7 +17,7 @@ tags:
 
 Running a membership site using [Paid Memberships Pro](https://www.paidmembershipspro.com/) (PMPro) offers numerous benefits, but it also opens the door to potential spam threats. Spam can clutter your user database, skew analytics, and pose security risks. Implementing robust anti-spam measures is essential to maintain the integrity and professionalism of your site.
 
-Let’s explore four effective strategies to prevent spam on your PMPro membership site. We start with PMPro's built-in features and free tools, then finish with the [oopspam Anti-Spam plugin](https://wordpress.org/plugins/oopspam-anti-spam/) (that's us 👋) as the layer that catches what they miss.
+Let’s explore four effective strategies to prevent spam on your PMPro membership site. We start with PMPro's built-in features and free tools, then finish with the [Oopspam Anti-Spam plugin](https://wordpress.org/plugins/oopspam-anti-spam/) (that's us 👋) as the layer that catches what they miss.
 
 ## **Why Is Spam a Big Problem for Membership Sites?**
 
@@ -120,13 +120,13 @@ If you’re looking for a better alternative, try Cloudflare Turnstile (next sec
 
 Now, you get bot protection without annoying real users.
 
-## **4. Use oopspam for Machine Learning Spam Protection**
+## **4. Use Oopspam for Machine Learning Spam Protection**
 
-![oopspam Anti-Spam plugin banner with tagline "Automate your Spam and Abuse Detection."](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam Plugin Overview")
+![Oopspam Anti-Spam plugin banner with tagline "Automate your Spam and Abuse Detection."](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam Plugin Overview")
 
-If you want the most effective and hassle-free way to stop spam, [oopspam](https://www.oopspam.com/) is your best option. Unlike CAPTCHA-based solutions that frustrate users, oopspam uses advanced machine learning to block spam before it even reaches your site.
+If you want the most effective and hassle-free way to stop spam, [Oopspam](https://www.oopspam.com/) is your best option. Unlike CAPTCHA-based solutions that frustrate users, Oopspam uses advanced machine learning to block spam before it even reaches your site.
 
-### **Why oopspam?**
+### **Why Oopspam?**
 
 * **No CAPTCHAs Required** – No annoying puzzles or image-clicking.
 * **Customizable Filtering** – Block specific IP addresses, email domains, and keywords.
@@ -135,33 +135,33 @@ If you want the most effective and hassle-free way to stop spam, [oopspam](https
 * **Rate Limiting** – Prevents abuse and bot attacks.
 * **Machine Learning Detection** – Learns from spam patterns to improve accuracy over time.
 
-### **How to Set Up oopspam on Your PMPro Membership Site**
+### **How to Set Up Oopspam on Your PMPro Membership Site**
 
-![oopspam dashboard displaying API usage, average response time, and API key.](/blog/assets/posts/dashboard-sample-data.png "oopspam Dashboard Overview")
+![Oopspam dashboard displaying API usage, average response time, and API key.](/blog/assets/posts/dashboard-sample-data.png "Oopspam Dashboard Overview")
 
-**1. Get an API Key from oopspam**
+**1. Get an API Key from Oopspam**
 
-* Visit oopspam and [sign up](https://app.oopspam.com/Identity/Account/Register).
+* Visit Oopspam and [sign up](https://app.oopspam.com/Identity/Account/Register).
 * Copy your **API key** from the dashboard.
 
-**2. Install the oopspam WordPress Plugin**
+**2. Install the Oopspam WordPress Plugin**
 
 * Go to **WordPress Dashboard > Plugins > Add New**.
-* Search for **oopspam Anti-Spam** and click **Install** Now, then **Activate**.
+* Search for **Oopspam Anti-Spam** and click **Install** Now, then **Activate**.
 
-**3. Configure oopspam Settings**
+**3. Configure Oopspam Settings**
 
-Now that the plugin is installed, you need to connect it to your oopspam account and configure spam filtering settings.
+Now that the plugin is installed, you need to connect it to your Oopspam account and configure spam filtering settings.
 
-![oopspam general settings page showing API key input and sensitivity level adjustment.](/blog/assets/posts/oopspam-general-settings-page.png "oopspam General Settings Page")
+![Oopspam general settings page showing API key input and sensitivity level adjustment.](/blog/assets/posts/oopspam-general-settings-page.png "Oopspam General Settings Page")
 
-* Navigate to **Settings > oopspam Anti-Spam**.
+* Navigate to **Settings > Oopspam Anti-Spam**.
 * Enter your **API key** in the designated field.
 * Configure additional settings such as country restrictions, language restrictions, and manual moderation as needed.
 
-![oopspam settings page showing email and country-based spam filtering options.](/blog/assets/posts/oopspam-spam-filtering-settings.png "oopspam Spam Filtering Settings in WordPress")
+![Oopspam settings page showing email and country-based spam filtering options.](/blog/assets/posts/oopspam-spam-filtering-settings.png "Oopspam Spam Filtering Settings in WordPress")
 
-1. **Go to WordPress Dashboard > Settings > oopspam Anti-Spam.**
+1. **Go to WordPress Dashboard > Settings > Oopspam Anti-Spam.**
 2. Find the **Country Filtering** section.
 3. Choose one of the following options:
 4. * **Allow messages only from specific countries** – Select countries from which you want to accept messages.
@@ -178,7 +178,7 @@ Now that the plugin is installed, you need to connect it to your oopspam account
 
 **4. Customize Spam Protection Settings**
 
-oopspam offers advanced customization for fine-tuning spam protection. If you need more control over spam filtering, you can manually block or allow specific IP addresses, email domains, and keywords. 
+Oopspam offers advanced customization for fine-tuning spam protection. If you need more control over spam filtering, you can manually block or allow specific IP addresses, email domains, and keywords. 
 
 > This is useful for stopping repeated spam attacks from the same sources or ensuring important submissions aren't mistakenly filtered out.
 
@@ -186,19 +186,19 @@ oopspam offers advanced customization for fine-tuning spam protection. If you ne
 
 **How to Set Up Manual Moderation:**
 
-1. **Go to WordPress Dashboard > Settings > oopspam Anti-Spam.**
+1. **Go to WordPress Dashboard > Settings > Oopspam Anti-Spam.**
 2. Click on the **Manual Moderation** tab.
 3. Enter the specific **IP addresses, email domains, or keywords** you want to **block** or **allow**.
 4. Click **Save Changes** to apply your settings.
 
-**5. Enable oopspam for Paid Memberships Pro**
+**5. Enable Oopspam for Paid Memberships Pro**
 
 ![Paid Memberships Pro spam protection settings enabled.](/blog/assets/posts/paid-memberships-pro-spam-protection-settings.png "Paid Memberships Pro Spam Protection Settings")
 
-* Ensure that Paid Memberships Pro are **listed under supported forms** in oopspam settings.
+* Ensure that Paid Memberships Pro are **listed under supported forms** in Oopspam settings.
 * Toggle “**Activate Spam Protection**” to **ON**.
 
-Now, oopspam will automatically filter spam from PMPro sign-ups, keeping your membership site secure and bot-free.
+Now, Oopspam will automatically filter spam from PMPro sign-ups, keeping your membership site secure and bot-free.
 
 ## **Final Thoughts**
 
@@ -206,9 +206,9 @@ Spam can be frustrating, but stopping it is easier than you think. Here’s the 
 
 * **Enable PMPro’s built-in tools** – Email verification, approval processes, and membership restrictions.
 * **Add CAPTCHA or Cloudflare Turnstile** – CAPTCHA-free spam prevention.
-* **Add oopspam** – Machine learning spam filtering that catches what the other options miss.
+* **Add Oopspam** – Machine learning spam filtering that catches what the other options miss.
 
-By implementing these four spam-blocking techniques, your PMPro membership site will remain secure, clean, and easy to manage. If you have [any questions](https://www.oopspam.com/#contact) or need extra guidance, oopspam’s support team is always here to help. You can also explore our [documentation](https://www.oopspam.com/help) for detailed setup instructions.
+By implementing these four spam-blocking techniques, your PMPro membership site will remain secure, clean, and easy to manage. If you have [any questions](https://www.oopspam.com/#contact) or need extra guidance, Oopspam’s support team is always here to help. You can also explore our [documentation](https://www.oopspam.com/help) for detailed setup instructions.
 
 ## Related guides
 

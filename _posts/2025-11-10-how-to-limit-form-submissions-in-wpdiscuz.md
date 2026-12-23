@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/wp_rt.jpg
 description: Learn how to limit form submissions in WPDiscuz. Use built-in
-  comment limits and advanced rate-limiting with oopspam to block spam and
+  comment limits and advanced rate-limiting with Oopspam to block spam and
   abuse.
 tags:
   - WPDiscuz
@@ -14,7 +14,7 @@ tags:
 ---
 ![WPDiscuz](/blog/assets/posts/wpdiscuz.png "WPDiscuz")
 
-Use [WPDiscuz](https://wpdiscuz.com/)’s built-in Limit Comments per User setting to restrict how many comments someone can post. For hourly or daily limits and spam control, add oopspam. This combination stops spam, prevents repeat abuse, and keeps comment engagement healthy.
+Use [WPDiscuz](https://wpdiscuz.com/)’s built-in Limit Comments per User setting to restrict how many comments someone can post. For hourly or daily limits and spam control, add Oopspam. This combination stops spam, prevents repeat abuse, and keeps comment engagement healthy.
 
 This guide gives steps to control comment volume, block bots, and protect your site without hurting real users.
 
@@ -60,11 +60,11 @@ Some sites need hourly, daily, or behavior-based limits, especially when:
 
 In these cases, WPDiscuz alone is not enough. You need a tool that understands behavior, IP patterns, and repeated attempts.
 
-## **Method 2: Advanced Rate Limiting With oopspam**
+## **Method 2: Advanced Rate Limiting With Oopspam**
 
-**[oopspam](https://www.oopspam.com/)** (that’s us 👋) adds intelligent rate-limiting and [spam filtering](https://www.oopspam.com/blog/spam-protection-for-wpdiscuz) to WordPress. It blocks abuse before comments reach your moderation queue.
+**[Oopspam](https://www.oopspam.com/)** (that’s us 👋) adds intelligent rate-limiting and [spam filtering](https://www.oopspam.com/blog/spam-protection-for-wpdiscuz) to WordPress. It blocks abuse before comments reach your moderation queue.
 
-### **What oopspam can do**
+### **What Oopspam can do**
 
 * [Limit submissions](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) per IP or email per hour/day
 * Block VPN, proxy, and TOR traffic
@@ -75,19 +75,19 @@ In these cases, WPDiscuz alone is not enough. You need a tool that understands b
 
 This stops automated spam, human-click spam, and residential proxy attacks, the kind WPDiscuz alone cannot detect.
 
-### **How to Set Up oopspam for WPDiscuz**
+### **How to Set Up Oopspam for WPDiscuz**
 
-Go to **Plugins → Add New** and search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/).** Install and activate.
+Go to **Plugins → Add New** and search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/).** Install and activate.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
 [Create an account](https://app.oopspam.com/Identity/Account/Login) at **oopspam.com** and copy your **API Key.**
 
-![oopspam dashboard ](/blog/assets/posts/oopspam-dashboard-api.png "oopspam dashboard")
+![Oopspam dashboard ](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam dashboard")
 
-In WordPress, go to **oopspam → General Settings** and **paste the API key**.
+In WordPress, go to **Oopspam → General Settings** and **paste the API key**.
 
-![oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "oopspam General Settings")
+![Oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam General Settings")
 
 Activate **WPDiscuz Spam Protection** and click **Save Changes.**
 
@@ -153,7 +153,7 @@ This keeps spam low and real engagement high.
       <td>Simple lifetime comment limit</td>
     </tr>
     <tr>
-      <td>oopspam rate limiting</td>
+      <td>Oopspam rate limiting</td>
       <td>Hourly/day limits + real anti-spam</td>
     </tr>
     <tr>
@@ -165,6 +165,6 @@ This keeps spam low and real engagement high.
 
 ## **Final thoughts**
 
-Managing comment submissions in WPDiscuz should be simple. Start with the plugin’s built-in Limit Comments per User tool. If you need real-time protection and hourly or daily limits, add oopspam.
+Managing comment submissions in WPDiscuz should be simple. Start with the plugin’s built-in Limit Comments per User tool. If you need real-time protection and hourly or daily limits, add Oopspam.
 
 This layered setup protects your site, helps your moderation team, and keeps real users happy.

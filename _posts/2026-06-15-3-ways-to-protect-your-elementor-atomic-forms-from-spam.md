@@ -8,11 +8,11 @@ hub: wordpress-forms
 image: /blog/assets/posts/atomic_elementor_meta.png
 description: Learn 5 ways to protect Elementor Atomic Forms from spam using
   the new Honeypot and Score-based reCAPTCHA elements, Cloudflare, custom PHP filters
-  and oopspam.
+  and Oopspam.
 tags:
   - Elementor Atomic Forms
 ---
-You can protect Elementor Atomic Forms from spam in five ways. Since Elementor Pro 4.4, Atomic Forms has two built-in options: a Honeypot element and a Score-based reCAPTCHA element. You can also block countries with Cloudflare, add your own rules with the `elementor_pro/atomic_forms/spam_check` PHP filter, or install the oopspam Anti-Spam plugin (that's us 👋) to catch the spam the built-in tools miss.
+You can protect Elementor Atomic Forms from spam in five ways. Since Elementor Pro 4.4, Atomic Forms has two built-in options: a Honeypot element and a Score-based reCAPTCHA element. You can also block countries with Cloudflare, add your own rules with the `elementor_pro/atomic_forms/spam_check` PHP filter, or install the Oopspam Anti-Spam plugin (that's us 👋) to catch the spam the built-in tools miss.
 
 [Elementor Atomic Forms](https://elementor.com/help/atomic-form-element/) is the form builder in Elementor Editor V4. It builds forms from separate field elements instead of one Form widget, which gives you more design control. When it launched, it had none of the spam protection of the classic [Elementor Form](https://www.oopspam.com/blog/spam-protection-for-elementor-forms) widget. Elementor Pro 4.4, released on November 9, 2026, added honeypot and score-based reCAPTCHA protection to Atomic Forms ([Elementor Pro changelog](https://elementor.com/pro/changelog/)).
 
@@ -138,31 +138,31 @@ To do so:
 
 ![Elementor Atomic Forms Settings](/blog/assets/posts/atomic-forms-error-message.png "Elementor Atomic Forms Settings")
 
-## **Method 5: Install oopspam Anti-Spam Plugin**
+## **Method 5: Install Oopspam Anti-Spam Plugin**
 
-[oopspam](https://www.oopspam.com/) is the most complete plug-and-play option for Elementor Atomic Forms. It hooks directly into the form submission process and applies multiple layers of intelligent filtering before anything reaches your inbox.
+[Oopspam](https://www.oopspam.com/) is the most complete plug-and-play option for Elementor Atomic Forms. It hooks directly into the form submission process and applies multiple layers of intelligent filtering before anything reaches your inbox.
 
 ### **How to set it up**
 
-Go to **Plugins > Add New** in your WordPress dashboard. Search for **[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
+Go to **Plugins > Add New** in your WordPress dashboard. Search for **[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
 Create a free account at[ oopspam.com](https://app.oopspam.com/Identity/Account/Login) and copy your API key from the dashboard.
 
 ![Copy your API key](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key")
 
-Navigate to **Settings > oopspam** in WordPress, **paste your API key**, and save.
+Navigate to **Settings > Oopspam** in WordPress, **paste your API key**, and save.
 
 ![Paste your API key](/blog/assets/posts/oopspam-api-key.png "Paste your API key")
 
-In the oopspam settings, find **Elementor Atomic Forms** and toggle on **Activate Spam Protection**.
+In the Oopspam settings, find **Elementor Atomic Forms** and toggle on **Activate Spam Protection**.
 
 ![Elementor Atomic Forms settings](/blog/assets/posts/elementor-atomic-forms-spam-protection.png "Elementor Atomic Forms settings")
 
 Once active, it begins filtering submissions automatically.
 
-### **What oopspam can filter**
+### **What Oopspam can filter**
 
 * Submissions from known spam IP addresses and email domains.
 * Traffic originating from [VPNs](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-elementor-atomic-forms), proxies, and data center IPs.
@@ -170,8 +170,8 @@ Once active, it begins filtering submissions automatically.
 * Submissions from [specific countries](https://www.oopspam.com/blog/how-to-block-countries-in-elementor-atomic-forms) you choose to block.
 * [Repeat submissions](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-elementor-atomic-forms) from the same IP or email within a set time window.
 
-oopspam also includes a [submission log](https://help.oopspam.com/wordpress/form-entries/) so you can review what is being blocked and fine-tune your settings over time. This is particularly useful when legitimate submissions get caught and you need to adjust sensitivity.
+Oopspam also includes a [submission log](https://help.oopspam.com/wordpress/form-entries/) so you can review what is being blocked and fine-tune your settings over time. This is particularly useful when legitimate submissions get caught and you need to adjust sensitivity.
 
 ## **Final thoughts**
 
-Elementor Atomic Forms now has its own spam protection. Start with the free Honeypot element, and add the Score-based reCAPTCHA element if bots still get through. Neither stops spam typed by real people, VPN and data center traffic, or repeat submissions, so add oopspam for those, with Cloudflare and the PHP filter for site-wide or custom rules.
+Elementor Atomic Forms now has its own spam protection. Start with the free Honeypot element, and add the Score-based reCAPTCHA element if bots still get through. Neither stops spam typed by real people, VPN and data center traffic, or repeat submissions, so add Oopspam for those, with Cloudflare and the PHP filter for site-wide or custom rules.

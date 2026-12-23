@@ -7,7 +7,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/metform_block_vpn.jpg
 description: Learn how to block VPN and data center IP submissions in MetForm
-  using oopspam and Cloudflare rules. Stop hidden bots and protect your form
+  using Oopspam and Cloudflare rules. Stop hidden bots and protect your form
   leads.
 tags:
   - MetForm
@@ -15,7 +15,7 @@ tags:
 ---
 ![MetForm](/blog/assets/posts/metform.png "MetForm")
 
-[MetForm](https://wpmet.com/plugin/metform/) cannot block VPN or data-center IPs by itself. To stop anonymous network abuse, you must add a security layer, either at the form level ([oopspam](https://www.oopspam.com/)) or at the network edge (Cloudflare Firewall).
+[MetForm](https://wpmet.com/plugin/metform/) cannot block VPN or data-center IPs by itself. To stop anonymous network abuse, you must add a security layer, either at the form level ([Oopspam](https://www.oopspam.com/)) or at the network edge (Cloudflare Firewall).
 
 Below are the simplest and most reliable methods for MetForm users.
 
@@ -34,30 +34,30 @@ Bot operators also mix in residential proxies and human-assisted form spam. Simp
 
 You have two practical methods:
 
-* Use **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** plugin
+* Use **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)** plugin
 * Use [Cloudflare Firewall Rules](https://developers.cloudflare.com/firewall/cf-firewall-rules/) (for Cloudflare users)
 
 Both approaches filter hidden bot traffic and protect your form leads.
 
-## **Method 1: Block VPN & Data Center IPs with oopspam (Recommended)**
+## **Method 1: Block VPN & Data Center IPs with Oopspam (Recommended)**
 
-oopspam (that’s us 👋) offers the simplest and most automated way to block VPNs and data-center traffic in MetForm. It works directly inside WordPress and silently filters submissions before they reach your inbox.
+Oopspam (that’s us 👋) offers the simplest and most automated way to block VPNs and data-center traffic in MetForm. It works directly inside WordPress and silently filters submissions before they reach your inbox.
 
 > **Use this if:** you want a plug-and-play solution without maintaining manual firewall rules.
 
-### **Enable oopspam Protection for MetForm**
+### **Enable Oopspam Protection for MetForm**
 
-Go to **Plugins → Add New.** Search **oopspam Anti-Spam**,install and activate.
+Go to **Plugins → Add New.** Search **Oopspam Anti-Spam**,install and activate.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-[Create an account](https://app.oopspam.com/Identity/Account/Login) on the oopspam dashboard and **copy your API key**.
+[Create an account](https://app.oopspam.com/Identity/Account/Login) on the Oopspam dashboard and **copy your API key**.
 
-![oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam dashboard")
+![Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam dashboard")
 
-Go to **WordPress Admin → oopspam → General Settings** and **paste your key**.
+Go to **WordPress Admin → Oopspam → General Settings** and **paste your key**.
 
-![oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "oopspam General Settings")
+![Oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam General Settings")
 
 Turn on **MetForm Spam Protection** and click **Save Changes.**
 
@@ -65,15 +65,15 @@ Turn on **MetForm Spam Protection** and click **Save Changes.**
 
 ### **Enable VPN & Cloud-Server Blocking**
 
-Inside oopspam settings and open the **IP Filtering** tab:
+Inside Oopspam settings and open the **IP Filtering** tab:
 
 * Turn on **Block VPNs**
 * Turn on **Block Cloud Providers**
 * Save
 
-![ oopspam settings IP Filtering tab](/blog/assets/posts/ip-filtering-oopspam.png " oopspam settings IP Filtering tab")
+![ Oopspam settings IP Filtering tab](/blog/assets/posts/ip-filtering-oopspam.png " Oopspam settings IP Filtering tab")
 
-oopspam will now:
+Oopspam will now:
 
 * Detect VPN traffic
 * Detect server farm IPs (AWS, Google Cloud, etc.)
@@ -81,7 +81,7 @@ oopspam will now:
 * Apply ML-based spam scoring
 * Provide [logs](https://help.oopspam.com/wordpress/form-entries/) for review
 
-oopspam works automatically, so you don’t have to maintain IP lists or tune firewall rules. When you need control, you can switch to manual moderation and add your own allow/block IP rules. This keeps routine filtering hands-off while giving you moderation options when cases are borderline.
+Oopspam works automatically, so you don’t have to maintain IP lists or tune firewall rules. When you need control, you can switch to manual moderation and add your own allow/block IP rules. This keeps routine filtering hands-off while giving you moderation options when cases are borderline.
 
 ![Manual moderation](/blog/assets/posts/manual-moderation.png "Manual moderation")
 
@@ -110,7 +110,7 @@ oopspam works automatically, so you don’t have to maintain IP lists or tune fi
 
 This rule blocks requests from AWS data-center IPs, a common source of automated spam traffic.
 
-> Cloudflare gives powerful edge-level control. However, it requires tuning. If you want automatic VPN & data-center filtering with no manual rules, oopspam is easier.
+> Cloudflare gives powerful edge-level control. However, it requires tuning. If you want automatic VPN & data-center filtering with no manual rules, Oopspam is easier.
 
 ## **Best Practice: Use Both Layers if Possible**
 
@@ -149,7 +149,7 @@ For the best results:
       <td>Blocks anonymous networks before they reach WordPress</td>
     </tr>
     <tr>
-      <td>oopspam</td>
+      <td>Oopspam</td>
       <td>Advanced form-level filtering + ML scanning + rate limiting</td>
     </tr>
   </tbody>
@@ -159,4 +159,4 @@ This combination [stops automated abuse](https://www.oopspam.com/blog/4-ways-to-
 
 ## **Final thoughts**
 
-As bots adopt anonymous networks and automation tools, advanced filtering is necessary. Use oopspam for reliable plug-and-play protection, and add Cloudflare Firewall Rules if you need deeper control at the network edge. This simple configuration protects your forms, keeps your inbox clean, and preserves legitimate leads.
+As bots adopt anonymous networks and automation tools, advanced filtering is necessary. Use Oopspam for reliable plug-and-play protection, and add Cloudflare Firewall Rules if you need deeper control at the network edge. This simple configuration protects your forms, keeps your inbox clean, and preserves legitimate leads.

@@ -225,7 +225,7 @@ FluentCart has a smaller ecosystem. It integrates well with [Fluent plugins](htt
 
 ## **Checkout Security: Card Testing Is the Real Risk**
 
-[Card testing](https://www.oopspam.com/blog/how-to-protect-your-store-from-fake-orders-card-testing-and-checkout-spam) is the attack most likely to hit either store. Bots push stolen card numbers through cheap orders to find the ones that work. Each failed charge adds gateway fees and raises your decline rate, which can get your Stripe or PayPal account flagged. [oopspam's 2025 Annual Spam Report](https://www.oopspam.com/2025-spam-report) found eCommerce made up 22% of tracked spam, and [WooCommerce card testing](https://www.oopspam.com/blog/card-testing-attacks-a-new-threat-vector-through-woocommerce-block-based-checkout) drove most of that jump.
+[Card testing](https://www.oopspam.com/blog/how-to-protect-your-store-from-fake-orders-card-testing-and-checkout-spam) is the attack most likely to hit either store. Bots push stolen card numbers through cheap orders to find the ones that work. Each failed charge adds gateway fees and raises your decline rate, which can get your Stripe or PayPal account flagged. [Oopspam's 2025 Annual Spam Report](https://www.oopspam.com/2025-spam-report) found eCommerce made up 22% of tracked spam, and [WooCommerce card testing](https://www.oopspam.com/blog/card-testing-attacks-a-new-threat-vector-through-woocommerce-block-based-checkout) drove most of that jump.
 
 ### **How WooCommerce handles it**
 
@@ -249,23 +249,23 @@ FluentCart has a smaller ecosystem. It integrates well with [Fluent plugins](htt
 
 Neither plugin knows who is behind an order. A [CAPTCHA](https://www.oopspam.com/blog/captcha-and-accessibility-why-your-forms-might-be-breaking-the-law-in-2026) proves a browser solved a challenge. A [rate limit](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-woocommerce-for-orders-and-registrations) counts requests. Neither one tells you that the IP belongs to a data center, or that the email already sits on a spam blocklist. Without that reputation check, attackers who rotate IPs and pay CAPTCHA-solving services still get through.
 
-## **Adding oopspam to FluentCart or WooCommerce**
+## **Adding Oopspam to FluentCart or WooCommerce**
 
-**[oopspam](https://www.oopspam.com/)** adds that reputation layer. It scores each order's IP, email, and content before payment runs. One plugin covers both FluentCart and [WooCommerce](https://www.oopspam.com/blog/spam-protection-for-woocommerce). Setup takes a few minutes. 
+**[Oopspam](https://www.oopspam.com/)** adds that reputation layer. It scores each order's IP, email, and content before payment runs. One plugin covers both FluentCart and [WooCommerce](https://www.oopspam.com/blog/spam-protection-for-woocommerce). Setup takes a few minutes. 
 
-Install the [oopspam Anti-Spam plugin](https://wordpress.org/plugins/oopspam-anti-spam/).
+Install the [Oopspam Anti-Spam plugin](https://wordpress.org/plugins/oopspam-anti-spam/).
 
-![Install the oopspam Anti-Spam plugin.](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin.")
+![Install the Oopspam Anti-Spam plugin.](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin.")
 
 [Create a free account](https://app.oopspam.com/Identity/Account/Register) and copy your API key.
 
 ![Create a free account and copy your API key.](/blog/assets/posts/oopspam-dashboard-api.png "Create a free account and copy your API key.")
 
-Go to **oopspam** **Settings** and add your API key from the oopspam dashboard. Set the Sensitivity Level. "Moderate" works for most stores.
+Go to **Oopspam** **Settings** and add your API key from the Oopspam dashboard. Set the Sensitivity Level. "Moderate" works for most stores.
 
-![oopspam Settings](/blog/assets/posts/oopspam-api-key.png "oopspam Settings")
+![Oopspam Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam Settings")
 
-**Activate spam protection** in the FluentCart or WooCommerce section of **Settings > oopspam Anti-Spam**.
+**Activate spam protection** in the FluentCart or WooCommerce section of **Settings > Oopspam Anti-Spam**.
 
 ![Activate spam protection in the WooCommerce](/blog/assets/posts/woocommerce-spam-protection.png "Activate spam protection in the WooCommerce")
 
@@ -297,7 +297,7 @@ Then match each setting to the threat you face:
   <thead>
     <tr>
       <th>Threat</th>
-      <th>oopspam setting</th>
+      <th>Oopspam setting</th>
       <th>Works on</th>
     </tr>
   </thead>
@@ -355,7 +355,7 @@ Then match each setting to the threat you face:
   </tbody>
 </table>
 
-oopspam checks every order against a database of 500M+ malicious IPs and emails. Agencies can protect FluentCart and WooCommerce client stores from one account, because one API key works on unlimited sites. [Logs](https://help.oopspam.com/wordpress/form-entries/) stay in your WordPress database, and you can turn off IP and email analysis for stricter privacy needs.
+Oopspam checks every order against a database of 500M+ malicious IPs and emails. Agencies can protect FluentCart and WooCommerce client stores from one account, because one API key works on unlimited sites. [Logs](https://help.oopspam.com/wordpress/form-entries/) stay in your WordPress database, and you can turn off IP and email analysis for stricter privacy needs.
 
 ![Logs](/blog/assets/posts/oopspam-logs-bulk-actions.png "Logs")
 
@@ -428,4 +428,4 @@ oopspam checks every order against a database of 500M+ malicious IPs and emails.
 
 Match the plugin to what you sell. FluentCart is the leaner, cheaper path for digital and recurring products. WooCommerce is still the broader platform for physical retail and edge cases.
 
-Security is the one area where your choice does not change the answer. WooCommerce ships its checkout rate limiter switched off, and FluentCart relies on Turnstile alone. Add oopspam to check every order's IP and email reputation and stop card testing before it reaches your payment gateway. Real buyers never see a puzzle.
+Security is the one area where your choice does not change the answer. WooCommerce ships its checkout rate limiter switched off, and FluentCart relies on Turnstile alone. Add Oopspam to check every order's IP and email reputation and stop card testing before it reaches your payment gateway. Real buyers never see a puzzle.

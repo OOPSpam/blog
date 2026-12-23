@@ -10,7 +10,7 @@ description: "CAPTCHAs and bot rules block AI shopping agents at checkout. How
 tags:
   - WooCommerce
 ---
-AI shopping agents can now find products, fill in checkout forms and pay on behalf of a real customer. Many WooCommerce stores stop them at the last step, because the fraud protection on checkout can't tell a shopping agent from a card-testing bot. A CAPTCHA, a "Verify you are human" check or a firewall rule that blocks data center traffic ends the sale. To get ready, decide which agents you want to sell to, let verified ones through at the network level, and replace challenge-based checks on checkout with server-side checks that judge the order itself. oopspam (that's us 👋) does that in WooCommerce without showing any challenge.
+AI shopping agents can now find products, fill in checkout forms and pay on behalf of a real customer. Many WooCommerce stores stop them at the last step, because the fraud protection on checkout can't tell a shopping agent from a card-testing bot. A CAPTCHA, a "Verify you are human" check or a firewall rule that blocks data center traffic ends the sale. To get ready, decide which agents you want to sell to, let verified ones through at the network level, and replace challenge-based checks on checkout with server-side checks that judge the order itself. Oopspam (that's us 👋) does that in WooCommerce without showing any challenge.
 
 This guide explains how AI shoppers reach your store, where checkout protection blocks them, how to tell trusted agents from bad bots, and how to set up WooCommerce so it sells to the first and stops the second.
 
@@ -79,21 +79,21 @@ Verification only tells you who the agent is. It doesn't tell you whether the or
 
 Some stores sell limited drops, tickets or high-risk products where any automated buyer is a problem. In that case, block the **Agent** category in Cloudflare, keep data center blocking on, and add rate limits on checkout. Be aware that capable agents can pass a checkbox CAPTCHA, so don't rely on one alone.
 
-## **How oopspam Protects Checkout Without Blocking AI Shoppers**
+## **How Oopspam Protects Checkout Without Blocking AI Shoppers**
 
-The oopspam [WordPress plugin](https://www.oopspam.com/woocommerce) checks WooCommerce orders, registrations and reviews on your server. There's no challenge, so a person, a browser agent and an API order all go through the same checkout. What it judges is the order, not whether a human is typing it:
+The Oopspam [WordPress plugin](https://www.oopspam.com/woocommerce) checks WooCommerce orders, registrations and reviews on your server. There's no challenge, so a person, a browser agent and an API order all go through the same checkout. What it judges is the order, not whether a human is typing it:
 
-* **Spam score.** oopspam scores the email, IP address and content of each order and registration, and blocks the ones that look like spam or fraud.
+* **Spam score.** Oopspam scores the email, IP address and content of each order and registration, and blocks the ones that look like spam or fraud.
 * **Rate limiting.** [Cap orders](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-woocommerce-for-orders-and-registrations) per IP address or email per hour. During card testing attacks, some stores get thousands of fraudulent checkout attempts per hour. An agent buying for one customer sends one.
 * **Card testing rules.** [Block orders from unknown origin](https://www.oopspam.com/blog/how-to-stop-failed-orders-with-unknown-origin-in-woocommerce) uses WooCommerce Order Attribution to catch orders that skip your storefront, and you can [block specific order amounts](https://www.oopspam.com/blog/how-to-block-specific-order-amounts-in-woocommerce) that card testers use.
 * **Honeypot.** A hidden field on checkout, registration and login catches bots that fill in every field.
 * **Country and address rules.** [Block countries](https://www.oopspam.com/blog/how-to-block-countries-in-woocommerce-order-registration) you don't ship to and [billing addresses](https://www.oopspam.com/blog/how-to-block-orders-by-billing-address-in-woocommerce) linked to fraud.
 
-![WooCommerce spam protection settings in the oopspam plugin](/blog/assets/posts/woo-oopspam-settings.png "WooCommerce spam protection settings in the oopspam plugin")
+![WooCommerce spam protection settings in the Oopspam plugin](/blog/assets/posts/woo-oopspam-settings.png "WooCommerce spam protection settings in the Oopspam plugin")
 
 ### **Settings to check if you sell to AI agents**
 
-A few oopspam settings block automated traffic on purpose. If you want AI shoppers, review them:
+A few Oopspam settings block automated traffic on purpose. If you want AI shoppers, review them:
 
 * **Block Cloud Providers.** Browser agents come from data center IPs, so this blocks them. Leave it off for checkout, and rely on the spam score and rate limits instead.
 * **Block orders from unknown origin.** Orders placed through an API, including some agent integrations, may have no storefront origin. Use **Payment methods to check origin** to apply the check only to the payment methods card testers target, such as cards and PayPal, and test an order from your agent integration before you go live.
@@ -102,8 +102,8 @@ A few oopspam settings block automated traffic on purpose. If you want AI shoppe
 
 ### **How to set it up**
 
-1. Install **oopspam Anti-Spam** from **Plugins > Add New** and activate it.
-2. [Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register), copy your API key and paste it in **oopspam Anti-Spam > Settings**.
+1. Install **Oopspam Anti-Spam** from **Plugins > Add New** and activate it.
+2. [Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register), copy your API key and paste it in **Oopspam Anti-Spam > Settings**.
 3. In the **WooCommerce** section, turn on **Activate Spam Protection** and add a short message for blocked orders.
 4. Turn on rate limiting and the card testing settings, and review the settings above if you sell to AI agents.
 5. Remove CAPTCHA from checkout, and check **Form Spam Entries** after a few days to see what's being blocked.

@@ -6,29 +6,29 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/blockcountriesinsuperforms.jpg
 description: Super Forms has no built-in country blocking. Learn how to block
-  countries with oopspam form-level filtering and Cloudflare site-level rules.
+  countries with Oopspam form-level filtering and Cloudflare site-level rules.
 tags:
   - Super Forms
 ---
-[Super Forms](https://super-forms.com/) does not list a built-in country blocking setting in its documentation. To block form submissions by country, use the oopspam Anti-Spam plugin, which filters Super Forms entries by country from your WordPress dashboard. To block visitors from your entire site, add a Cloudflare security rule. Combine both for layered protection. Neither method is fully accurate, because VPNs and proxies can hide a visitor's real location.
+[Super Forms](https://super-forms.com/) does not list a built-in country blocking setting in its documentation. To block form submissions by country, use the Oopspam Anti-Spam plugin, which filters Super Forms entries by country from your WordPress dashboard. To block visitors from your entire site, add a Cloudflare security rule. Combine both for layered protection. Neither method is fully accurate, because VPNs and proxies can hide a visitor's real location.
 
-## **Method 1: Use oopspam for Form-Level Country Filtering**
+## **Method 1: Use Oopspam for Form-Level Country Filtering**
 
-**[oopspam](https://www.oopspam.com/)** checks each Super Forms submission and rejects it if it comes from a [country you block](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide). Your site stays visible to visitors worldwide. Only form submissions are filtered.
+**[Oopspam](https://www.oopspam.com/)** checks each Super Forms submission and rejects it if it comes from a [country you block](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide). Your site stays visible to visitors worldwide. Only form submissions are filtered.
 
 ### **How to set it up**
 
-In WordPress, go to **Plugins > Add New**, search for **oopspam Anti-Spam**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **Oopspam Anti-Spam**, then install and activate it.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
 Create a free account at[ oopspam.com](https://app.oopspam.com/Identity/Account/Login) and copy your API key from the dashboard.
 
 ![Create a free account at oopspam.com and copy your API key from the dashboard.](/blog/assets/posts/oopspam-dashboard-api.png "Create a free account at oopspam.com and copy your API key from the dashboard.")
 
-Open the **oopspam settings** in WordPress, paste your API key in the **General** tab, and save.
+Open the **Oopspam settings** in WordPress, paste your API key in the **General** tab, and save.
 
-![Open the oopspam settings in WordPress, paste your API key in the General tab, and save.](/blog/assets/posts/oopspam-api-key.png "Open the oopspam settings in WordPress, paste your API key in the General tab, and save.")
+![Open the Oopspam settings in WordPress, paste your API key in the General tab, and save.](/blog/assets/posts/oopspam-api-key.png "Open the Oopspam settings in WordPress, paste your API key in the General tab, and save.")
 
 Find the **Super Forms** section and check **Activate Spam Protection**.
 
@@ -48,9 +48,9 @@ Set up **Country Filtering** and choose one approach:
 
 Save your settings.
 
-Test the form in an Incognito window. Then check the oopspam [spam and ham logs](https://help.oopspam.com/wordpress/form-entries/) to confirm what was blocked.
+Test the form in an Incognito window. Then check the Oopspam [spam and ham logs](https://help.oopspam.com/wordpress/form-entries/) to confirm what was blocked.
 
-![oopspam spam and ham logs](/blog/assets/posts/logs-screenshot-2.png "oopspam spam and ham logs")
+![Oopspam spam and ham logs](/blog/assets/posts/logs-screenshot-2.png "Oopspam spam and ham logs")
 
 ### **Which country setting should you use?**
 
@@ -123,11 +123,11 @@ Test the form in an Incognito window. Then check the oopspam [spam and ham logs]
 
 * VPNs and proxies can hide a visitor's real country, so country rules will not stop every submission.
 * Country blocking alone rarely solves spam long term. Pair it with content and IP filtering.
-* Blocking a country can also block real customers. Review the oopspam logs after setup and adjust.
+* Blocking a country can also block real customers. Review the Oopspam logs after setup and adjust.
 
 ## **Final thoughts**
 
-Super Forms has no native country filter, so use an external tool. oopspam is the most direct option because it filters at the form level and leaves your site open. Add Cloudflare if you need a hard block across the whole site.
+Super Forms has no native country filter, so use an external tool. Oopspam is the most direct option because it filters at the form level and leaves your site open. Add Cloudflare if you need a hard block across the whole site.
 
 ## Related guides
 

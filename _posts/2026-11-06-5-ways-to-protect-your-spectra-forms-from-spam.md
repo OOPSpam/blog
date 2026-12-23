@@ -7,11 +7,11 @@ hub: wordpress-forms
 image: /blog/assets/posts/meta_spectra_protect_spam.png
 description: "Stop spam on Spectra Forms and Spectra Pro Register with 5
   methods: reCAPTCHA, safe registration settings, validated fields and
-  oopspam."
+  Oopspam."
 tags:
   - Spectra
 ---
-The best way to stop spam on Spectra is to layer protections. Start with the free built-in tools: turn on Google reCAPTCHA in the Form block and the Register block, keep new accounts on a low-privilege role, and use validated, required fields. Then add a server-side spam filter such as oopspam Anti-Spam (that's us 👋), which supports Spectra Forms and Spectra Pro Register natively and catches what the built-in tools miss.
+The best way to stop spam on Spectra is to layer protections. Start with the free built-in tools: turn on Google reCAPTCHA in the Form block and the Register block, keep new accounts on a low-privilege role, and use validated, required fields. Then add a server-side spam filter such as Oopspam Anti-Spam (that's us 👋), which supports Spectra Forms and Spectra Pro Register natively and catches what the built-in tools miss.
 
 [Spectra](https://wpspectra.com/) is a block plugin for the WordPress editor by Brainstorm Force, the team behind the Astra theme. Its free **Form** block handles contact and lead forms. Spectra Pro adds a **Register** block for user sign-ups. Both are easy targets: contact forms fill your inbox with junk, and an open registration form fills your site with fake accounts. This guide covers 5 ways to protect both, ordered by setup effort: free built-in options first, then a server-side filter that catches what they miss.
 
@@ -66,44 +66,44 @@ Validated fields stop half-empty and malformed submissions. They don't stop a bo
 
 A server-side filter checks each submission after it reaches your server. Bots can't skip it, and visitors see no challenge. It's the only layer here that catches human spammers, AI-written messages and fake sign-ups with real-looking details.
 
-**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports Spectra Forms and Spectra Pro Register natively, in one integration. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked submission is logged with a reason.
+**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)** supports Spectra Forms and Spectra Pro Register natively, in one integration. It scores message content and checks IP and email reputation. Optional rules add rate limits, country and language filters, VPN blocking and disposable email detection. Every blocked submission is logged with a reason.
 
-### **How to Set Up oopspam with Spectra**
+### **How to Set Up Oopspam with Spectra**
 
 Setup takes about five minutes. You don't need to edit your forms.
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
-Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
 Find the **Spectra Forms and Spectra Pro Register** section and turn on **Activate Spam Protection**. This covers both blocks. Two optional settings help with special cases:
 
-* **Content field mapping:** applies to the Form block. By default, oopspam checks every field of the form. To check only the message, add the **Form ID** and **Field ID**, then click **Add Pair**. The Form ID is the ID of the page that holds the form. The Field ID is the field's label as shown in the form builder, for example **Message**. If you add several Field IDs for one form, their values are checked together.
+* **Content field mapping:** applies to the Form block. By default, Oopspam checks every field of the form. To check only the message, add the **Form ID** and **Field ID**, then click **Add Pair**. The Form ID is the ID of the page that holds the form. The Field ID is the field's label as shown in the form builder, for example **Message**. If you add several Field IDs for one form, their values are checked together.
 * **Don't protect these forms:** enter the IDs of the pages that hold forms you want to skip, separated by commas.
 
 ![Turn on Activate Spam Protection in the Spectra Forms and Spectra Pro Register section](/blog/assets/posts/spectra-forms-section.png "Turn on Activate Spam Protection in the Spectra Forms and Spectra Pro Register section")
 
-***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so oopspam sees real visitor IPs.
+***Optional:*** set the sensitivity level and turn on rate limiting, country, language, VPN or disposable email filters. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers** so Oopspam sees real visitor IPs.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
 ### **Set the Message Visitors See**
 
-When oopspam blocks a Form block submission, Spectra shows the form's own **failure message**, not the **Spectra Spam Message** from oopspam's settings. The default reads "There has been some error while submitting the form. Please verify all form fields again."
+When Oopspam blocks a Form block submission, Spectra shows the form's own **failure message**, not the **Spectra Spam Message** from Oopspam's settings. The default reads "There has been some error while submitting the form. Please verify all form fields again."
 
 That message also appears for real errors, so write one that works for both. Select the Form block, open its **General** settings and edit the **Error Message Text**, for example: "We couldn't send your message. If this keeps happening, email us at name@example.com."
 
 ![Edit the Error Message Text in the Form block's General settings](/blog/assets/posts/spectra-form-failure-setting.png "Edit the Error Message Text in the Form block's General settings")
 
-The Register block works differently. It shows oopspam's **Spectra Spam Message**, under the field that triggered the block and again in the error box below the **Register** button. Write that message in the **Spectra Spam Message** field of oopspam's settings, for example: "Our spam detection classified your sign-up as spam. Please contact us at name@example.com."
+The Register block works differently. It shows Oopspam's **Spectra Spam Message**, under the field that triggered the block and again in the error box below the **Register** button. Write that message in the **Spectra Spam Message** field of Oopspam's settings, for example: "Our spam detection classified your sign-up as spam. Please contact us at name@example.com."
 
 ![The Spectra Spam Message shown on a blocked Register block sign-up](/blog/assets/posts/spectra-register-spam-message.png "The Spectra Spam Message shown on a blocked Register block sign-up")
 
@@ -158,7 +158,7 @@ If a real submission gets blocked, open **[Form Spam Entries](https://help.oopsp
     <tr><td>reCAPTCHA on the Register block</td><td>Most bots</td><td>No</td><td>Low to medium</td><td>Free with Spectra Pro</td></tr>
     <tr><td>Safe registration settings</td><td>Limits what fake accounts can do</td><td>Limits what fake accounts can do</td><td>None</td><td>Free, built in</td></tr>
     <tr><td>Required and validated fields</td><td>Junk input</td><td>No</td><td>None</td><td>Free, built in</td></tr>
-    <tr><td>oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
+    <tr><td>Oopspam (server-side filter)</td><td>Yes</td><td>Yes</td><td>None</td><td>Free plan, then paid</td></tr>
   </tbody>
 </table>
 
@@ -168,9 +168,9 @@ If a real submission gets blocked, open **[Form Spam Entries](https://help.oopsp
 
 Yes, Google reCAPTCHA v2 or v3 on the Form block and the Register block, plus required and validated fields. These stop many bots, but not human spammers, AI-written messages or bots that post straight to `admin-ajax.php`.
 
-### **Does oopspam work with Spectra?**
+### **Does Oopspam work with Spectra?**
 
-Yes. oopspam Anti-Spam supports the Spectra Forms block and the Spectra Pro Register block in one integration. Turn on **Activate Spam Protection** in the **Spectra Forms and Spectra Pro Register** section of the plugin settings.
+Yes. Oopspam Anti-Spam supports the Spectra Forms block and the Spectra Pro Register block in one integration. Turn on **Activate Spam Protection** in the **Spectra Forms and Spectra Pro Register** section of the plugin settings.
 
 ### **Why don't visitors see my Spectra Spam Message?**
 
@@ -178,15 +178,15 @@ On the Form block, Spectra always shows the block's own **Error Message Text** w
 
 ### **Can I block countries or VPNs in Spectra?**
 
-Not with Spectra alone. Use oopspam's country filtering and IP filtering. See [How to block countries in Spectra Forms](https://www.oopspam.com/blog/how-to-block-countries-in-spectra-forms) and [How to block VPN and data center IP submissions in Spectra Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-spectra-forms).
+Not with Spectra alone. Use Oopspam's country filtering and IP filtering. See [How to block countries in Spectra Forms](https://www.oopspam.com/blog/how-to-block-countries-in-spectra-forms) and [How to block VPN and data center IP submissions in Spectra Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-spectra-forms).
 
-### **Should I use reCAPTCHA and oopspam together?**
+### **Should I use reCAPTCHA and Oopspam together?**
 
-You can, but most sites don't need both. oopspam works without adding a challenge to your forms. Add reCAPTCHA only if a specific form still gets bot spam.
+You can, but most sites don't need both. Oopspam works without adding a challenge to your forms. Add reCAPTCHA only if a specific form still gets bot spam.
 
 ## **Final Thoughts**
 
-No single tool stops all spam. Spectra's reCAPTCHA, registration settings and field validation handle simple bots and junk input. A server-side filter like oopspam catches the rest, including human spam and fake sign-ups, without adding friction to your forms.
+No single tool stops all spam. Spectra's reCAPTCHA, registration settings and field validation handle simple bots and junk input. A server-side filter like Oopspam catches the rest, including human spam and fake sign-ups, without adding friction to your forms.
 
 ## Related guides
 

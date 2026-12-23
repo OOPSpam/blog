@@ -6,12 +6,12 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_fluentcart-rt.jpg
 description: Learn how to rate limit orders in FluentCart using built-in limits,
-  oopspam, and Cloudflare to prevent fake orders, card testing, and checkout
+  Oopspam, and Cloudflare to prevent fake orders, card testing, and checkout
   spam.
 tags:
   - FluentCart
 ---
-FluentCart limits its Place Order endpoint to 5 requests per 60 seconds per IP or user. Its docs list no setting to change that number. To cap orders per IP or email per hour, add rate limiting with the oopspam Anti-Spam plugin. Turn on FluentCart's built-in Cloudflare Turnstile to block bots at checkout. For high traffic, add a Cloudflare WAF rule at the edge.
+FluentCart limits its Place Order endpoint to 5 requests per 60 seconds per IP or user. Its docs list no setting to change that number. To cap orders per IP or email per hour, add rate limiting with the Oopspam Anti-Spam plugin. Turn on FluentCart's built-in Cloudflare Turnstile to block bots at checkout. For high traffic, add a Cloudflare WAF rule at the edge.
 
 ## **Method 1: Use FluentCart's Built-in Checkout Rate Limit**
 
@@ -98,23 +98,23 @@ Use this to stop automated scripts before they place an order. FluentCart has [b
 
 Turnstile is a bot check, not a rate limit. It does not cap how many orders a real browser can place. Pair it with Method 3.
 
-## **Method 3: Add Rate Limiting With oopspam**
+## **Method 3: Add Rate Limiting With Oopspam**
 
-**[oopspam](https://www.oopspam.com/)** checks each FluentCart order before it is processed. If a visitor goes over your limit, the order is blocked. Real customers are not affected as long as they stay under the cap. FluentCart support was added in [oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) version 1.2.85.
+**[Oopspam](https://www.oopspam.com/)** checks each FluentCart order before it is processed. If a visitor goes over your limit, the order is blocked. Real customers are not affected as long as they stay under the cap. FluentCart support was added in [Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) version 1.2.85.
 
 ### **How to set it up**
 
-In WordPress, go to **Plugins > Add New**, search for **oopspam Anti-Spam**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **Oopspam Anti-Spam**, then install and activate it.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
 Create a free account at [oopspam.com](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
 ![Create a free account at oopspam.com and copy your API key from the dashboard.](/blog/assets/posts/oopspam-dashboard-api.png "Create a free account at oopspam.com and copy your API key from the dashboard.")
 
-Open the oopspam settings in WordPress, paste your API key, and save.
+Open the Oopspam settings in WordPress, paste your API key, and save.
 
-![Open the oopspam settings in WordPress, paste your API key, and save.](/blog/assets/posts/oopspam-api-key.png "Open the oopspam settings in WordPress, paste your API key, and save.")
+![Open the Oopspam settings in WordPress, paste your API key, and save.](/blog/assets/posts/oopspam-api-key.png "Open the Oopspam settings in WordPress, paste your API key, and save.")
 
 Find the **FluentCart** section and check **Activate Spam Protection**.
 
@@ -131,15 +131,15 @@ Set these limits:
 * **Max submissions per IP per hour:** how many orders one IP address can place in an hour.
 * **Max submissions per email per hour:** how many orders one email address can place in an hour.
 * **Block duration (in hours):** how long an IP or email stays blocked after hitting the limit.
-* **Data clean-up frequency (in hours):** how often oopspam clears its tracking table.
+* **Data clean-up frequency (in hours):** how often Oopspam clears its tracking table.
 
 A good starting point is 3 orders per hour per IP and per email, a 24 hour block, and a 48 hour clean-up. Raise the numbers if you sell to offices, schools, or other buyers who share one IP.
 
-If your site runs behind Cloudflare or another proxy, turn on **Trust proxy headers**. Without it, oopspam may count the proxy's IP instead of the buyer's.
+If your site runs behind Cloudflare or another proxy, turn on **Trust proxy headers**. Without it, Oopspam may count the proxy's IP instead of the buyer's.
 
 ### **Add more filters**
 
-[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with oopspam's other checks. You can block VPN and data center IPs, [disposable emails](https://www.oopspam.com/blog/how-to-block-disposable-email-addresses-in-wordpress-forms), and [specific countries](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide). You can also block keywords and review every blocked order in the spam entries log.
+[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with Oopspam's other checks. You can block VPN and data center IPs, [disposable emails](https://www.oopspam.com/blog/how-to-block-disposable-email-addresses-in-wordpress-forms), and [specific countries](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide). You can also block keywords and review every blocked order in the spam entries log.
 
 The free plan includes 40 spam checks per month. Each checked order uses one.
 
@@ -242,11 +242,11 @@ The Free plan only handles short bursts. Cloudflare also notes that a few extra 
   <tbody>
     <tr>
       <td>Limit orders per IP or email per hour</td>
-      <td>oopspam rate limiting</td>
+      <td>Oopspam rate limiting</td>
     </tr>
     <tr>
       <td>Stop card testing and fake orders</td>
-      <td>oopspam rate limiting + Turnstile</td>
+      <td>Oopspam rate limiting + Turnstile</td>
     </tr>
     <tr>
       <td>Block automated checkout scripts</td>
@@ -265,4 +265,4 @@ The Free plan only handles short bursts. Cloudflare also notes that a few extra 
 
 ## **Final Thoughts**
 
-FluentCart's built-in limit controls bursts. Turnstile controls who can check out. oopspam rate limiting controls how many orders each IP or email can place. Attackers who spread orders across many IPs can stay under per-IP limits, so keep per-email limits and spam filtering on as well. Review your spam log weekly and adjust the limits to fit your real buyers.
+FluentCart's built-in limit controls bursts. Turnstile controls who can check out. Oopspam rate limiting controls how many orders each IP or email can place. Attackers who spread orders across many IPs can stay under per-IP limits, so keep per-email limits and spam filtering on as well. Review your spam log weekly and adjust the limits to fit your real buyers.

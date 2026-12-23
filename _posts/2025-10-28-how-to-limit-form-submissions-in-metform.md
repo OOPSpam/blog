@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/metform_rt.jpg
 description: Learn how to limit form submissions in MetForm using built-in
-  settings and oopspam for advanced rate limiting, spam control, and abuse
+  settings and Oopspam for advanced rate limiting, spam control, and abuse
   prevention.
 tags:
   - MetForm
@@ -14,7 +14,7 @@ tags:
 ---
 ![MetForm](/blog/assets/posts/metform.png "MetForm")
 
-[MetForm](https://wpmet.com/plugin/metform/) lets you set a submission cap through its “Limit Total Entries” feature. For advanced protection, pair it with oopspam to control how often users can submit, block spam, and manage abusive behavior automatically.
+[MetForm](https://wpmet.com/plugin/metform/) lets you set a submission cap through its “Limit Total Entries” feature. For advanced protection, pair it with Oopspam to control how often users can submit, block spam, and manage abusive behavior automatically.
 
 ### **Why Limiting Form Submissions Matters**
 
@@ -47,11 +47,11 @@ This option is perfect for:
 * Preventing duplicates and over-submissions
 * Managing database load during peak activity
 
-However, MetForm’s built-in setting only limits total entries, not per user or per IP. For finer control, move on to oopspam.
+However, MetForm’s built-in setting only limits total entries, not per user or per IP. For finer control, move on to Oopspam.
 
-## **Advanced Rate Limiting with oopspam**
+## **Advanced Rate Limiting with Oopspam**
 
-To stop repetitive spam or abuse, you’ll need more advanced control. **[oopspam](https://www.oopspam.com/)** (that’s us 👋) adds rate limiting to MetForm, allowing you to restrict how many times a user, IP, or email can submit within a set period. With oopspam, you can:
+To stop repetitive spam or abuse, you’ll need more advanced control. **[Oopspam](https://www.oopspam.com/)** (that’s us 👋) adds rate limiting to MetForm, allowing you to restrict how many times a user, IP, or email can submit within a set period. With Oopspam, you can:
 
 * [Limit submissions](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) per IP or email per hour.
 * Block VPN, proxy, or TOR traffic.
@@ -60,19 +60,19 @@ To stop repetitive spam or abuse, you’ll need more advanced control. **[oopspa
 
 This plugin integrates directly into WordPress and filters each submission before it reaches your inbox or CRM.
 
-## **How to Set Up oopspam for MetForm**
+## **How to Set Up Oopspam for MetForm**
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
 ### **Step 1: Install and Connect**
 
-From your dashboard, go to **Plugins → Add New.** Search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, install, and activate it.
+From your dashboard, go to **Plugins → Add New.** Search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, install, and activate it.
 
-[Create an account](https://app.oopspam.com/Identity/Account/Login) at oopspam and copy your **API Key**.
+[Create an account](https://app.oopspam.com/Identity/Account/Login) at Oopspam and copy your **API Key**.
 
-![oopspam and copy your API Key](/blog/assets/posts/oopspam-dashboard-api.png "oopspam and copy your API Key")
+![Oopspam and copy your API Key](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam and copy your API Key")
 
-In WordPress, go to **oopspam → General Settings** and paste your API key.
+In WordPress, go to **Oopspam → General Settings** and paste your API key.
 
 ![General Settings and paste your API key](/blog/assets/posts/oopspam-api-key.png "General Settings and paste your API key")
 
@@ -82,7 +82,7 @@ Enable **MetForm spam protection** and then click Save Changes to apply your set
 
 ### **Step 2: Enable Rate Limiting**
 
-Go to **oopspam → Rate Limiting Settings.** Toggle **Enable Rate Limiting** to **ON.**
+Go to **Oopspam → Rate Limiting Settings.** Toggle **Enable Rate Limiting** to **ON.**
 
 ![Rate Limiting Settings](/blog/assets/posts/rate-limiting-settings.png "Rate Limiting Settings")
 
@@ -99,7 +99,7 @@ Click **Save Changes.**
 
 ### **Strengthen Protection**
 
-Enhance form security by enabling additional oopspam filters:
+Enhance form security by enabling additional Oopspam filters:
 
 * **VPN/Proxy/TOR Blocking** – Prevents anonymous or automated spam.
 * **Country Rules** – Only accept submissions from the regions you serve.
@@ -109,7 +109,7 @@ After setup, test by submitting multiple entries quickly to ensure the limits tr
 
 ## **Final thoughts**
 
-MetForm’s Limit Total Entries feature is ideal for basic submission control. For everything beyond that, like per-IP limits, spam detection, and abuse prevention, oopspam is the advanced, more flexible solution.
+MetForm’s Limit Total Entries feature is ideal for basic submission control. For everything beyond that, like per-IP limits, spam detection, and abuse prevention, Oopspam is the advanced, more flexible solution.
 
 **Key advantages:**
 
@@ -118,7 +118,7 @@ MetForm’s Limit Total Entries feature is ideal for basic submission control. F
 * Reduces database clutter with automatic cleanup.
 * Doesn’t slow down your website.
 
-Together, MetForm and oopspam create a reliable, layered defense, one that controls both the volume and quality of form submissions.
+Together, MetForm and Oopspam create a reliable, layered defense, one that controls both the volume and quality of form submissions.
 
 ## Related guides
 

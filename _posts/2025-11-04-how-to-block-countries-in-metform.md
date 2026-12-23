@@ -6,7 +6,7 @@ last_modified_at: 2026-01-06T11:36:00.000+08:00
 author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/metform_block_countries.jpg
-description: Block countries in MetForm with simple steps. Use oopspam for
+description: Block countries in MetForm with simple steps. Use Oopspam for
   form-level filtering or Cloudflare for site-wide blocking. Stop spam without
   hurting SEO.
 tags:
@@ -15,13 +15,13 @@ tags:
 ---
 ![MetForm](/blog/assets/posts/metform.png "MetForm")
 
-[MetForm](https://wpmet.com/plugin/metform/) does not have built-in country blocking. To block countries, you must use a third-party tool like [oopspam](https://www.oopspam.com/) or your firewall (Cloudflare). [Blocking by country](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide) protects your forms from spam and unwanted regions. It also keeps your site fast, secure, and focused on real leads.
+[MetForm](https://wpmet.com/plugin/metform/) does not have built-in country blocking. To block countries, you must use a third-party tool like [Oopspam](https://www.oopspam.com/) or your firewall (Cloudflare). [Blocking by country](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide) protects your forms from spam and unwanted regions. It also keeps your site fast, secure, and focused on real leads.
 
 This guide shows the fastest way to do it, without breaking your website or hurting SEO.
 
 ## **Best Method: Block Countries Only on MetForm Forms**
 
-If your goal is to [protect form submissions](https://www.oopspam.com/blog/4-ways-to-protect-your-metform-from-spam) but keep your website public worldwide, use **oopspam Anti-Spam**  (that’s us 👋). It integrates directly with MetForm.
+If your goal is to [protect form submissions](https://www.oopspam.com/blog/4-ways-to-protect-your-metform-from-spam) but keep your website public worldwide, use **Oopspam Anti-Spam**  (that’s us 👋). It integrates directly with MetForm.
 
 ### **Why this method works best**
 
@@ -32,21 +32,21 @@ If your goal is to [protect form submissions](https://www.oopspam.com/blog/4-way
 
 This gives you precision control and avoids hurting real users.
 
-### **How to Block Countries in MetForm Using oopspam**
+### **How to Block Countries in MetForm Using Oopspam**
 
 Follow these steps:
 
-In WordPress dashboard, go to **Plugins → Add New.** Search **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**,install and activate.
+In WordPress dashboard, go to **Plugins → Add New.** Search **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**,install and activate.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
 [Sign up at **oopspam.com**](https://app.oopspam.com/Identity/Account/Login) and get your API key.
 
-![oopspam Dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam Dashboard")
+![Oopspam Dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam Dashboard")
 
-Go to **oopspam Anti-Spam → Settings** and paste your API key.
+Go to **Oopspam Anti-Spam → Settings** and paste your API key.
 
-![oopspam Anti-Spam → Settings](/blog/assets/posts/oopspam-api-key.png "oopspam Anti-Spam → Settings")
+![Oopspam Anti-Spam → Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam Anti-Spam → Settings")
 
 Enable **MetForm Spam Protection.**
 
@@ -54,9 +54,9 @@ Enable **MetForm Spam Protection.**
 
 ### **Set Up Country Filtering**
 
-Under **oopspam → Settings**, find **Country Filtering**.
+Under **Oopspam → Settings**, find **Country Filtering**.
 
-![oopspam Country Filtering](/blog/assets/posts/country-filtering-settings.png "oopspam Country Filtering")
+![Oopspam Country Filtering](/blog/assets/posts/country-filtering-settings.png "Oopspam Country Filtering")
 
 You’ll see three options:
 
@@ -66,11 +66,11 @@ You’ll see three options:
 
 Select the countries you want to allow or block, then **Save changes**.
 
-oopspam will now filter MetForm submissions using IP geolocation, spam signals, and behavior analysis.
+Oopspam will now filter MetForm submissions using IP geolocation, spam signals, and behavior analysis.
 
 ## **Add Extra Protection (Recommended)**
 
-Turn on these inside oopspam:
+Turn on these inside Oopspam:
 
 * VPN/Proxy/TOR blocking
 * Language filtering
@@ -135,7 +135,7 @@ Some hosts (like SiteGround) offer [country blocking](https://world.siteground.c
   </thead>
   <tbody>
     <tr>
-      <td>Form-level (oopspam)</td>
+      <td>Form-level (Oopspam)</td>
       <td>Lead quality, spam control, SEO safety</td>
       <td><b>Recommended</b></td>
     </tr>
@@ -149,4 +149,4 @@ Some hosts (like SiteGround) offer [country blocking](https://world.siteground.c
 
 ## **Final Thoughts**
 
-MetForm cannot block countries on its own. If your goal is clean leads and reduced spam without hurting SEO, choose oopspam form-level country rules. If your priority is compliance or blocking entire regions entirely, use [Cloudflare WAF geo-blocking](https://www.oopspam.com/blog/blocking-countries-from-accessing-your-website-using-cloudflare).
+MetForm cannot block countries on its own. If your goal is clean leads and reduced spam without hurting SEO, choose Oopspam form-level country rules. If your priority is compliance or blocking entire regions entirely, use [Cloudflare WAF geo-blocking](https://www.oopspam.com/blog/blocking-countries-from-accessing-your-website-using-cloudflare).

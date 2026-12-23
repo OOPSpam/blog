@@ -6,20 +6,20 @@ last_modified_at: 2026-11-04T10:21:00.000Z
 author: chazie
 hub: ecommerce-fraud
 image: /blog/assets/posts/meta_fluentcart.jpg
-description: Learn 5 ways to stop fake orders in FluentCart using oopspam,
+description: Learn 5 ways to stop fake orders in FluentCart using Oopspam,
   Cloudflare Turnstile, Stripe fraud protection, and checkout security tools.
 tags:
   - FluentCart
   - Cloudflare Turnstile
   - Stripe
 ---
-To stop fake orders in FluentCart, layer your defenses. Start with Cloudflare Turnstile, Stripe 3D Secure and Radar, and an edge firewall. Then add an order-screening plugin like oopspam Anti-Spam (that's us 👋). It checks every order against 500M+ known malicious IPs and emails, blocks VPNs and cloud servers, rate limits checkout, and blocks countries you do not serve, without a CAPTCHA.
+To stop fake orders in FluentCart, layer your defenses. Start with Cloudflare Turnstile, Stripe 3D Secure and Radar, and an edge firewall. Then add an order-screening plugin like Oopspam Anti-Spam (that's us 👋). It checks every order against 500M+ known malicious IPs and emails, blocks VPNs and cloud servers, rate limits checkout, and blocks countries you do not serve, without a CAPTCHA.
 
 ## **Why FluentCart Stores Get Fake Orders**
 
 [FluentCart](https://fluentcart.com/) is fully self-hosted. Every order, customer, and failed attempt lands in your own WordPress database. Bots hit your server directly, so fake orders cost you hosting resources, gateway fees, and chargebacks.
 
-The biggest threat is [card testing](https://www.oopspam.com/blog/how-to-protect-your-store-from-fake-orders-card-testing-and-checkout-spam). Fraudsters run stolen card numbers through small checkouts to see which ones work. [oopspam's 2025 Annual Spam Report](https://www.oopspam.com/2025-spam-report) found eCommerce spam rose to 22% of all tracked spam, up from 15% the year before. Card testing drove most of that growth.
+The biggest threat is [card testing](https://www.oopspam.com/blog/how-to-protect-your-store-from-fake-orders-card-testing-and-checkout-spam). Fraudsters run stolen card numbers through small checkouts to see which ones work. [Oopspam's 2025 Annual Spam Report](https://www.oopspam.com/2025-spam-report) found eCommerce spam rose to 22% of all tracked spam, up from 15% the year before. Card testing drove most of that growth.
 
 FluentCart includes Cloudflare Turnstile, Stripe 3D Secure, server-side price and stock validation, and duplicate-order protection. These stop simple bots. They do not check an order's IP or email against a reputation database. They do not block countries or rate limit checkout per IP. That gap is where most fake orders get through.
 
@@ -36,7 +36,7 @@ FluentCart ships with [Cloudflare Turnstile](https://www.oopspam.com/blog/common
 
 ![Paste both keys into FluentCart's Turnstile settings and save.](/blog/assets/posts/fluentcart-s-turnstile-settings.png "Paste both keys into FluentCart's Turnstile settings and save.")
 
-Turnstile stops automated scripts. It does not stop human fraudsters or [CAPTCHA-solving services](https://www.oopspam.com/blog/captcha-and-accessibility-why-your-forms-might-be-breaking-the-law-in-2026). Use it alongside oopspam, not instead of it.
+Turnstile stops automated scripts. It does not stop human fraudsters or [CAPTCHA-solving services](https://www.oopspam.com/blog/captcha-and-accessibility-why-your-forms-might-be-breaking-the-law-in-2026). Use it alongside Oopspam, not instead of it.
 
 ## **2. Use Stripe 3D Secure and Radar Rules**
 
@@ -63,7 +63,7 @@ A web application firewall ([WAF](https://www.cloudflare.com/learning/ddos/gloss
 * Challenge or block traffic from known bad networks and countries you do not serve.
 * Use your host's server firewall if it offers one.
 
-A WAF cuts load. oopspam still handles the order-level checks a WAF cannot see, like email reputation.
+A WAF cuts load. Oopspam still handles the order-level checks a WAF cannot see, like email reputation.
 
 ## **4. Clean Up and Monitor Your Orders**
 
@@ -74,7 +74,7 @@ If fake orders slip through, remove them fast and learn from them.
 * Open the FluentCart **Orders** page.
 * Filter by status (failed, pending, or cash on delivery) and date range.
 * Select the batch and use **bulk actions** to remove it.
-* Note repeat IPs, emails, and domains, then add them to oopspam's manual block rules.
+* Note repeat IPs, emails, and domains, then add them to Oopspam's manual block rules.
 
 Watch your Stripe Dashboard for spikes in declined payments. A sudden jump in small failed charges is the clearest sign of card testing.
 
@@ -132,29 +132,29 @@ Watch your Stripe Dashboard for spikes in declined payments. A sudden jump in sm
     </tr>
     <tr>
       <td>Order screening</td>
-      <td>oopspam</td>
+      <td>Oopspam</td>
       <td>Bad IPs and emails, VPNs, rapid repeats, blocked countries</td>
     </tr>
   </tbody>
 </table>
 
-## **5. Install oopspam Anti-Spam**
+## **5. Install Oopspam Anti-Spam**
 
-**[oopspam](https://www.oopspam.com/)** is the strongest single fix. It supports [FluentCart](https://www.oopspam.com/blog/fluentcart-vs-woocommerce-which-plugin-should-you-use) natively and runs in the background, so real buyers never solve a puzzle.
+**[Oopspam](https://www.oopspam.com/)** is the strongest single fix. It supports [FluentCart](https://www.oopspam.com/blog/fluentcart-vs-woocommerce-which-plugin-should-you-use) natively and runs in the background, so real buyers never solve a puzzle.
 
 **Set it up in four steps:**
 
-Install the free [oopspam Anti-Spam plugin](https://www.oopspam.com/wordpress) from [WordPress.org](http://wordpress.org).
+Install the free [Oopspam Anti-Spam plugin](https://www.oopspam.com/wordpress) from [WordPress.org](http://wordpress.org).
 
-![Install oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Install oopspam Anti-Spam")
+![Install Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Install Oopspam Anti-Spam")
 
 [Create a free account](https://app.oopspam.com/Identity/Account/Register) at oopspam.com and copy your API key.
 
 ![Create a free account at oopspam.com and copy your API key.](/blog/assets/posts/oopspam-dashboard-api.png "Create a free account at oopspam.com and copy your API key.")
 
-Go to **Settings > oopspam Anti-Spam**, paste the key, and set Sensitivity to **Moderate**.
+Go to **Settings > Oopspam Anti-Spam**, paste the key, and set Sensitivity to **Moderate**.
 
-![Go to Settings > oopspam Anti-Spam, paste the key, and set Sensitivity to Moderate.](/blog/assets/posts/oopspam-api-key.png "Go to Settings > oopspam Anti-Spam, paste the key, and set Sensitivity to Moderate.")
+![Go to Settings > Oopspam Anti-Spam, paste the key, and set Sensitivity to Moderate.](/blog/assets/posts/oopspam-api-key.png "Go to Settings > Oopspam Anti-Spam, paste the key, and set Sensitivity to Moderate.")
 
 Find the **FluentCart** section and turn on **Activate Spam Protection**.
 
@@ -178,6 +178,6 @@ One API key covers unlimited sites, which suits agencies. [Logs](https://help.oo
 
 No single tool stops every fake order. Bots, human fraudsters, and card testers each slip past a different layer, so you need more than one.
 
-Start with Cloudflare Turnstile to stop scripts, Stripe 3D Secure and Radar to catch bad cards, and a firewall to cut load on your server. Then add order screening: oopspam checks each order's IP and email, blocks VPNs, rate limits repeat attempts, and filters countries. These are the checks FluentCart does not include by default.
+Start with Cloudflare Turnstile to stop scripts, Stripe 3D Secure and Radar to catch bad cards, and a firewall to cut load on your server. Then add order screening: Oopspam checks each order's IP and email, blocks VPNs, rate limits repeat attempts, and filters countries. These are the checks FluentCart does not include by default.
 
 After setup, review your spam logs and declined payments every week. Attack patterns change, so adjust your settings when they do. A few minutes of review keeps fake orders, fees, and chargebacks low.

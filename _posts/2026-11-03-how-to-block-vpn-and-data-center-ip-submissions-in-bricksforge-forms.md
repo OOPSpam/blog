@@ -7,12 +7,12 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_bricksforge_vpn_dc.jpg
 description: Block VPN and data center IP submissions in Bricksforge Pro Forms
-  with oopspam's IP Filtering or Cloudflare rules. Stop bot spam in minutes.
+  with Oopspam's IP Filtering or Cloudflare rules. Stop bot spam in minutes.
 tags:
   - Bricksforge Forms
   - Cloudflare
 ---
-Bricksforge Pro Forms has no setting to block VPN or data center IP addresses. The fastest fix is the oopspam Anti-Spam plugin (that's us 👋). Install it, turn on Bricksforge Forms protection, then enable **Block VPNs** and **Block Cloud Providers** in the **IP Filtering** tab. For a manual, network-level option, create Cloudflare custom rules that block hosting provider ASNs and Tor traffic.
+Bricksforge Pro Forms has no setting to block VPN or data center IP addresses. The fastest fix is the Oopspam Anti-Spam plugin (that's us 👋). Install it, turn on Bricksforge Forms protection, then enable **Block VPNs** and **Block Cloud Providers** in the **IP Filtering** tab. For a manual, network-level option, create Cloudflare custom rules that block hosting provider ASNs and Tor traffic.
 
 ## **Why VPN and Data Center IPs Are a Problem for Bricksforge Forms**
 
@@ -27,23 +27,23 @@ Pro Forms already includes reCAPTCHA v3, hCaptcha, Cloudflare Turnstile, honeypo
 
 > Not sure where a suspicious IP comes from? Paste it into [IP Reputation Check](https://ipreputationcheck.com/) to see if it belongs to a VPN or data center.
 
-## **Method 1: Block VPN and Cloud IPs with oopspam**
+## **Method 1: Block VPN and Cloud IPs with Oopspam**
 
-The [oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Bricksforge Pro Forms natively from version 1.2.87. It checks every submission on the server before Bricksforge runs any action, so a blocked entry never creates a post, user or webhook call. There is no [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives) and no change to your forms.
+The [Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Bricksforge Pro Forms natively from version 1.2.87. It checks every submission on the server before Bricksforge runs any action, so a blocked entry never creates a post, user or webhook call. There is no [CAPTCHA](https://www.oopspam.com/blog/best-captcha-alternatives) and no change to your forms.
 
 ### **Step 1: Install the Plugin**
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it. Make sure you run version 1.2.87 or later.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it. Make sure you run version 1.2.87 or later.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
 ### **Step 2: Add Your API Key**
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
-In WordPress, go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+In WordPress, go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
@@ -60,19 +60,19 @@ Open the **IP Filtering** tab. You'll see two toggles:
 * **Block Cloud Providers:** blocks submissions from 1,500+ known cloud providers, such as AWS, Google Cloud and Azure. This is the safer, high-impact setting. Turn it on first.
 * **Block VPNs:** blocks submissions from known VPN services. Use it with care, because some real visitors use a personal VPN for privacy.
 
-Click **Save Changes**. oopspam now filters your Pro Forms automatically.
+Click **Save Changes**. Oopspam now filters your Pro Forms automatically.
 
 ![Turn on Block VPNs and Block Cloud Providers in the IP Filtering tab](/blog/assets/posts/ip-filtering-oopspam.png "Turn on Block VPNs and Block Cloud Providers in the IP Filtering tab")
 
 ### **Step 5: Turn On Trust Proxy Headers (If You Use Cloudflare or Another Proxy)**
 
-IP filtering only works if oopspam sees the visitor's real IP address. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers**. Without it, every submission appears to come from the proxy's own network.
+IP filtering only works if Oopspam sees the visitor's real IP address. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers**. Without it, every submission appears to come from the proxy's own network.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
 ### **Step 6: Test Your Form**
 
-Connect to a VPN, or open your site from a cloud server, and submit a Pro Form. The visitor sees the spam message on the form. Set a custom message in oopspam if you want to explain the block.
+Connect to a VPN, or open your site from a cloud server, and submit a Pro Form. The visitor sees the spam message on the form. Set a custom message in Oopspam if you want to explain the block.
 
 ![Spam message shown on a blocked Bricksforge Pro Form submission](/blog/assets/posts/bricksforge-forms-spam.png "Spam message shown on a blocked Bricksforge Pro Form submission")
 
@@ -82,12 +82,12 @@ Then open **Form Spam Entries** in WordPress. The entry should show VPN or cloud
 
 ### **Step 7: Add Extra Layers *(Optional)***
 
-Spammers often combine tactics. Two more oopspam settings help:
+Spammers often combine tactics. Two more Oopspam settings help:
 
 * **Rate Limiting:** [cap submissions](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-bricksforge-forms) per IP or email within a set time window.
 * **Country Filtering:** reject submissions from countries you don't serve. See [How to block countries in Bricksforge Forms](https://www.oopspam.com/blog/how-to-block-countries-in-bricksforge-forms).
 
-![Rate limiting settings in oopspam](/blog/assets/posts/enabled-rate-limiting-settings.png "Rate limiting settings in oopspam")
+![Rate limiting settings in Oopspam](/blog/assets/posts/enabled-rate-limiting-settings.png "Rate limiting settings in Oopspam")
 
 ## **Method 2: Block VPN and Cloud IPs with Cloudflare**
 
@@ -133,9 +133,9 @@ See Cloudflare's [custom rules documentation](https://developers.cloudflare.com/
 * **Rule limits.** Cloudflare's Free plan allows only five custom rules.
 * **False positives.** Some legitimate businesses route traffic through cloud servers.
 
-This method suits developers who have time to maintain rules. It works best alongside oopspam, not instead of it. Cloudflare cuts server load. oopspam handles submission-level checks, like message content and email reputation, that a firewall can't see.
+This method suits developers who have time to maintain rules. It works best alongside Oopspam, not instead of it. Cloudflare cuts server load. Oopspam handles submission-level checks, like message content and email reputation, that a firewall can't see.
 
-## **oopspam vs Cloudflare: Quick Comparison**
+## **Oopspam vs Cloudflare: Quick Comparison**
 
 <style>
   .oopspam-table {
@@ -162,7 +162,7 @@ This method suits developers who have time to maintain rules. It works best alon
   <thead>
     <tr>
       <th></th>
-      <th>oopspam</th>
+      <th>Oopspam</th>
       <th>Cloudflare</th>
     </tr>
   </thead>
@@ -216,7 +216,7 @@ This method suits developers who have time to maintain rules. It works best alon
 
 ### **Does Bricksforge block VPNs on its own?**
 
-No. Pro Forms has CAPTCHA, honeypot and duplicate controls, but no IP origin checks. You need a plugin such as oopspam or a firewall such as Cloudflare.
+No. Pro Forms has CAPTCHA, honeypot and duplicate controls, but no IP origin checks. You need a plugin such as Oopspam or a firewall such as Cloudflare.
 
 ### **Will blocking VPNs stop real visitors?**
 
@@ -228,17 +228,17 @@ A data center IP belongs to a hosting company such as AWS or DigitalOcean, where
 
 ### **Does IP filtering work if my site uses Cloudflare?**
 
-Yes, as long as you turn on **Trust proxy headers** in oopspam's **Misc** tab. Otherwise oopspam sees Cloudflare's IP address instead of the visitor's.
+Yes, as long as you turn on **Trust proxy headers** in Oopspam's **Misc** tab. Otherwise Oopspam sees Cloudflare's IP address instead of the visitor's.
 
-### **Does oopspam slow down my forms?**
+### **Does Oopspam slow down my forms?**
 
-No. oopspam checks submissions on the server after the visitor clicks submit. It adds no CAPTCHA and no script to your page.
+No. Oopspam checks submissions on the server after the visitor clicks submit. It adds no CAPTCHA and no script to your page.
 
 ## **Final Thoughts**
 
 Bots that spam Bricksforge forms mostly run on cloud servers and VPNs. Blocking those sources stops a large share of fake submissions before Pro Forms creates a post, user or webhook call.
 
-oopspam is the simplest fix: two toggles and no rule maintenance. Cloudflare adds a network-level layer for technical teams. Use one, or use both for full coverage.
+Oopspam is the simplest fix: two toggles and no rule maintenance. Cloudflare adds a network-level layer for technical teams. Use one, or use both for full coverage.
 
 Using the native Bricks Form element? See [How to block VPN and data center IP submissions in Bricks Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-bricks-forms).
 

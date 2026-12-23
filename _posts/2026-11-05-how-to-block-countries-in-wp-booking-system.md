@@ -6,13 +6,13 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_wpbs_blockcountries.png
 description: WP Booking System has no built-in country blocking. Learn how to
-  block or allow countries with oopspam at the form level, or with Cloudflare
+  block or allow countries with Oopspam at the form level, or with Cloudflare
   site-wide.
 tags:
   - WP Booking System
   - Cloudflare
 ---
-WP Booking System has no built-in country blocking. To block countries, use the oopspam Anti-Spam plugin (that's us 👋) to filter bookings by country, or use Cloudflare to block whole countries from your website. For most booking sites, form-level filtering is the better choice because guests from every country can still see your calendar and prices.
+WP Booking System has no built-in country blocking. To block countries, use the Oopspam Anti-Spam plugin (that's us 👋) to filter bookings by country, or use Cloudflare to block whole countries from your website. For most booking sites, form-level filtering is the better choice because guests from every country can still see your calendar and prices.
 
 [WP Booking System](https://www.wpbookingsystem.com/) is a booking calendar plugin for holiday rentals, B&Bs, tours and appointments. Fake bookings from countries you never get guests from fill your bookings list, send confirmation emails to fake addresses and can mark real dates as unavailable. Blocking those countries cuts the noise.
 
@@ -20,11 +20,11 @@ WP Booking System has no built-in country blocking. To block countries, use the 
 
 No. The [Booking Restrictions add-on](https://www.wpbookingsystem.com/add-ons/booking-restrictions-add-on/) controls stay length, start days and how far ahead guests can book, but none of its rules look at where a guest is. The **ipinfo.io Token** setting under **Settings > Form** uses the visitor's location only to pre-fill the phone country code ([docs](https://www.wpbookingsystem.com/documentation/form/)). It doesn't block anyone. To block countries, you need a third-party tool. We cover the built-in protection in [6 Ways to Protect Your WP Booking System from Spam](https://www.oopspam.com/blog/6-ways-to-protect-your-wp-booking-system-from-spam).
 
-## **Method 1: Block Countries in WP Booking System with oopspam**
+## **Method 1: Block Countries in WP Booking System with Oopspam**
 
-**[oopspam Anti-Spam](https://www.oopspam.com/)** supports WP Booking System natively. It checks each booking on the server before WP Booking System saves it. Guests from blocked countries can still see your calendar and prices. They just can't submit a booking.
+**[Oopspam Anti-Spam](https://www.oopspam.com/)** supports WP Booking System natively. It checks each booking on the server before WP Booking System saves it. Guests from blocked countries can still see your calendar and prices. They just can't submit a booking.
 
-### **What oopspam Adds to WP Booking System**
+### **What Oopspam Adds to WP Booking System**
 
 * **Country filtering:** block or allow bookings from selected countries
 * **Trusted countries:** let your core markets skip spam checks
@@ -35,21 +35,21 @@ No. The [Booking Restrictions add-on](https://www.wpbookingsystem.com/add-ons/bo
 
 ### **How to Set It Up**
 
-**Step 1: Install the oopspam plugin**
+**Step 1: Install the Oopspam plugin**
 
-In WordPress, go to **Plugins > Add New**, search for **oopspam Anti-Spam**, then install and activate it. You can also download it from the [WordPress plugin directory](https://wordpress.org/plugins/oopspam-anti-spam/).
+In WordPress, go to **Plugins > Add New**, search for **Oopspam Anti-Spam**, then install and activate it. You can also download it from the [WordPress plugin directory](https://wordpress.org/plugins/oopspam-anti-spam/).
 
-![Install oopspam Anti-Spam from the WordPress plugin directory](/blog/assets/posts/oopspam-anti-spam-overview.png "Install oopspam Anti-Spam from the WordPress plugin directory")
+![Install Oopspam Anti-Spam from the WordPress plugin directory](/blog/assets/posts/oopspam-anti-spam-overview.png "Install Oopspam Anti-Spam from the WordPress plugin directory")
 
 **Step 2: Get your API key**
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
 **Step 3: Connect the API key**
 
-Go to **Settings > oopspam Anti-Spam**. Paste the key into **My API Key** and select **oopspam Dashboard** as the key source. Save your changes.
+Go to **Settings > Oopspam Anti-Spam**. Paste the key into **My API Key** and select **Oopspam Dashboard** as the key source. Save your changes.
 
 ![Paste your API key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your API key into the My API Key field")
 
@@ -69,11 +69,11 @@ Go to **Country Filtering** under the **General** tab. You'll see three options:
 
 Trusted Countries always override the blocklist. Holiday rentals and tours usually get guests from many countries, so the blocklist is the safer choice. A local service, such as a cleaning company or a clinic, can use the allowlist. Save your settings.
 
-![Set up country filtering for WP Booking System in oopspam](/blog/assets/posts/country-filtering-settings.png "Set up country filtering for WP Booking System in oopspam")
+![Set up country filtering for WP Booking System in Oopspam](/blog/assets/posts/country-filtering-settings.png "Set up country filtering for WP Booking System in Oopspam")
 
 **Step 6: Turn on Trust proxy headers (if you use Cloudflare or another proxy)**
 
-If your site runs behind Cloudflare or another proxy, go to the **Misc** tab and turn on **Trust proxy headers**. Without it, oopspam sees the proxy's IP address instead of the guest's, and country rules match the wrong location.
+If your site runs behind Cloudflare or another proxy, go to the **Misc** tab and turn on **Trust proxy headers**. Without it, Oopspam sees the proxy's IP address instead of the guest's, and country rules match the wrong location.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
@@ -87,7 +87,7 @@ The booking appears in **Form Spam Entries** with the country as the reason. If 
 
 ### **Review Blocked Bookings**
 
-oopspam logs every booking it checks, so you can see why one was blocked and restore real ones. Go to **oopspam > Form Spam Entries** for blocked bookings and **Form Ham Entries** for accepted ones. Learn more in the [form entries guide](https://help.oopspam.com/wordpress/form-entries/).
+Oopspam logs every booking it checks, so you can see why one was blocked and restore real ones. Go to **Oopspam > Form Spam Entries** for blocked bookings and **Form Ham Entries** for accepted ones. Learn more in the [form entries guide](https://help.oopspam.com/wordpress/form-entries/).
 
 ![Blocked bookings in Form Spam Entries](/blog/assets/posts/oopspam-logs-bulk-actions.png "Blocked bookings in Form Spam Entries")
 
@@ -154,7 +154,7 @@ See Cloudflare's [custom rules documentation](https://developers.cloudflare.com/
   </thead>
   <tbody>
     <tr><td>WP Booking System built-in</td><td>Not available</td><td>Yes</td><td>No</td><td>Needs a third-party tool</td></tr>
-    <tr><td>oopspam</td><td>Bookings only</td><td>Yes</td><td>Yes</td><td>Spam control, region filtering</td></tr>
+    <tr><td>Oopspam</td><td>Bookings only</td><td>Yes</td><td>Yes</td><td>Spam control, region filtering</td></tr>
     <tr><td>Cloudflare</td><td>Your entire website</td><td>No</td><td>Cloudflare security events</td><td>Attacks, compliance, server load</td></tr>
   </tbody>
 </table>
@@ -167,7 +167,7 @@ Not inside WP Booking System. Its restrictions work by dates and stay length, no
 
 ### **Will country blocking stop spammers who use a VPN?**
 
-No. A VPN makes the visitor appear to be in the VPN server's country. Turn on oopspam's VPN and cloud provider blocking alongside country filtering.
+No. A VPN makes the visitor appear to be in the VPN server's country. Turn on Oopspam's VPN and cloud provider blocking alongside country filtering.
 
 ### **Should I use the allowlist or the blocklist?**
 
@@ -179,7 +179,7 @@ Only if their country is on your blocklist or missing from your allowlist. Count
 
 ## **Final Thoughts**
 
-WP Booking System doesn't block countries on its own, but you can add it in a few minutes. oopspam filters bookings by country, language, IP reputation and content while your calendar stays open to every visitor. Cloudflare is the heavier option when you need to keep a region off your whole site.
+WP Booking System doesn't block countries on its own, but you can add it in a few minutes. Oopspam filters bookings by country, language, IP reputation and content while your calendar stays open to every visitor. Cloudflare is the heavier option when you need to keep a region off your whole site.
 
 For more, see our [complete guide to blocking countries from your website](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide).
 

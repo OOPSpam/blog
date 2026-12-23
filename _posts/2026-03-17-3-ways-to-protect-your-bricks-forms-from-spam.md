@@ -6,7 +6,7 @@ author: chazie
 hub: wordpress-forms
 image: /blog/assets/posts/bricks_header.png
 description: Protect Bricks Forms from spam using honeypots, CAPTCHA, validation
-  rules, and oopspam. Simple steps to block bots and improve lead quality.
+  rules, and Oopspam. Simple steps to block bots and improve lead quality.
 tags:
   - CAPTCHA
   - Bricks
@@ -130,37 +130,37 @@ add_filter( 'bricks/form/validate', function( $errors, $form ) {
 
 This type of validation helps prevent low-quality or suspicious submissions from being processed. It is especially useful for filtering out AI-generated spam that looks legitimate at first glance.
 
-## **3. Add Advanced Filtering with oopspam**
+## **3. Add Advanced Filtering with Oopspam**
 
 Even with CAPTCHA and validation in place, some spam will still pass through. This is because advanced bots can mimic human behavior and generate realistic content.
 
-[oopspam](https://www.oopspam.com/) (that's us 👋) adds another layer of protection by analyzing submissions in real time. It evaluates content, IP reputation, and behavioral signals to determine whether a submission is spam.
+[Oopspam](https://www.oopspam.com/) (that's us 👋) adds another layer of protection by analyzing submissions in real time. It evaluates content, IP reputation, and behavioral signals to determine whether a submission is spam.
 
 Unlike CAPTCHA, it works silently in the background and does not interrupt users.
 
-### **How to Add oopspam to Bricks Forms**
+### **How to Add Oopspam to Bricks Forms**
 
-Install the plugin from your WordPress dashboard by going to Plugins → Add New and searching for “**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**.” Once installed, activate it.
+Install the plugin from your WordPress dashboard by going to Plugins → Add New and searching for “**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**.” Once installed, activate it.
 
-![oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam Anti-Spam")
+![Oopspam Anti-Spam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam Anti-Spam")
 
-[Create an account](https://app.oopspam.com/Identity/Account/Login) on the oopspam website, then log in to your dashboard and copy your API key.
+[Create an account](https://app.oopspam.com/Identity/Account/Login) on the Oopspam website, then log in to your dashboard and copy your API key.
 
-![oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam dashboard")
+![Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam dashboard")
 
-Go back to WordPress and navigate to Settings → oopspam Anti-Spam. Paste your API key and save the settings.
+Go back to WordPress and navigate to Settings → Oopspam Anti-Spam. Paste your API key and save the settings.
 
-![oopspam Anti-Spam. Paste your API key](/blog/assets/posts/oopspam-api-key.png "oopspam Anti-Spam. Paste your API key")
+![Oopspam Anti-Spam. Paste your API key](/blog/assets/posts/oopspam-api-key.png "Oopspam Anti-Spam. Paste your API key")
 
-If Bricks is installed, you’ll see a **Bricks Forms spam protection option** inside oopspam settings. Enable it.
+If Bricks is installed, you’ll see a **Bricks Forms spam protection option** inside Oopspam settings. Enable it.
 
 ![Bricks Forms spam protection](/blog/assets/posts/activate-spam-protection-bricks-forms.png "Bricks Forms spam protection")
 
-Once activated, oopspam will automatically monitor and filter all Bricks form submissions, no changes needed inside the form builder.
+Once activated, Oopspam will automatically monitor and filter all Bricks form submissions, no changes needed inside the form builder.
 
 ### **Advanced Filtering Options**
 
-oopspam also provides additional controls that can [improve protection](https://www.oopspam.com/blog/spam-protection-for-bricks) further. These include:
+Oopspam also provides additional controls that can [improve protection](https://www.oopspam.com/blog/spam-protection-for-bricks) further. These include:
 
 * [Rate limiting](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-bricks-forms) to block repeated submissions
 * [Country filtering](https://www.oopspam.com/blog/how-to-block-countries-in-bricks-forms) (allow/deny specific regions)
@@ -176,6 +176,6 @@ These features are particularly useful for websites that receive a high volume o
 
 The most effective way to protect Bricks Forms is to use a layered approach. No single tool can stop all spam.
 
-Start with Bricks’ built-in features. Add validation to control data quality. Then use a service like oopspam to filter advanced threats.
+Start with Bricks’ built-in features. Add validation to control data quality. Then use a service like Oopspam to filter advanced threats.
 
 When done correctly, you will not just reduce spam. You will also [improve the quality](https://www.oopspam.com/blog/slow-bricks-builder-website) of the submissions you receive.

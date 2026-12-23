@@ -6,11 +6,11 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_wpbs_limit_submissions.png
 description: WP Booking System can't limit bookings per email, IP or hour. Use
-  its date and inventory controls, then add hourly rate limiting with oopspam.
+  its date and inventory controls, then add hourly rate limiting with Oopspam.
 tags:
   - WP Booking System
 ---
-WP Booking System has no setting to limit bookings per email, IP address or hour. Its built-in controls limit what can be booked instead: **Automatically Block Dates** stops two bookings on the same dates, the Inventory add-on caps bookings per date, and the Booking Restrictions add-on sets stay length and booking windows. To limit how often one visitor can submit, add rate limiting with the oopspam Anti-Spam plugin (that's us 👋).
+WP Booking System has no setting to limit bookings per email, IP address or hour. Its built-in controls limit what can be booked instead: **Automatically Block Dates** stops two bookings on the same dates, the Inventory add-on caps bookings per date, and the Booking Restrictions add-on sets stay length and booking windows. To limit how often one visitor can submit, add rate limiting with the Oopspam Anti-Spam plugin (that's us 👋).
 
 [WP Booking System](https://www.wpbookingsystem.com/) is a booking calendar plugin for rentals, rooms, tours and appointments. Submission limits stop one visitor or bot from sending dozens of booking requests, filling your calendar with fake holds and your inbox with fake confirmations. This guide covers each option, step by step.
 
@@ -94,17 +94,17 @@ WP Booking System runs the `wpbs_form_validation` and `wpbs_field_validation` fi
 
 This gives you exact business rules, but you write and maintain the code, and it still can't stop a bot that uses a new email each time.
 
-## **Method 3: Rate Limit Bookings per IP and Email with oopspam**
+## **Method 3: Rate Limit Bookings per IP and Email with Oopspam**
 
-The [oopspam Anti-Spam plugin](https://www.oopspam.com/) supports WP Booking System natively. It checks each booking on the server and blocks visitors who go over your hourly limit. It needs no code and works for every visitor.
+The [Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports WP Booking System natively. It checks each booking on the server and blocks visitors who go over your hourly limit. It needs no code and works for every visitor.
 
 ### **How to Set It Up**
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key. Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
@@ -117,7 +117,7 @@ Open the **Rate Limiting** tab and turn on **Enable Rate Limiting**. Then set yo
 * **Max submissions per IP per hour:** how many times one IP address can submit in an hour.
 * **Max submissions per email per hour:** how many times one email address can submit in an hour.
 * **Block duration (in hours):** how long an IP or email stays blocked after hitting the limit.
-* **Data clean-up frequency (in hours):** how often oopspam clears the table it uses to track submissions.
+* **Data clean-up frequency (in hours):** how often Oopspam clears the table it uses to track submissions.
 
 Click **Save Changes**.
 
@@ -139,7 +139,7 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
 
 ### **Add More Filters**
 
-[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with oopspam's other filters:
+[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with Oopspam's other filters:
 
 * **VPN and data center blocking:** see [How to block VPN and data center IP submissions in WP Booking System](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-wp-booking-system).
 * **Country filtering:** see [How to block countries in WP Booking System](https://www.oopspam.com/blog/how-to-block-countries-in-wp-booking-system).
@@ -160,7 +160,7 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
     <tr><td>Cap slots in one booking</td><td>Inventory add-on Maximum Limit</td></tr>
     <tr><td>Stop long or far-future fake holds</td><td>Booking Restrictions: Stay length and Advance reservation</td></tr>
     <tr><td>Review everything before it's confirmed</td><td>Default Booking Status: Pending</td></tr>
-    <tr><td>Stop floods from one visitor or bot</td><td>oopspam rate limiting</td></tr>
+    <tr><td>Stop floods from one visitor or bot</td><td>Oopspam rate limiting</td></tr>
   </tbody>
 </table>
 
@@ -168,11 +168,11 @@ Check **Form Spam Entries** in WordPress to see blocked attempts and the reason 
 
 ### **Can WP Booking System limit bookings per email or IP?**
 
-Not with a setting. A developer can write a custom validation rule, or you can use oopspam's per-IP and per-email hourly limits with no code.
+Not with a setting. A developer can write a custom validation rule, or you can use Oopspam's per-IP and per-email hourly limits with no code.
 
 ### **Can I limit bookings per hour in WP Booking System?**
 
-Not on its own. Use oopspam rate limiting to cap how many times one IP address or email can submit per hour.
+Not on its own. Use Oopspam rate limiting to cap how many times one IP address or email can submit per hour.
 
 ### **Does Automatically Block Dates stop spam?**
 
@@ -184,7 +184,7 @@ Rarely, if your limits are sensible. Three submissions per hour is enough for mo
 
 ## **Final Thoughts**
 
-Use WP Booking System's date, inventory and restriction settings for the business rules: no double bookings, a fixed number of slots, a sensible stay length. Use oopspam rate limiting to stop floods from one visitor or bot. Together they keep your calendar open to real guests and closed to abuse.
+Use WP Booking System's date, inventory and restriction settings for the business rules: no double bookings, a fixed number of slots, a sensible stay length. Use Oopspam rate limiting to stop floods from one visitor or bot. Together they keep your calendar open to real guests and closed to abuse.
 
 ## Related guides
 

@@ -6,13 +6,13 @@ author: daniella
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_metabox_blockcountries.png
 description: Meta Box has no built-in country blocking. Block or allow countries
-  on Meta Box Frontend Submission forms with oopspam, or site-wide with
+  on Meta Box Frontend Submission forms with Oopspam, or site-wide with
   Cloudflare.
 tags:
   - Meta Box
   - Cloudflare
 ---
-Meta Box has no built-in country blocking. To block countries, use the oopspam Anti-Spam plugin (that's us 👋) to filter Meta Box Frontend Submission entries by country, or use Cloudflare to block whole countries from your website. For most sites, form-level filtering is the better choice because your site stays open to everyone.
+Meta Box has no built-in country blocking. To block countries, use the Oopspam Anti-Spam plugin (that's us 👋) to filter Meta Box Frontend Submission entries by country, or use Cloudflare to block whole countries from your website. For most sites, form-level filtering is the better choice because your site stays open to everyone.
 
 [Meta Box](https://metabox.io/) is a custom fields framework for WordPress. Its **MB Frontend Submission** extension lets visitors submit posts, listings and other content from the front end. Spam from countries you don't serve fills your database and your review queue. Blocking those countries cuts the noise.
 
@@ -20,11 +20,11 @@ Meta Box has no built-in country blocking. To block countries, use the oopspam A
 
 No. [MB Frontend Submission](https://docs.metabox.io/extensions/mb-frontend-submission/) offers Google reCAPTCHA v3 or Cloudflare Turnstile, field validation and a post status setting. None of these look at where a visitor is. To block countries, you need a third-party tool. We cover Meta Box's built-in protection in [5 Ways to Protect Your Meta Box Frontend Submission Forms from Spam](https://www.oopspam.com/blog/5-ways-to-protect-your-meta-box-frontend-submission-forms-from-spam).
 
-## **Method 1: Block Countries in Meta Box Frontend Submission with oopspam**
+## **Method 1: Block Countries in Meta Box Frontend Submission with Oopspam**
 
-**[oopspam Anti-Spam](https://www.oopspam.com/)** supports Meta Box Frontend Submission natively. It checks each submission on the server before Meta Box saves it. Visitors from blocked countries can still read your site. They just can't submit your forms.
+**[Oopspam Anti-Spam](https://www.oopspam.com/)** supports Meta Box Frontend Submission natively. It checks each submission on the server before Meta Box saves it. Visitors from blocked countries can still read your site. They just can't submit your forms.
 
-### **What oopspam Adds to Meta Box**
+### **What Oopspam Adds to Meta Box**
 
 * **Country filtering:** block or allow submissions from selected countries
 * **Trusted countries:** let your core markets skip spam checks
@@ -35,21 +35,21 @@ No. [MB Frontend Submission](https://docs.metabox.io/extensions/mb-frontend-subm
 
 ### **How to Set It Up**
 
-**Step 1: Install the oopspam plugin**
+**Step 1: Install the Oopspam plugin**
 
-In WordPress, go to **Plugins > Add New**, search for **oopspam Anti-Spam**, then install and activate it. You can also download it from the [WordPress plugin directory](https://wordpress.org/plugins/oopspam-anti-spam/).
+In WordPress, go to **Plugins > Add New**, search for **Oopspam Anti-Spam**, then install and activate it. You can also download it from the [WordPress plugin directory](https://wordpress.org/plugins/oopspam-anti-spam/).
 
-![Install oopspam Anti-Spam from the WordPress plugin directory](/blog/assets/posts/oopspam-anti-spam-overview.png "Install oopspam Anti-Spam from the WordPress plugin directory")
+![Install Oopspam Anti-Spam from the WordPress plugin directory](/blog/assets/posts/oopspam-anti-spam-overview.png "Install Oopspam Anti-Spam from the WordPress plugin directory")
 
 **Step 2: Get your API key**
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
 **Step 3: Connect the API key**
 
-Go to **Settings > oopspam Anti-Spam**. Paste the key into **My API Key** and select **oopspam Dashboard** as the key source. Save your changes.
+Go to **Settings > Oopspam Anti-Spam**. Paste the key into **My API Key** and select **Oopspam Dashboard** as the key source. Save your changes.
 
 ![Paste your API key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your API key into the My API Key field")
 
@@ -69,11 +69,11 @@ Go to **Country Filtering** under the **General** tab. You'll see three options:
 
 Trusted Countries always override the blocklist. Pick the allowlist if you only serve a few countries. Pick the blocklist if most of your spam comes from a few countries. Save your settings.
 
-![Set up country filtering for Meta Box Frontend Submission in oopspam](/blog/assets/posts/country-filtering-settings.png "Set up country filtering for Meta Box Frontend Submission in oopspam")
+![Set up country filtering for Meta Box Frontend Submission in Oopspam](/blog/assets/posts/country-filtering-settings.png "Set up country filtering for Meta Box Frontend Submission in Oopspam")
 
 **Step 6: Turn on Trust proxy headers (if you use Cloudflare or another proxy)**
 
-If your site runs behind Cloudflare or another proxy, go to the **Misc** tab and turn on **Trust proxy headers**. Without it, oopspam sees the proxy's IP address instead of the visitor's, and country rules match the wrong location.
+If your site runs behind Cloudflare or another proxy, go to the **Misc** tab and turn on **Trust proxy headers**. Without it, Oopspam sees the proxy's IP address instead of the visitor's, and country rules match the wrong location.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
@@ -91,7 +91,7 @@ The entry appears in **Form Spam Entries** with the country as the reason. If yo
 
 ### **Review Blocked Submissions**
 
-oopspam logs every submission it checks, so you can see why one was blocked and restore real entries. Go to **oopspam > Form Spam Entries** for blocked entries and **Form Ham Entries** for accepted ones. Learn more in the [form entries guide](https://help.oopspam.com/wordpress/form-entries/).
+Oopspam logs every submission it checks, so you can see why one was blocked and restore real entries. Go to **Oopspam > Form Spam Entries** for blocked entries and **Form Ham Entries** for accepted ones. Learn more in the [form entries guide](https://help.oopspam.com/wordpress/form-entries/).
 
 ![Blocked Meta Box submissions in Form Spam Entries](/blog/assets/posts/oopspam-logs-bulk-actions.png "Blocked Meta Box submissions in Form Spam Entries")
 
@@ -158,7 +158,7 @@ See Cloudflare's [custom rules documentation](https://developers.cloudflare.com/
   </thead>
   <tbody>
     <tr><td>Meta Box built-in</td><td>Not available</td><td>Yes</td><td>No</td><td>Needs a third-party tool</td></tr>
-    <tr><td>oopspam</td><td>Form submissions only</td><td>Yes</td><td>Yes</td><td>Spam control, region filtering</td></tr>
+    <tr><td>Oopspam</td><td>Form submissions only</td><td>Yes</td><td>Yes</td><td>Spam control, region filtering</td></tr>
     <tr><td>Cloudflare</td><td>Your entire website</td><td>No</td><td>Cloudflare security events</td><td>Attacks, compliance, server load</td></tr>
   </tbody>
 </table>
@@ -171,11 +171,11 @@ Not inside Meta Box. Its form settings don't use location. Without a plugin, you
 
 ### **Does country blocking work on every Meta Box frontend form?**
 
-Yes. Once **Activate Spam Protection** is on, oopspam's country rules apply to every Meta Box Frontend Submission form, except the ones you list under **Don't protect these forms**.
+Yes. Once **Activate Spam Protection** is on, Oopspam's country rules apply to every Meta Box Frontend Submission form, except the ones you list under **Don't protect these forms**.
 
 ### **Will country blocking stop spammers who use a VPN?**
 
-No. A VPN makes the visitor appear to be in the VPN server's country. Turn on oopspam's VPN and cloud provider blocking alongside country filtering.
+No. A VPN makes the visitor appear to be in the VPN server's country. Turn on Oopspam's VPN and cloud provider blocking alongside country filtering.
 
 ### **Should I use the allowlist or the blocklist?**
 
@@ -183,7 +183,7 @@ Use the allowlist if you only serve a few countries, such as a local directory. 
 
 ## **Final Thoughts**
 
-Meta Box doesn't block countries on its own, but you can add it in a few minutes. oopspam filters submissions by country, language, IP reputation and content while your site stays open to every visitor. Cloudflare is the heavier option when you need to keep a region off your whole site.
+Meta Box doesn't block countries on its own, but you can add it in a few minutes. Oopspam filters submissions by country, language, IP reputation and content while your site stays open to every visitor. Cloudflare is the heavier option when you need to keep a region off your whole site.
 
 For more, see our [complete guide to blocking countries from your website](https://www.oopspam.com/blog/how-to-block-countries-from-your-website-the-complete-guide).
 

@@ -6,14 +6,14 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/tf_rt.jpg
 description: Learn how to limit form submissions in Toolset Forms using Access
-  Control and oopspam rate limiting for better spam prevention.
+  Control and Oopspam rate limiting for better spam prevention.
 tags:
   - Toolset Forms
   - rate limiting
 ---
 ![Toolset Forms](/blog/assets/posts/toolset-forms.png "Toolset Forms")
 
-[Toolset Forms](https://toolset.com/home/cred/) helps users create and edit posts or register accounts on your website. But without submission limits, you risk spam, duplicates, or abuse. This guide explains how to limit form submissions in Toolset Forms using built-in access controls and third-party spam protection like **[oopspam](https://www.oopspam.com/)** (that’s us 👋). 
+[Toolset Forms](https://toolset.com/home/cred/) helps users create and edit posts or register accounts on your website. But without submission limits, you risk spam, duplicates, or abuse. This guide explains how to limit form submissions in Toolset Forms using built-in access controls and third-party spam protection like **[Oopspam](https://www.oopspam.com/)** (that’s us 👋). 
 
 ## **Why Limit Form Submissions?**
 
@@ -24,7 +24,7 @@ Too many form submissions, especially from bots, can slow down your site and flo
 * Easier moderation
 * More accurate data
 
-Toolset doesn’t have a direct “limit entries per user” setting. But you can combine Access Control and oopspam’s rate limiting to achieve the same result.
+Toolset doesn’t have a direct “limit entries per user” setting. But you can combine Access Control and Oopspam’s rate limiting to achieve the same result.
 
 ## **Method 1: Control Who Can Submit Forms**
 
@@ -50,21 +50,21 @@ Tick or untick boxes to define who can:
 
 Use this table to prevent unauthorized or repeated form use. For example, let “Authors” create posts but block “Subscribers” from submitting.
 
-## **Method 2: Use oopspam for Advanced Rate Limiting**
+## **Method 2: Use Oopspam for Advanced Rate Limiting**
 
-Toolset doesn’t include hourly or per-IP rate limits. That’s where oopspam Anti-Spam comes in.
+Toolset doesn’t include hourly or per-IP rate limits. That’s where Oopspam Anti-Spam comes in.
 
 ### **Install and Connect**
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
-Go to **Plugins → Add New** and install **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Create an account at [oopspam.com](https://app.oopspam.com/Identity/Account/Login) and copy your **API key**.
+Go to **Plugins → Add New** and install **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**. Create an account at [oopspam.com](https://app.oopspam.com/Identity/Account/Login) and copy your **API key**.
 
-![oopspam Anti-Spam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "oopspam Anti-Spam dashboard")
+![Oopspam Anti-Spam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam Anti-Spam dashboard")
 
-In WordPress, open **oopspam → General Settings** and **paste your API key**.
+In WordPress, open **Oopspam → General Settings** and **paste your API key**.
 
-![oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "oopspam General Settings")
+![Oopspam General Settings](/blog/assets/posts/oopspam-api-key.png "Oopspam General Settings")
 
 Enable Toolset Forms spam protection, and click **Save Changes**.
 
@@ -99,4 +99,4 @@ These keep spam low and genuine engagement high.
 
 ## **Final thoughts**
 
-The best way to manage Toolset Forms is to combine access control and rate limiting. You don’t need complex code, just clear settings. Use Toolset Access to define who can submit and oopspam to manage [how often submissions](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) are allowed. Together, these create a secure, balanced system that keeps your forms clean and your website running smoothly.
+The best way to manage Toolset Forms is to combine access control and rate limiting. You don’t need complex code, just clear settings. Use Toolset Access to define who can submit and Oopspam to manage [how often submissions](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) are allowed. Together, these create a secure, balanced system that keeps your forms clean and your website running smoothly.

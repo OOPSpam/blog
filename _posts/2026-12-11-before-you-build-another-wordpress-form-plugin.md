@@ -10,7 +10,7 @@ tags:
   - wordpress
   - form
 ---
-Over the years, I've built more than 40 integrations between oopspam (that's us 👋) and WordPress form builders. Some took an afternoon. Others took weeks of workarounds, and a few we had to give up on.
+Over the years, I've built more than 40 integrations between Oopspam (that's us 👋) and WordPress form builders. Some took an afternoon. Others took weeks of workarounds, and a few we had to give up on.
 
 The difference almost never came down to how big or popular the plugin was. It came down to a handful of things in how the form builder handles a submission before it's saved. When those are in place, adding spam protection is simple, for us and for any developer who wants to add their own checks.
 

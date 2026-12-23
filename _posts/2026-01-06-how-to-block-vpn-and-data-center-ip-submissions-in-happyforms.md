@@ -6,13 +6,13 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/header_happyforms_block.jpg
 description: Learn how to block VPN and data center IP submissions in HappyForms
-  using oopspam or Cloudflare to reduce spam and protect form entries.
+  using Oopspam or Cloudflare to reduce spam and protect form entries.
 tags:
   - HappyForms
 ---
 ![HappyForms](/blog/assets/posts/wordpress-happyforms.png "HappyForms")
 
-[HappyForms](https://happyforms.io/) cannot block VPN or data center IP submissions on its own. To stop this type of spam, you must use a third-party anti-spam plugin like [oopspam](https://www.oopspam.com/) or configure Cloudflare security rules.
+[HappyForms](https://happyforms.io/) cannot block VPN or data center IP submissions on its own. To stop this type of spam, you must use a third-party anti-spam plugin like [Oopspam](https://www.oopspam.com/) or configure Cloudflare security rules.
 
 Spam submissions today are not simple bots. Most form abuse now comes from VPNs, cloud infrastructure, and automated systems designed to look like real users. This is why many [HappyForms users](https://www.oopspam.com/integrations/spam-protection-for-happyforms) still see spam even with honeypots or CAPTCHA enabled.
 
@@ -30,33 +30,33 @@ These submissions often:
 
 Without network-level detection, HappyForms cannot tell these submissions apart from real users.
 
-## **Method 1: Block VPN and Data Center IPs Using oopspam** 
+## **Method 1: Block VPN and Data Center IPs Using Oopspam** 
 
-[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) (that’s us 👋) adds VPN, proxy, TOR, and cloud IP detection directly to HappyForms. oopspam integrates with HappyForms and filters spam before submissions are stored. 
+[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/) (that’s us 👋) adds VPN, proxy, TOR, and cloud IP detection directly to HappyForms. Oopspam integrates with HappyForms and filters spam before submissions are stored. 
 
 > Full integration requires HappyForms Pro.
 
 This method is recommended because it works at the form level, avoids user friction, and provides detailed control.
 
-### **Step-by-Step: Enable oopspam for HappyForms**
+### **Step-by-Step: Enable Oopspam for HappyForms**
 
-![oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam ")
+![Oopspam ](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam ")
 
 **Step 1: Install the Plugin**
 
-Install and activate the **oopspam Anti-Spam** plugin from the WordPress Plugin Repository.
+Install and activate the **Oopspam Anti-Spam** plugin from the WordPress Plugin Repository.
 
-**Step 2: Create an oopspam Account**
+**Step 2: Create an Oopspam Account**
 
-![Create an oopspam Account](/blog/assets/posts/oopspam-dashboard-api.png "Create an oopspam Account")
+![Create an Oopspam Account](/blog/assets/posts/oopspam-dashboard-api.png "Create an Oopspam Account")
 
-[Create an account](https://app.oopspam.com/Identity/Account/Login) in the oopspam dashboard and generate your API key.
+[Create an account](https://app.oopspam.com/Identity/Account/Login) in the Oopspam dashboard and generate your API key.
 
 **Step 3: Connect the API Key**
 
 ![Connect the API Key](/blog/assets/posts/oopspam-api-key.png "Connect the API Key")
 
-Go to **oopspam → General Settings**, paste your API key, and save.
+Go to **Oopspam → General Settings**, paste your API key, and save.
 
 **Step 4: Enable HappyForms Protection**
 
@@ -81,7 +81,7 @@ Save your changes. No configuration inside HappyForms is required.
 
 Manual moderation gives you precise control over repeat or borderline abuse.
 
-In **oopspam → Manual Moderation**, you can:
+In **Oopspam → Manual Moderation**, you can:
 
 * **Block specific IP addresses or full IP ranges** - This is useful for stopping a known abusive cloud provider or hosting network.
 * **Block email addresses** - Prevent repeat offenders from submitting forms again.
@@ -90,9 +90,9 @@ In **oopspam → Manual Moderation**, you can:
 
 This option is especially useful when spam is persistent but not fully automated.
 
-### **What Happens After oopspam Is Enabled**
+### **What Happens After Oopspam Is Enabled**
 
-Once enabled, submissions from VPNs and cloud infrastructure are filtered automatically. [Spam never reaches your HappyForms](https://www.oopspam.com/blog/5-ways-to-protect-your-happyforms-from-spam) entries or inbox. You can review blocked submissions in the [oopspam logs](https://help.oopspam.com/wordpress/form-entries/) if needed.
+Once enabled, submissions from VPNs and cloud infrastructure are filtered automatically. [Spam never reaches your HappyForms](https://www.oopspam.com/blog/5-ways-to-protect-your-happyforms-from-spam) entries or inbox. You can review blocked submissions in the [Oopspam logs](https://help.oopspam.com/wordpress/form-entries/) if needed.
 
 For most HappyForms users, this method offers the best balance between security and usability.
 
@@ -130,4 +130,4 @@ Because of this, Cloudflare rules should be monitored closely and used carefully
 
 HappyForms is a reliable form builder, but it cannot block VPN or data center spam on its own. If you want fewer fake leads, cleaner submissions, and less time wasted reviewing spam, you need external protection.
 
-For most HappyForms users, oopspam is the simplest and safest solution. Cloudflare adds another layer when traffic volume or abuse becomes severe. Use the right tool for the right layer, and your forms will stay clean.
+For most HappyForms users, Oopspam is the simplest and safest solution. Cloudflare adds another layer when traffic volume or abuse becomes severe. Use the right tool for the right layer, and your forms will stay clean.

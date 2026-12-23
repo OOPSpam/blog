@@ -8,11 +8,11 @@ hub: vpn-country-rate-limits
 image: /blog/assets/posts/meta_bricksforge_limit_submissions.jpg
 description: Limit Bricksforge Pro Forms submissions with Maximum Submissions
   and Prevent Duplicates, or add per-IP and per-email rate limiting with
-  oopspam.
+  Oopspam.
 tags:
   - Bricksforge Forms
 ---
-Bricksforge Pro Forms has two built-in submission limits in the **Submissions** group of the Create Submission action. **Maximum Submissions** caps how many entries are stored, and **Prevent Duplicates** rejects a repeat value in a field such as email. Neither limits how often one visitor can submit. To cap submissions per IP or email per hour, add rate limiting with the oopspam Anti-Spam plugin (that's us 👋).
+Bricksforge Pro Forms has two built-in submission limits in the **Submissions** group of the Create Submission action. **Maximum Submissions** caps how many entries are stored, and **Prevent Duplicates** rejects a repeat value in a field such as email. Neither limits how often one visitor can submit. To cap submissions per IP or email per hour, add rate limiting with the Oopspam Anti-Spam plugin (that's us 👋).
 
 [Bricksforge](https://bricksforge.io/) is an add-on for the [Bricks](https://bricksbuilder.io/) site builder. Its [Pro Forms](https://docs.bricksforge.io/en/elements/pro-forms/) element can create posts, register users, call webhooks and take payments, so a flood of submissions does more damage than a full inbox. This guide covers three methods, step by step.
 
@@ -65,21 +65,21 @@ If a stored submission already has the same value in that field, Pro Forms rejec
 
 > **Limits of the built-in options:** both are count-based and only work on stored submissions. Maximum Submissions caps the total, and Prevent Duplicates only catches exact repeats. Neither limits submissions per hour, and bots that rotate email addresses get past duplicate checks.
 
-## **Method 3: Rate Limit Submissions per IP and Email with oopspam**
+## **Method 3: Rate Limit Submissions per IP and Email with Oopspam**
 
-The [oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Bricksforge Pro Forms natively from version 1.2.87. It checks each submission on the server before Bricksforge runs any action. If a visitor goes over your limit, the submission is blocked. Real visitors aren't affected as long as they stay under the cap.
+The [Oopspam Anti-Spam plugin](https://www.oopspam.com/) supports Bricksforge Pro Forms natively from version 1.2.87. It checks each submission on the server before Bricksforge runs any action. If a visitor goes over your limit, the submission is blocked. Real visitors aren't affected as long as they stay under the cap.
 
 ### **How to Set It Up**
 
-In WordPress, go to **Plugins > Add New**, search for **[oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
+In WordPress, go to **Plugins > Add New**, search for **[Oopspam Anti-Spam](https://wordpress.org/plugins/oopspam-anti-spam/)**, then install and activate it.
 
-![Install the oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the oopspam Anti-Spam plugin")
+![Install the Oopspam Anti-Spam plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "Install the Oopspam Anti-Spam plugin")
 
-[Create a free oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
+[Create a free Oopspam account](https://app.oopspam.com/Identity/Account/Register) and copy your API key from the dashboard.
 
-![Copy your API key from the oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the oopspam dashboard")
+![Copy your API key from the Oopspam dashboard](/blog/assets/posts/oopspam-dashboard-api.png "Copy your API key from the Oopspam dashboard")
 
-Go to **Settings > oopspam Anti-Spam**. In the **General** tab, select **oopspam Dashboard** as the source and paste your key into **My API Key**.
+Go to **Settings > Oopspam Anti-Spam**. In the **General** tab, select **Oopspam Dashboard** as the source and paste your key into **My API Key**.
 
 ![Paste your key into the My API Key field](/blog/assets/posts/oopspam-api-key.png "Paste your key into the My API Key field")
 
@@ -92,7 +92,7 @@ Open the **Rate Limiting** tab and turn on **Enable Rate Limiting**. Then set yo
 * **Max submissions per IP per hour:** how many times one IP address can submit in an hour.
 * **Max submissions per email per hour:** how many times one email address can submit in an hour.
 * **Block duration (in hours):** how long an IP or email stays blocked after hitting the limit.
-* **Data clean-up frequency (in hours):** how often oopspam clears the table it uses to track submissions.
+* **Data clean-up frequency (in hours):** how often Oopspam clears the table it uses to track submissions.
 
 Click **Save Changes**.
 
@@ -102,13 +102,13 @@ A good starting point is 3 submissions per hour per IP and per email, a 24-hour 
 
 ### **Turn On Trust Proxy Headers (If You Use Cloudflare or Another Proxy)**
 
-Per-IP limits only work if oopspam sees each visitor's real IP address. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers**. Without it, all visitors share the proxy's IP and could hit the limit together.
+Per-IP limits only work if Oopspam sees each visitor's real IP address. If your site runs behind Cloudflare or another proxy, open the **Misc** tab and turn on **Trust proxy headers**. Without it, all visitors share the proxy's IP and could hit the limit together.
 
 ![Enable Trust proxy headers in the Misc tab](/blog/assets/posts/trust-proxy-headers.png "Enable Trust proxy headers in the Misc tab")
 
 ### **Test It**
 
-Submit your form a few more times than your limit allows. The blocked attempt shows the spam message on the form, and you can set a custom message in oopspam to tell real visitors how to reach you.
+Submit your form a few more times than your limit allows. The blocked attempt shows the spam message on the form, and you can set a custom message in Oopspam to tell real visitors how to reach you.
 
 ![Spam message shown when a Bricksforge submission is blocked](/blog/assets/posts/bricksforge-forms-spam.png "Spam message shown when a Bricksforge submission is blocked")
 
@@ -116,7 +116,7 @@ Check **Form Spam Entries** in WordPress to see the blocked attempts and the rea
 
 ### **Add More Filters**
 
-[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with oopspam's other filters. Attackers who spread requests across many IPs can stay under per-IP limits, so combine it with:
+[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best with Oopspam's other filters. Attackers who spread requests across many IPs can stay under per-IP limits, so combine it with:
 
 * **VPN and data center blocking:** see [How to block VPN and data center IP submissions in Bricksforge Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-bricksforge-forms).
 * **Country filtering:** see [How to block countries in Bricksforge Forms](https://www.oopspam.com/blog/how-to-block-countries-in-bricksforge-forms).
@@ -164,11 +164,11 @@ For very high-volume attacks, you can also add Cloudflare [rate limiting rules](
     </tr>
     <tr>
       <td>Stop bots from flooding a public form</td>
-      <td>oopspam rate limiting</td>
+      <td>Oopspam rate limiting</td>
     </tr>
     <tr>
       <td>Limit repeat submissions per IP or email per hour</td>
-      <td>oopspam rate limiting</td>
+      <td>Oopspam rate limiting</td>
     </tr>
     <tr>
       <td>Stop bursts before they reach WordPress</td>
@@ -177,13 +177,13 @@ For very high-volume attacks, you can also add Cloudflare [rate limiting rules](
   </tbody>
 </table>
 
-Most sites need two layers: a built-in limit for the business rule (one entry per email, 100 seats) and oopspam rate limiting to stop abuse.
+Most sites need two layers: a built-in limit for the business rule (one entry per email, 100 seats) and Oopspam rate limiting to stop abuse.
 
 ## **FAQ**
 
 ### **Can Bricksforge limit submissions per user or IP?**
 
-Not by time. Prevent Duplicates blocks an exact repeat value in one field, such as email. Bricksforge has no per-hour limit per IP or email. Use oopspam rate limiting for that.
+Not by time. Prevent Duplicates blocks an exact repeat value in one field, such as email. Bricksforge has no per-hour limit per IP or email. Use Oopspam rate limiting for that.
 
 ### **What happens when Maximum Submissions is reached?**
 
@@ -191,7 +191,7 @@ The form keeps working. Visitors can still submit and see a success message, but
 
 ### **Do I need the Form Submissions extension?**
 
-Yes, for the built-in limits. Maximum Submissions and Prevent Duplicates live in the Create Submission action, which only works with the Form Submissions extension active. oopspam rate limiting works without it.
+Yes, for the built-in limits. Maximum Submissions and Prevent Duplicates live in the Create Submission action, which only works with the Form Submissions extension active. Oopspam rate limiting works without it.
 
 ### **Will rate limiting block real visitors?**
 
@@ -199,11 +199,11 @@ Rarely, if your limits are sensible. Three submissions per hour is plenty for a 
 
 ### **Does rate limiting work behind Cloudflare?**
 
-Yes, as long as you turn on **Trust proxy headers** in oopspam's **Misc** tab. Otherwise every visitor appears to share Cloudflare's IP address.
+Yes, as long as you turn on **Trust proxy headers** in Oopspam's **Misc** tab. Otherwise every visitor appears to share Cloudflare's IP address.
 
 ## **Final Thoughts**
 
-Use Bricksforge's built-in limits to control how many entries you accept: a total cap with Maximum Submissions and one entry per person with Prevent Duplicates. Use oopspam rate limiting to control how fast anyone can submit. Together they keep your Pro Forms open to real people and closed to floods.
+Use Bricksforge's built-in limits to control how many entries you accept: a total cap with Maximum Submissions and one entry per person with Prevent Duplicates. Use Oopspam rate limiting to control how fast anyone can submit. Together they keep your Pro Forms open to real people and closed to floods.
 
 Using the native Bricks Form element? See [How to limit form submissions in Bricks Forms](https://www.oopspam.com/blog/how-to-limit-form-submissions-in-bricks-forms).
 

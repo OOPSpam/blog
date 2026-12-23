@@ -7,14 +7,14 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/header_mc4wp_vpn.jpg
 description: "Stop VPN and data center spam in MC4WP: Mailchimp for WordPress
-  using oopspam or Cloudflare. Simple steps to block fake signups."
+  using Oopspam or Cloudflare. Simple steps to block fake signups."
 tags:
   - "MC4WP: Mailchimp for WordPress"
   - Cloudflare
 ---
 ![MC4WP: Mailchimp for WordPress](/blog/assets/posts/mc4wp-mailchimp.png "MC4WP: Mailchimp for WordPress")
 
-[MC4WP](https://www.mc4wp.com/): Mailchimp for WordPress does not include VPN or data center IP blocking. To protect your Mailchimp lists from automated spam, you need a third-party solution. The two most effective options are oopspam (form-level) and Cloudflare Security Rules (network-level).
+[MC4WP](https://www.mc4wp.com/): Mailchimp for WordPress does not include VPN or data center IP blocking. To protect your Mailchimp lists from automated spam, you need a third-party solution. The two most effective options are Oopspam (form-level) and Cloudflare Security Rules (network-level).
 
 If you are seeing bot signups, disposable emails, or fake subscribers that bypass double opt-in, this guide shows exactly how to stop them.
 
@@ -34,14 +34,14 @@ This is why IP filtering needs to happen at a different layer.
 
 You have two practical approaches. Each works at a different level of your infrastructure.
 
-* **Method 1:** Filter submissions inside WordPress using oopspam
+* **Method 1:** Filter submissions inside WordPress using Oopspam
 * **Method 2:** Block traffic at the network edge using Cloudflare
 
 You can implement one method or combine both for layered protection.
 
-## **Method 1: Using oopspam Anti-Spam**
+## **Method 1: Using Oopspam Anti-Spam**
 
-[oopspam](https://www.oopspam.com/) (that’s us 👋) filters MC4WP submissions before they reach Mailchimp. It checks every submission against a continuously updated threat database that includes:
+[Oopspam](https://www.oopspam.com/) (that’s us 👋) filters MC4WP submissions before they reach Mailchimp. It checks every submission against a continuously updated threat database that includes:
 
 * VPN and proxy IP ranges
 * Over 1,500+ cloud hosting providers and data centers
@@ -49,27 +49,27 @@ You can implement one method or combine both for layered protection.
 
 This approach blocks spam at the submission level without affecting visitors who are simply browsing your site.
 
-### **Step-by-Step: Set Up oopspam for MC4WP**
+### **Step-by-Step: Set Up Oopspam for MC4WP**
 
-![oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "oopspam")
+![Oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "Oopspam")
 
 **Step 1: Install the Plugin**
 
-Log in to WordPress and go to Plugins → Add New. Search for "**[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**" and click Install. Activate the plugin after installation completes.
+Log in to WordPress and go to Plugins → Add New. Search for "**[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**" and click Install. Activate the plugin after installation completes.
 
 **Step 2: Connect Your API Key**
 
-Visit the oopspam dashboard and [create a free account](https://app.oopspam.com/Identity/Account/Login). Copy your API key from the account page.
+Visit the Oopspam dashboard and [create a free account](https://app.oopspam.com/Identity/Account/Login). Copy your API key from the account page.
 
 ![Connect Your API Key](/blog/assets/posts/oopspam-dashboard-api.png "Connect Your API Key")
 
-In WordPress, navigate to Settings → oopspam Anti-Spam. Paste your API key into the provided field and save.
+In WordPress, navigate to Settings → Oopspam Anti-Spam. Paste your API key into the provided field and save.
 
-![General Settings oopspam Anti-Spam](/blog/assets/posts/oopspam-api-key.png "General Settings oopspam Anti-Spam")
+![General Settings Oopspam Anti-Spam](/blog/assets/posts/oopspam-api-key.png "General Settings Oopspam Anti-Spam")
 
 **Step 3: Enable Spam Protection**
 
-Open the General tab in oopspam settings. Toggle on Activate Spam Protection.
+Open the General tab in Oopspam settings. Toggle on Activate Spam Protection.
 
 ![Enable Spam Protection for MC4WP: Mailchimp for WordPress](/blog/assets/posts/spam-protection-for-mc4wp.png "Enable Spam Protection for MC4WP: Mailchimp for WordPress")
 
@@ -88,7 +88,7 @@ Enable the filters that match your needs and save changes.
 
 ### **Handling Targeted Manual Spam**
 
-Some spam is not automated. Human spammers use rotating IPs and craft messages that look legitimate. For these cases, oopspam provides Manual Moderation tools.
+Some spam is not automated. Human spammers use rotating IPs and craft messages that look legitimate. For these cases, Oopspam provides Manual Moderation tools.
 
 ![Manual Moderation tools](/blog/assets/posts/manual-moderation-settings-oopspam.png "Manual Moderation tools")
 
@@ -143,7 +143,7 @@ Cloudflare ASN blocking makes sense when:
 
 MC4WP: Mailchimp for WordPress handles the connection to Mailchimp efficiently, but it was not built to fight infrastructure-based spam. For complete protection:
 
-* Use oopspam for targeted form-level filtering without affecting site access
+* Use Oopspam for targeted form-level filtering without affecting site access
 * Add Cloudflare rules only when you need network-wide protection against serious attacks
 
 Together, these methods keep your Mailchimp lists clean and your subscriber data trustworthy.

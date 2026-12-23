@@ -5,19 +5,19 @@
   name: WordPress forms
   description: Stop spam in WordPress form plugins like WPForms, Gravity Forms, Contact Form 7, Elementor and Fluent Forms.
   integration_url: https://www.oopspam.com/wordpress
-  integration_name: oopspam Anti-Spam for WordPress
+  integration_name: Oopspam Anti-Spam for WordPress
   integration_blurb: Filters spam in 40+ WordPress form, membership and checkout plugins, with no CAPTCHA.
 - slug: email-lists
   name: Email lists
   description: Keep bots and fake sign-ups out of Mailchimp, beehiiv, Brevo, ActiveCampaign and other email lists.
   integration_url: https://www.oopspam.com/spam-detection-api
-  integration_name: oopspam spam detection API
+  integration_name: Oopspam spam detection API
   integration_blurb: Checks each sign-up's email, IP and message before it reaches your list.
 - slug: ecommerce-fraud
   name: E-commerce fraud
   description: Block fake orders, card testing and checkout spam in WooCommerce, FluentCart, SureCart and other stores.
   integration_url: https://www.oopspam.com/woocommerce
-  integration_name: oopspam for WooCommerce
+  integration_name: Oopspam for WooCommerce
   integration_blurb: Blocks fake orders, card testing and spam registrations at checkout.
 - slug: cloudflare-captcha
   name: Cloudflare, Turnstile & CAPTCHA
@@ -29,11 +29,11 @@
   name: VPN, country blocking & rate limits
   description: Block VPN and data center IPs, restrict countries and rate-limit form submissions.
   integration_url: https://www.oopspam.com/wordpress
-  integration_name: oopspam Anti-Spam for WordPress
+  integration_name: Oopspam Anti-Spam for WordPress
   integration_blurb: Blocks VPNs, proxies, data center IPs and chosen countries, and rate-limits submissions.
 - slug: automation
   name: Automation (Zapier, Make, n8n & Bubble.io)
   description: Filter spam in Zapier, Make, n8n and Bubble.io workflows before it reaches your CRM, inbox or database.
   integration_url: https://www.oopspam.com/integrations
-  integration_name: oopspam integrations for Zapier, Make, n8n and Bubble.io
+  integration_name: Oopspam integrations for Zapier, Make, n8n and Bubble.io
   integration_blurb: Adds a spam check step to your workflows, with no code and no CAPTCHA.

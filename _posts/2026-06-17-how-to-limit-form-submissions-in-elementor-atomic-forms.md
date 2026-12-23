@@ -7,25 +7,25 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /blog/assets/posts/header_meta_atomic.jpg
 description: Learn how to limit form submissions in Elementor Atomic Forms using
-  oopspam rate limiting to block repeated bot and spam submissions.
+  Oopspam rate limiting to block repeated bot and spam submissions.
 tags:
   - Elementor Atomic Forms
 ---
 Elementor [Atomic Forms](https://elementor.com/help/atomic-form-element/) does not include built-in submission throttling. That means a bot can hit your form dozens of times in a few minutes, flooding your inbox and inflating your submission count with junk. Elementor Pro 4.4 added Honeypot and Score-based reCAPTCHA elements to Atomic Forms, but neither limits how often the same visitor can submit, so there is still no native rate limiting option.
 
-To limit form submissions in Elementor Atomic Forms, you need to add rate limiting with [oopspam](https://www.oopspam.com/) (that's us 👋). This caps how many times a single IP address or email can submit your form within a set time window, stopping rapid bot driven abuse before it reaches your database.
+To limit form submissions in Elementor Atomic Forms, you need to add rate limiting with [Oopspam](https://www.oopspam.com/) (that's us 👋). This caps how many times a single IP address or email can submit your form within a set time window, stopping rapid bot driven abuse before it reaches your database.
 
 Below is the exact setup.
 
-## **Add Rate Limiting with oopspam**
+## **Add Rate Limiting with Oopspam**
 
-oopspam checks each submission before it reaches your Atomic Form's "Actions after submit" step. If a visitor exceeds your defined limit, the submission is blocked automatically.
+Oopspam checks each submission before it reaches your Atomic Form's "Actions after submit" step. If a visitor exceeds your defined limit, the submission is blocked automatically.
 
-### **Step 1: Install oopspam**
+### **Step 1: Install Oopspam**
 
-![Install oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "Install oopspam")
+![Install Oopspam](/blog/assets/posts/oopspam-anti-spam-overview.png "Install Oopspam")
 
-Go to **Plugins > Add New** in your WordPress dashboard. Search for **[oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
+Go to **Plugins > Add New** in your WordPress dashboard. Search for **[Oopspam Anti-Spam](https://www.oopspam.com/wordpress)**, then install and activate it.
 
 ![Install and activate it.](/blog/assets/posts/oopspam-dashboard-api.png "Install and activate it.")
 
@@ -33,13 +33,13 @@ Go to **Plugins > Add New** in your WordPress dashboard. Search for **[oopspam A
 
 ![Paste your API key](/blog/assets/posts/oopspam-api-key.png "Paste your API key")
 
-In WordPress, go to **oopspam > General Settings**, paste your API key, and save. Your site is now connected.
+In WordPress, go to **Oopspam > General Settings**, paste your API key, and save. Your site is now connected.
 
 ### **Step 2: Enable Protection for Atomic Forms**
 
 ![Enable Protection for Atomic Forms](/blog/assets/posts/elementor-atomic-forms-spam-protection.png "Enable Protection for Atomic Forms")
 
-In the oopspam settings, find the **Elementor Atomic Forms** section and toggle on **Activate Spam Protection**.
+In the Oopspam settings, find the **Elementor Atomic Forms** section and toggle on **Activate Spam Protection**.
 
 This ensures every submission is checked before your form's email or collect submissions actions run.
 
@@ -47,7 +47,7 @@ This ensures every submission is checked before your form's email or collect sub
 
 ![Turn On Rate Limiting](/blog/assets/posts/rate-limiting-settings.png "Turn On Rate Limiting")
 
-Open the **Rate Limiting** tab inside oopspam and enable it. You can configure:
+Open the **Rate Limiting** tab inside Oopspam and enable it. You can configure:
 
 * **Max submissions per IP per hour:** Limits how many times one IP address can submit your form in an hour.
 * **Max submissions per email per hour:** Limits how often one email address can attempt a submission.
@@ -60,7 +60,7 @@ This single setting stops the majority of rapid, bot driven form spam on Atomic 
 
 ## **Strengthen Protection with Advanced Filters**
 
-[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best when paired with oopspam's other filtering options:
+[Rate limiting](https://www.oopspam.com/blog/protecting-forms-with-rate-limiting-in-wordpress-using-oopspam) works best when paired with Oopspam's other filtering options:
 
 * [VPN](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-elementor-atomic-forms), proxy, and data center IP blocking.
 * [Country allow](https://www.oopspam.com/blog/how-to-block-countries-in-elementor-atomic-forms) or deny lists.
@@ -73,6 +73,6 @@ You can also manually block specific emails, IP addresses, or keywords, and allo
 
 ## **Final Thoughts**
 
-Limiting form submissions in Elementor Atomic Forms takes one setup step once oopspam is connected. Since the form builder itself still has no native throttling, rate limiting through oopspam is the most direct way to stop repeated bot abuse without slowing down real visitors.
+Limiting form submissions in Elementor Atomic Forms takes one setup step once Oopspam is connected. Since the form builder itself still has no native throttling, rate limiting through Oopspam is the most direct way to stop repeated bot abuse without slowing down real visitors.
 
 A clean, accurately limited form always performs better than one buried in repeat junk submissions. Set the limit early and you avoid the cleanup later.

@@ -6,7 +6,7 @@ author: chazie
 hub: vpn-country-rate-limits
 image: /assets/posts/how-to-block-vpn-and-data-center-ip-submissions-in-kadence-forms.jpg
 description: Keep your Kadence Forms free from spam. Learn how to block VPN and
-  data center traffic easily using Cloudflare or the oopspam plugin to protect
+  data center traffic easily using Cloudflare or the Oopspam plugin to protect
   your website.
 tags:
   - Kadence
@@ -16,7 +16,7 @@ tags:
 
 [Kadence Forms](https://www.kadencewp.com/) offers a lightweight, flexible way to add forms to your WordPress site—but like any form plugin, it’s not immune to spam. If you’re noticing an increase in fake submissions or suspicious activity, VPNs and cloud servers could be the hidden culprits.
 
-This guide will show you why these sources are an issue and how to block them effectively—either manually using Cloudflare or automatically with the oopspam Anti-Spam plugin.
+This guide will show you why these sources are an issue and how to block them effectively—either manually using Cloudflare or automatically with the Oopspam Anti-Spam plugin.
 
 ## **Why Block VPN and Cloud Provider IPs in Kadence Forms?**
 
@@ -66,11 +66,11 @@ Each network provider (like a VPN company or cloud host) is assigned an [ASN](ht
 
 This method is best suited for users with technical expertise or websites facing persistent, high-volume spam attacks.
 
-## **Method 2: Automatically Block VPN and Cloud IPs in Kadence Forms Using the oopspam Plugin**
+## **Method 2: Automatically Block VPN and Cloud IPs in Kadence Forms Using the Oopspam Plugin**
 
-![oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "The oopspam WordPress plugin")
+![Oopspam WordPress plugin](/blog/assets/posts/oopspam-anti-spam-overview.png "The Oopspam WordPress plugin")
 
-Looking for an easier way? The **[oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) integrates perfectly with Kadence Forms, allowing you to block VPNs and cloud server IPs with just a couple of clicks.
+Looking for an easier way? The **[Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/)** (that’s us 👋) integrates perfectly with Kadence Forms, allowing you to block VPNs and cloud server IPs with just a couple of clicks.
 
 We recently introduced two new toggles under IP Filtering:
 
@@ -79,7 +79,7 @@ We recently introduced two new toggles under IP Filtering:
 
 By enabling these, you automatically filter spam submissions without needing to monitor or manage IP addresses yourself. 
 
-Unlike simple reCAPTCHA-based solutions, oopspam uses a real-time, constantly updated IP database to keep your forms protected:
+Unlike simple reCAPTCHA-based solutions, Oopspam uses a real-time, constantly updated IP database to keep your forms protected:
 
 * Covers IPs from 2,000+ cloud data centers
 * Tracks known VPN and proxy services
@@ -87,28 +87,28 @@ Unlike simple reCAPTCHA-based solutions, oopspam uses a real-time, constantly up
 
 This means you’re not just blocking known spammers—you’re actively preventing new threats that haven’t even been reported yet.
 
-Plus, if you're using the [oopspam API](https://www.oopspam.com/docs/#introduction) elsewhere across your site, these protections extend beyond Kadence Forms too.
+Plus, if you're using the [Oopspam API](https://www.oopspam.com/docs/#introduction) elsewhere across your site, these protections extend beyond Kadence Forms too.
 
-## **How to Enable VPN and Cloud Blocking for Kadence Forms with oopspam**
+## **How to Enable VPN and Cloud Blocking for Kadence Forms with Oopspam**
 
 Setting this up is simple:
 
-### **Step 1: Install or Update the oopspam Plugin**
+### **Step 1: Install or Update the Oopspam Plugin**
 
-![Sign up at the oopspam Dashboard and copy your API key.](/blog/assets/posts/oopspam-dashboard-api.png "oopspam Dashboard")
+![Sign up at the Oopspam Dashboard and copy your API key.](/blog/assets/posts/oopspam-dashboard-api.png "Oopspam Dashboard")
 
 * Go to your WordPress dashboard
 * Navigate to **Plugins > Add New**
-* Search for **oopspam Anti-Spam**, install it, and activate the latest version
+* Search for **Oopspam Anti-Spam**, install it, and activate the latest version
 
-Sign up at the[ oopspam Dashboard](https://app.oopspam.com/Identity/Account/Login) and copy your API key.
+Sign up at the[ Oopspam Dashboard](https://app.oopspam.com/Identity/Account/Login) and copy your API key.
 
 ### **Step 2: Configure the Plugin Settings**
 
 Inside your WordPress Admin:
 
-* Go to **Settings > oopspam Anti-Spam**
-* Under the **General** tab, select "oopspam Dashboard" as the source
+* Go to **Settings > Oopspam Anti-Spam**
+* Under the **General** tab, select "Oopspam Dashboard" as the source
 * Paste your API key into the “**My API Key**” field
 
 ![Paste API key into the “My API Key” field](/blog/assets/posts/my-api-key-field.png "My API Key field")
@@ -131,18 +131,18 @@ Next, click the **IP Filtering** tab:
 
 After toggling your settings, click **Save Changes**—and you’re done! 
 
-oopspam will now silently [protect your Kadence Forms](https://www.oopspam.com/blog/spam-protection-for-kadence-form) without needing any further setup.
+Oopspam will now silently [protect your Kadence Forms](https://www.oopspam.com/blog/spam-protection-for-kadence-form) without needing any further setup.
 
 ## **Best Practices for Managing Spam Protection**
 
 * **Consider your audience:** If you expect remote workers or international users, monitor the VPN blocking setting closely.
 * **Review flagged entries:** Occasionally check submissions marked as spam to catch any false positives.
-* **Use a layered approach:** Combine IP blocking with [oopspam’s](https://www.oopspam.com/) additional tools like language, country blocking, and keyword detection for maximum protection.
+* **Use a layered approach:** Combine IP blocking with [Oopspam’s](https://www.oopspam.com/) additional tools like language, country blocking, and keyword detection for maximum protection.
 
 ## **Final Thoughts**
 
 Spam submissions waste your time and clog your database—but protecting your Kadence Forms doesn’t have to be complicated. By blocking VPN and cloud provider IPs, you stop a huge portion of spam before it ever reaches your site.
 
-Using oopspam, you can implement this protection quickly and effortlessly—keeping your website running smoothly and your form entries clean and genuine.
+Using Oopspam, you can implement this protection quickly and effortlessly—keeping your website running smoothly and your form entries clean and genuine.
 
-Have questions about setup or want help with integrating oopspam for Kadence Forms or other builders like [Elementor Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-elementor-forms), [Ninja Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-ninja-forms), or [Fluent Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-fluent-forms)? [Reach out to us](https://www.oopspam.com/#contact) here—we’re happy to assist.
+Have questions about setup or want help with integrating Oopspam for Kadence Forms or other builders like [Elementor Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-elementor-forms), [Ninja Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-ninja-forms), or [Fluent Forms](https://www.oopspam.com/blog/how-to-block-vpn-and-data-center-ip-submissions-in-fluent-forms)? [Reach out to us](https://www.oopspam.com/#contact) here—we’re happy to assist.
