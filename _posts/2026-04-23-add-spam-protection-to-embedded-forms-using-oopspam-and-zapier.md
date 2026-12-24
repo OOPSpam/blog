@@ -2,6 +2,7 @@
 layout: post
 title: Add Spam Protection to Embedded Forms Using Oopspam and Zapier
 date: 2026-04-23T15:49:00.000+08:00
+last_modified_at: 2026-12-24
 author: chazie
 hub: automation
 image: /blog/assets/posts/embeded_forms_zapier-1-.png
@@ -40,6 +41,22 @@ Before diving into steps, here is the big picture of how data flows through this
 5. Clean submissions reach your final destination (CRM, Google Sheets, Slack, Gmail, etc.).
 
 Now here is how to build it.
+
+### **Have a Custom HTML Form? There Is a Shorter Route**
+
+If you wrote the form yourself and can edit its HTML, you don't need the spam check and filter steps below. Set an [Oopspam form endpoint](https://www.oopspam.com/form-endpoint) as the form's `action`:
+
+```html
+<form action="https://api.oopspam.com/v1/forms/YOUR_TOKEN" method="POST">
+```
+
+Oopspam drops the spam and emails you the real submissions. To send them to your CRM or Google Sheets as well, add a **Catch Hook** URL from **Webhooks by Zapier** as the endpoint's webhook.
+
+![The webhook setting of an Oopspam form endpoint](/blog/assets/posts/form-endpoint-webhook.webp "The webhook setting of an Oopspam form endpoint")
+
+Only real submissions reach Zapier, so spam doesn't use up your tasks.
+
+Form endpoints are included in paid plans, starting with Starter. For Typeform, HubSpot, Jotform and other form builders, follow the steps below.
 
 ## **Step 1: Set Up Your Form Trigger**
 

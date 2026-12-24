@@ -2,7 +2,7 @@
 layout: post
 title: 7 ways to stop spam on your website
 date: 2021-04-07
-last_modified_at: 2026-05-19T12:01:00.000+08:00
+last_modified_at: 2026-12-24
 author: onar
 image: /assets/ways-to-stop-spam.png
 description: Prevent spam on your website with Honeypot, Spam Words, Captcha,
@@ -59,6 +59,10 @@ and here is one way to do it:
   on <a href="https://codepen.io">CodePen</a>.</span>
 </p>
 <script async src="https://cpwebassets.codepen.io/assets/embed/ei.js"></script>
+
+No backend to check the field? An [Oopspam form endpoint](https://www.oopspam.com/form-endpoint) can do it for you: turn on the honeypot, add the hidden field from the endpoint editor to your form, and submissions that fill it in are dropped.
+
+![The Honeypot field setting of an Oopspam form endpoint](/blog/assets/posts/form-endpoint-honeypot.webp "The Honeypot field setting of an Oopspam form endpoint")
 
 ## Spam Words: check content for malicious words
 
@@ -163,7 +167,7 @@ Although not all URL shortening services are malicious. Some shortening services
 
 All the techniques above can help, but none are foolproof. Spam tactics change fast, and what works today might fail tomorrow. That’s why at Oopspam, we’ve been refining our models since 2017 to keep up.
 
-Instead of relying on one approach, we combine multiple proven strategies into a single, [powerful API](https://www.oopspam.com/blog/how-to-add-spamfilter-to-a-contact-form). We skip honeypots, modern bots can easily bypass them, and focus on smarter, more reliable protection:
+Instead of relying on one approach, we combine multiple proven strategies into a single, [powerful API](https://www.oopspam.com/blog/how-to-add-spamfilter-to-a-contact-form). We don't rely on honeypots, as modern bots can easily bypass them, and focus on smarter, more reliable protection:
 
 * Spam detection that considers key patterns and abuse signals
 * [Contextual analysis](https://www.oopspam.com/blog/introducing-contextual-spam-detection) that helps flag spam when only the message body is available (no IP/email)
@@ -173,6 +177,12 @@ Instead of relying on one approach, we combine multiple proven strategies into a
 * Rule-based filtering for URLs, shortlinks, and common abuse patterns
 
 It’s automatic. It’s accurate. And it works quietly in the background. You won’t need to configure captchas, maintain blacklists, or tweak form settings.
+
+How you add it depends on your website:
+
+* **WordPress**: install the [Oopspam plugin](https://www.oopspam.com/wordpress)
+* **Static website or HTML form**: set a [form endpoint](https://www.oopspam.com/form-endpoint) as your form's action, no backend needed
+* **Your own backend**: call the [spam detection API](https://www.oopspam.com/spam-detection-api)
 
 ## Final thoughts
 

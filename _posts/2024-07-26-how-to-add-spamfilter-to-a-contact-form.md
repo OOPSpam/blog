@@ -2,7 +2,7 @@
 layout: post
 title:  "How to add a powerful spam filter to your contact form"
 date: 2019-07-25
-last_modified_at: 2024-07-26
+last_modified_at: 2026-12-24
 author: onar
 hub: wordpress-forms
 image: /assets/howtoaddspamfilter.png
@@ -38,6 +38,40 @@ So, it makes sense not to rely on user behavior (reCAPTCHA) or on the chance tha
 
 [Oopspam API](https://www.oopspam.com/) is an alternative to above solutions. It built with privacy in mind. It is accurate and accessible as it stays in your backend and flags messages silently.
 
+There are two ways to add Oopspam to a form you built yourself:
+
+- **Form endpoint**: no backend code. Oopspam receives the form, filters it and sends you the real submissions.
+- **API**: your backend receives the form and asks Oopspam for a spam score.
+
+## Without a backend: use a form endpoint
+
+If your website is static, or you don't want to write server code, point your form at an [Oopspam form endpoint](https://www.oopspam.com/form-endpoint):
+
+1. Create an endpoint in your Oopspam dashboard and add the email addresses that should get submissions.
+
+   ![Adding the email addresses that get submissions from an Oopspam form endpoint](/blog/assets/posts/form-endpoint-notifications.webp "Adding the email addresses that get submissions from an Oopspam form endpoint")
+
+2. Copy its URL and set it as your form's ```action```. Keep your own field names.
+
+   ![The action URL with a copy button in the list of form endpoints](/blog/assets/posts/form-endpoint-action-url.webp "The action URL with a copy button in the list of form endpoints")
+
+```html
+<form action="https://api.oopspam.com/v1/forms/YOUR_TOKEN" method="POST">
+    <input type="text" name="name" placeholder="Name">
+    <input type="email" name="email" placeholder="Email address">
+    <textarea name="message" placeholder="Message"></textarea>
+    <input type="submit" value="Submit">
+</form>
+```
+
+Spam is dropped, and real submissions arrive by email or webhook. You can also block countries, languages and VPNs for each form.
+
+![Spam rules for an Oopspam form endpoint](/blog/assets/posts/form-endpoint-spam-rules.webp "Spam rules for an Oopspam form endpoint")
+
+Form endpoints are included in paid plans, starting with Starter.
+
+If you need file uploads, or want to decide in your own code what happens to each message, use the API instead.
+
 ## How to integrate a contact form with Oopspam API
 
 Let's assume we run a digital agency website in English and your target market is in the US. You got a contact form in your homepage:
@@ -54,7 +88,7 @@ Let's assume we run a digital agency website in English and your target market i
     </form>
 ```
 
-As you may already know, once the _submit_ button is clicked the ```form``` element collects the value of all fields within the form tag and post them to the path assigned in ```action```. It means you have to have a backend code to receive these values and handle them (e.g send email, spam check). This is where we have to write our spam filter API to check for spam.
+As you may already know, once the _submit_ button is clicked the ```form``` element collects the value of all fields within the form tag and post them to the path assigned in ```action```. With the API, you need backend code to receive these values and handle them (e.g send email, spam check). This is where we have to write our spam filter API to check for spam.
 Besides contact form field values, we have to get the user's IP, this is important because it allows us to check IP against multiple blacklisted IPs via the spam filter.
 
 Handling contact form submissions in the server is different in various languages, however, the concept is similar. Here is how it may look like for you:

@@ -2,7 +2,7 @@
 layout: post
 title: "PHP Contact Form with Validation & Spam Protection"
 date: 2022-03-30
-last_modified_at: 2026-10-12
+last_modified_at: 2026-12-24
 author: onar
 image: /assets/posts/contact-form-with-PHP/complete-contact-form-with-PHP.png
 tags: [PHP, HTML, spam, contact_form]
@@ -15,7 +15,9 @@ Every website has some way for its visitors to contact the site owner. It could 
 
 This article will guide you on adding a complete and secure contact form with spam filter capabilities to your website. The post is primarily aimed at developers who have some experience with HTML, CSS, and PHP. However, even if you don't have experience with PHP, the guide still should be enough to set up a contact form with spam protection.
 
-> If you are using WordPress, check out [the Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/).
+> If you are using WordPress, check out [the Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) (that's us 👋).
+
+> No PHP on your server? You can keep the HTML form and skip the backend. See [Skip the backend with a form endpoint](#skip-the-backend-with-a-form-endpoint).
 
 {% include toc.md %}
 
@@ -615,9 +617,34 @@ function sendEmail($submission) {
 ?>
 ```
 
-### Final thoughts
+## Skip the backend with a form endpoint
 
-A contact form on your website is a great way to connect with your visitors. Unfortunately, it also attracts unwanted attention from spammers and bad actors (aka hackers). To safeguard ourselves we implemented data validation & sanitization with anti-spam capabilities in our contact form. This article was for people who want to build safe and secure contact forms on their own. If you are a WordPress user, you could use one of the popular contact form plugins and install [Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) (that's us 👋) for spam protection.
+Everything in _submit.php_ is code you have to host and maintain. If your website is static, or you'd rather not run PHP, you can send the same form to an [Oopspam form endpoint](https://www.oopspam.com/form-endpoint) instead.
+
+Create an endpoint in your Oopspam dashboard and copy its action URL:
+
+![The action URL with a copy button in the list of form endpoints](/blog/assets/posts/form-endpoint-action-url.webp "The action URL with a copy button in the list of form endpoints")
+
+Then set that URL as the form's <code>action</code>:
+
+```html
+<form action="https://api.oopspam.com/v1/forms/YOUR_TOKEN" method="POST">
+    <p>Name</p> <input type="text" name="name" class="input">
+    <p>Email</p> <input type="email" name="email" class="input">
+    <p>Message</p><textarea name="message" rows="6" cols="25" class="input"></textarea><br />
+    <input type="submit" value="Send">
+</form>
+```
+
+There is no _submit.php_ and no PHPMailer setup. Each submission is checked for spam, spam is dropped, and real submissions reach you by email or webhook.
+
+![A real submission delivered by email from an Oopspam form endpoint](/blog/assets/posts/form-endpoint-email.webp "A real submission delivered by email from an Oopspam form endpoint")
+
+Stay with PHP if you need file uploads, your own validation rules or a custom response, as form endpoints accept text fields only. They are included in paid plans, starting with Starter.
+
+## Final thoughts
+
+A contact form on your website is a great way to connect with your visitors. Unfortunately, it also attracts unwanted attention from spammers and bad actors (aka hackers). To safeguard ourselves we implemented data validation & sanitization with anti-spam capabilities in our contact form. This article was for people who want to build safe and secure contact forms on their own. If you are a WordPress user, you could use one of the popular contact form plugins and install [Oopspam WordPress plugin](https://wordpress.org/plugins/oopspam-anti-spam/) for spam protection.
 
 Building something other than WordPress? See what the [spam detection API](https://www.oopspam.com/spam-detection-api) checks, with code samples and pricing. You can start with 40 free checks a month.
 

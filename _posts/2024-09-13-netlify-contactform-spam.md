@@ -2,7 +2,7 @@
 layout: post
 title: Stop spam on Netlify Forms using Zapier and Oopspam
 date: 2023-10-21
-last_modified_at: 2026-05-22T02:33:00.000+08:00
+last_modified_at: 2026-12-24
 author: onar
 hub: automation
 image: /assets/posts/social-media-meta.png
@@ -46,6 +46,8 @@ However, [reCAPTCHA](https://www.oopspam.com/blog/best-recaptcha-alternatives) a
 If you are still getting spam with the options available to you through Netlify, this article will look at an alternative solution to prevent spam submissions to Netlify contact forms. The approach is to use automation tools such as [Zapier](https://zapier.com/) or [Make](https://www.make.com) to capture form submissions, then filter them through a spam filter (using [Oopspam](https://www.oopspam.com/)) before finally sending an email notification to yourself.
 
 I'll be using Zapier for this tutorial, but you can do this with Make or any other automation platforms.
+
+> Don't need Netlify Forms itself? You can skip the automation and [send the form to Oopspam directly](#without-zapier-send-the-form-to-oopspam-directly).
 
 If you wish to skip the steps below, use [the template](https://zapier.com/apps/email/integrations/netlify/1579593/spam-check-new-netlify-contact-form-submissions-with-oopspam-and-send-outbound-emails) we created for a quick start:
 
@@ -137,6 +139,34 @@ By default, Netlify sends an email for each verified submission. We need to disa
 ![Form submission notifications in Netlify](/blog/assets/posts/netlify/netlify-setting.png "Form submission notifications in Netlify")
 
 For websites using embedded contact or lead forms, you can also[ add spam protection to embedded forms using Oopspam and Zapier](https://www.oopspam.com/blog/add-spam-protection-to-embedded-forms-using-oopspam-and-zapier) to reduce spam automatically.
+
+## Without Zapier: send the form to Oopspam directly
+
+The workflow above keeps Netlify Forms in place. If all you need is clean submissions in your inbox, an [Oopspam form endpoint](https://www.oopspam.com/form-endpoint) can replace both Netlify Forms and the automation. Your website stays on Netlify.
+
+1. Create an endpoint in your Oopspam dashboard and add the email addresses that should get submissions. Then copy its action URL.
+
+   ![The action URL with a copy button in the list of form endpoints](/blog/assets/posts/form-endpoint-action-url.webp "The action URL with a copy button in the list of form endpoints")
+
+2. Remove the `netlify` or `data-netlify="true"` attribute from your form, so Netlify no longer handles it.
+3. Set the endpoint's URL as the form's `action`:
+
+```html
+<form action="https://api.oopspam.com/v1/forms/YOUR_TOKEN" method="POST">
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <textarea name="message"></textarea>
+  <button type="submit">Send</button>
+</form>
+```
+
+Spam is dropped, and real submissions are sent to you by email or webhook.
+
+![A real submission delivered by email from an Oopspam form endpoint](/blog/assets/posts/form-endpoint-email.webp "A real submission delivered by email from an Oopspam form endpoint")
+
+New submissions no longer show up in Netlify, so turn on logging for the endpoint if you want to see them in your Oopspam dashboard.
+
+Keep Netlify Forms if your form has file uploads, as form endpoints accept text fields only. They are included in paid plans, starting with Starter.
 
 ## Final thoughts
 
